@@ -243,7 +243,7 @@ async function cmd_print(ctxInfo, tab) {
 	console.log("ctxInfo", ctxInfo)
 	let msg = await messenger.messageDisplay.getDisplayedMessage(tab.id)
 	console.log("msg", msg)
-	let selectedMsgEqMsgDisplay = (ctxInfo?.selectedMessages?.messages[0]?.id == msg.id) || ctxInfo?.menuItemId == "msgCtxMenu_TopId";
+	let selectedMsgEqMsgDisplay = (ctxInfo?.selectedMessages?.messages[0]?.id == msg?.id) || ctxInfo?.menuItemId == "msgCtxMenu_TopId";
 	console.log("selectedMsgEqMsgDisplay", selectedMsgEqMsgDisplay)
 
 	var windows = await browser.windows.getAll({ populate: true });

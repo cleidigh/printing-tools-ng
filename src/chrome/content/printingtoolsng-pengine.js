@@ -194,6 +194,9 @@ var printingtools = {
 			let messagePaneBrowser = this.getMessagePaneBrowser();
 			var selection = messagePaneBrowser.contentWindow.getSelection();
 			// Carret selection not valid
+			console.log("selection", selection)
+			console.log("selectedMsgEqMsgDisplay", options.selectedMsgEqMsgDisplay)
+
 			if (!options?.selectedMsgEqMsgDisplay) {
 				selection.removeAllRanges();
 
@@ -204,7 +207,7 @@ var printingtools = {
 				selection.rangeCount = 0;
 			}
 
-		console.log("bef confirm")
+		console.log("bef confirm", options.printSilent, selection.rangeCount)
 
 
 			if (pdfOutputEnabled && pdfOutputDir !== "" && options.printSilent == false && (selection.rangeCount == 0) && !isEML) {
