@@ -197,7 +197,7 @@ var printingtools = {
 			console.log("selection", selection)
 			console.log("selectedMsgEqMsgDisplay", options.selectedMsgEqMsgDisplay)
 
-			if (!options?.selectedMsgEqMsgDisplay) {
+			if (selection && !options?.selectedMsgEqMsgDisplay) {
 				selection.removeAllRanges();
 
 			} else if (selection && selection.type == "Caret") {
@@ -439,11 +439,21 @@ var printingtools = {
 
 				var MailService = MailServices.messageServiceFromURI(uri);
 
-				// This is key to flushing cache else we operate on modified browser
-				await top.PrintUtils.loadPrintBrowser("chrome://printingtoolsng/content/test.html");
+    const topWindow = top.browsingContext.topChromeWindow;
 
-				await top.PrintUtils.loadPrintBrowser(MailService.getUrlForUri(uri).spec);
-				printingtools.previewDoc = top.PrintUtils.printBrowser.contentDocument
+				// This is key to flushing cache else we operate on modified browser
+				//await topWindow.PrintUtils.loadPrintBrowser("chrome://printingtoolsng/content/test.html");
+				console.log("bef load top", top)
+
+				console.log("bef load", top.PrintUtils.printBrowser)
+				console.log("bef load2", topWindow.PrintUtils.printBrowser)
+				console.log("bef load3", PrintUtils.printBrowser)
+			let w3p = this.getMail3Pane();
+
+				await w3p.PrintUtils.loadPrintBrowser(MailService.getUrlForUri(uri).spec);
+				console.log("af load")
+
+				printingtools.previewDoc = w3p.PrintUtils.printBrowser.contentDocument
 
 				await printingtools.reformatLayout();
 
@@ -454,7 +464,7 @@ var printingtools = {
 
 				printerSettings.setHdrFtrTokens(null, msgHdr);
 
-				top.PrintUtils.startPrintWindow(PrintUtils.printBrowser.browsingContext);
+				w3p.PrintUtils.startPrintWindow(w3p.PrintUtils.printBrowser.browsingContext, {});
 			}
 			return;
 		}
