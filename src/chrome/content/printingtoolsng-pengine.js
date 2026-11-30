@@ -111,8 +111,8 @@ var printingtools = {
 		printingtools.current = 0;
 		printingtools.msgUris = [];
 
-		console.log("options", options)
-
+		console.log("options", options, window)
+		var currentWindow = window;
 		let url2 = await window.ptngAddon.notifyTools.notifyBackground({ command: "getCurrentURL" });
 		console.log("uri2", url2);
 
@@ -331,9 +331,11 @@ var printingtools = {
 						if (!subDialogWindow.location.href.startsWith("chrome://global/content/print.html")) {
 							return;
 						}
-
+						subDialogWindow.focus();
 						subDialogWindow.addEventListener("dialogclosing", () => {
 							restoreDoc();
+							currentWindow.focus();
+
 							Services.obs.removeObserver(printSubdialogObs, "subdialog-loaded");
 						});
 					}
