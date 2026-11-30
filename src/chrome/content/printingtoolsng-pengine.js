@@ -114,14 +114,14 @@ var printingtools = {
 		console.log("options", options)
 
 		let url2 = await window.ptngAddon.notifyTools.notifyBackground({ command: "getCurrentURL" });
-			console.log("uri2", url2);
+		console.log("uri2", url2);
 
 		let msgList;
 		if (options?.selectedMessages) {
 			msgList = options.selectedMessages.messages.map(msg => msg.id);
 			console.log("options msgList", msgList);
-		} else {			
-			options.selectedMsgEqMsgDisplay = true; 
+		} else {
+			options.selectedMsgEqMsgDisplay = true;
 			msgList = await window.ptngAddon.notifyTools.notifyBackground({ command: "getSelectedMessages" });
 			console.log("getsel msgList", msgList);
 
@@ -207,7 +207,7 @@ var printingtools = {
 				selection.rangeCount = 0;
 			}
 
-		console.log("bef confirm", options.printSilent, selection.rangeCount)
+			console.log("bef confirm", options.printSilent, selection.rangeCount)
 
 
 			if (pdfOutputEnabled && pdfOutputDir !== "" && options.printSilent == false && (selection.rangeCount == 0) && !isEML) {
@@ -239,10 +239,10 @@ var printingtools = {
 			if (dbgopts.indexOf("trace1") > -1) {
 				console.log("PTNG: Preview mode")
 			}
-	console.log("selection", selection)
-			
-			if (selection.rangeCount) {
-			//if (0 || url !== "undefinedURL") {
+			console.log("selection", selection)
+
+			if (1 || selection.rangeCount) {
+				//if (0 || url !== "undefinedURL") {
 				let messagePaneBrowser = this.getMessagePaneBrowser();
 				// Load the only message in a hidden browser, then use the print preview UI.
 				let uri = printingtools.msgUris[0];
@@ -251,7 +251,19 @@ var printingtools = {
 					console.log("PTNG: Message uri: ", uri);
 				}
 
-				printingtools.previewDoc = messagePaneBrowser.contentDocument;
+				let w3p = this.getMail3Pane();
+					var topWindow = w3p.browsingContext.topChromeWindow;
+
+				if (0 && messagePaneBrowser) {
+					printingtools.previewDoc = messagePaneBrowser.contentDocument;
+				} else {
+				let MailService = MailServices.messageServiceFromURI(uri);
+					
+					await topWindow.PrintUtils.loadPrintBrowser(MailService.getUrlForUri(uri).spec);
+					console.log("af load")
+
+					printingtools.previewDoc = topWindow.PrintUtils.printBrowser.contentDocument
+				}
 
 				var ht1 = printingtools.previewDoc.querySelector('.moz-header-part1');
 				var ht2 = printingtools.previewDoc.querySelector('.moz-header-part2');
@@ -295,15 +307,18 @@ var printingtools = {
 				range.setEndAfter(br);
 
 				//var selection = document.commandDispatcher.focusedWindow.getSelection();
-				var selection = messagePaneBrowser.contentWindow.getSelection()
+				if (1) {
+					var selection = topWindow.PrintUtils.printBrowser.contentWindow
+					//var selection = messagePaneBrowser.contentWindow.getSelection()
 
-				// Carret selection not valid
-				if (selection.type == "Caret") {
-					selection.removeAllRanges();
-				}
+					// Carret selection not valid
+					if (selection.type == "Caret") {
+						selection.removeAllRanges();
+					}
 
-				if (selection.rangeCount) {
-					selection.addRange(range);
+					if (selection.rangeCount) {
+						selection.addRange(range);
+					}
 				}
 
 				// The window focus event is not consistent or reliable 
@@ -312,7 +327,6 @@ var printingtools = {
 				var printSubdialogObs = {
 					async observe(subDialogWindow) {
 						// A subDialog has been opened.
-
 						// We only want to deal with the print subDialog.
 						if (!subDialogWindow.location.href.startsWith("chrome://global/content/print.html")) {
 							return;
@@ -325,6 +339,7 @@ var printingtools = {
 					}
 				}
 
+				console.log("add obs")
 				Services.obs.addObserver(printSubdialogObs, "subdialog-loaded");
 
 				function restoreDoc() {
@@ -420,9 +435,14 @@ var printingtools = {
 				printerSettings.setHdrFtrTokens(null, msgHdr);
 
 				if (selection.rangeCount > 1) {
-					top.PrintUtils.startPrintWindow(messagePaneBrowser.browsingContext, { printSelectionOnly: true });
+					//top.PrintUtils.startPrintWindow(, { printSelectionOnly: true });
+					topWindow.PrintUtils.startPrintWindow(topWindow.PrintUtils.printBrowser.browsingContext, {printSelectionOnly: true});
+
 				} else {
-					top.PrintUtils.startPrintWindow(messagePaneBrowser.browsingContext, {});
+					//top.PrintUtils.startPrintWindow(messagePaneBrowser.browsingContext, {});
+
+					topWindow.PrintUtils.startPrintWindow(topWindow.PrintUtils.printBrowser.browsingContext, {});
+
 				}
 
 			} else {
@@ -437,9 +457,9 @@ var printingtools = {
 					return;
 				}
 
-				var MailService = MailServices.messageServiceFromURI(uri);
-
-    const topWindow = top.browsingContext.topChromeWindow;
+				let MailService = MailServices.messageServiceFromURI(uri);
+				let w3p = this.getMail3Pane();
+				const topWindow = w3p.browsingContext.topChromeWindow;
 
 				// This is key to flushing cache else we operate on modified browser
 				//await topWindow.PrintUtils.loadPrintBrowser("chrome://printingtoolsng/content/test.html");
@@ -448,12 +468,11 @@ var printingtools = {
 				console.log("bef load", top.PrintUtils.printBrowser)
 				console.log("bef load2", topWindow.PrintUtils.printBrowser)
 				console.log("bef load3", PrintUtils.printBrowser)
-			let w3p = this.getMail3Pane();
 
-				await w3p.PrintUtils.loadPrintBrowser(MailService.getUrlForUri(uri).spec);
+				await topWindow.PrintUtils.loadPrintBrowser(MailService.getUrlForUri(uri).spec);
 				console.log("af load")
 
-				printingtools.previewDoc = w3p.PrintUtils.printBrowser.contentDocument
+				printingtools.previewDoc = topWindow.PrintUtils.printBrowser.contentDocument
 
 				await printingtools.reformatLayout();
 
@@ -464,7 +483,7 @@ var printingtools = {
 
 				printerSettings.setHdrFtrTokens(null, msgHdr);
 
-				w3p.PrintUtils.startPrintWindow(w3p.PrintUtils.printBrowser.browsingContext, {});
+				topWindow.PrintUtils.startPrintWindow(topWindow.PrintUtils.printBrowser.browsingContext, {});
 			}
 			return;
 		}
@@ -577,13 +596,14 @@ var printingtools = {
 			}
 
 			let w3p = this.getMail3Pane();
-			await w3p.PrintUtils.loadPrintBrowser("chrome://printingtoolsng/content/test.html");
-			await w3p.PrintUtils.loadPrintBrowser(MailService.getUrlForUri(msgURI).spec);
+			const topWindow = w3p.browsingContext.topChromeWindow;
+			await topWindow.PrintUtils.loadPrintBrowser("chrome://printingtoolsng/content/test.html");
+			await topWindow.PrintUtils.loadPrintBrowser(MailService.getUrlForUri(msgURI).spec);
 
-			printingtools.previewDoc = w3p.PrintUtils.printBrowser.contentDocument
+			printingtools.previewDoc = topWindow.PrintUtils.printBrowser.contentDocument
 			await printingtools.reformatLayout();
 			ps.printSilent = true;
-			await w3p.PrintUtils.printBrowser.browsingContext.print(ps);
+			await topWindow.PrintUtils.printBrowser.browsingContext.print(ps);
 			if (pdfOutput) {
 				this.utils.PTNG_WriteStatus(this.mainStrBundle.GetStringFromName("writing") + ": " + pdfFileName);
 			} else {
