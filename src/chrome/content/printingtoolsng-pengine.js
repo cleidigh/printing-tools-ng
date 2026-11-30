@@ -152,8 +152,6 @@ var printingtools = {
 			return;
 		}
 
-		var url = await window.ptngAddon.notifyTools.notifyBackground({ command: "getCurrentURL" });
-
 		// loadptng settings 
 
 		if (this.prefs.getBoolPref("extensions.printingtoolsng.printer.persistent") &&
@@ -191,7 +189,7 @@ var printingtools = {
 				isEML = true;
 			}
 
-			let messagePaneBrowser = this.getMessagePaneBrowser();
+			var messagePaneBrowser = this.getMessagePaneBrowser();
 			var selection = messagePaneBrowser.contentWindow.getSelection();
 			// Carret selection not valid
 			console.log("selection", selection)
@@ -240,10 +238,9 @@ var printingtools = {
 				console.log("PTNG: Preview mode")
 			}
 			console.log("selection", selection)
+				//let messagePaneBrowser = this.getMessagePaneBrowser();
 
-			if (1 || selection.rangeCount) {
-				//if (0 || url !== "undefinedURL") {
-				let messagePaneBrowser = this.getMessagePaneBrowser();
+			if (1) {
 				// Load the only message in a hidden browser, then use the print preview UI.
 				let uri = printingtools.msgUris[0];
 				if (dbgopts.indexOf("pdfoutput") > -1) {
@@ -252,13 +249,16 @@ var printingtools = {
 				}
 
 				let w3p = this.getMail3Pane();
-					var topWindow = w3p.browsingContext.topChromeWindow;
+				var topWindow = w3p.browsingContext.topChromeWindow;
 
-				if (0 && messagePaneBrowser) {
+				if (selection.rangeCount) {
+			console.log("selection rc")
+
 					printingtools.previewDoc = messagePaneBrowser.contentDocument;
+			console.log("previewDoc", printingtools.previewDoc)
+
 				} else {
-				let MailService = MailServices.messageServiceFromURI(uri);
-					
+					let MailService = MailServices.messageServiceFromURI(uri);
 					await topWindow.PrintUtils.loadPrintBrowser(MailService.getUrlForUri(uri).spec);
 					console.log("af load")
 
@@ -307,8 +307,8 @@ var printingtools = {
 				range.setEndAfter(br);
 
 				//var selection = document.commandDispatcher.focusedWindow.getSelection();
-				if (1) {
-					var selection = topWindow.PrintUtils.printBrowser.contentWindow
+				if (selection.rangeCount) {
+					//var selection = topWindow.PrintUtils.printBrowser.contentWindow
 					//var selection = messagePaneBrowser.contentWindow.getSelection()
 
 					// Carret selection not valid
@@ -335,7 +335,6 @@ var printingtools = {
 						subDialogWindow.addEventListener("dialogclosing", () => {
 							restoreDoc();
 							currentWindow.focus();
-
 							Services.obs.removeObserver(printSubdialogObs, "subdialog-loaded");
 						});
 					}
@@ -348,6 +347,8 @@ var printingtools = {
 					if (dbgopts.indexOf("trace1") > -1) {
 						console.log("PTNG: Restore document");
 					}
+			console.log("restore previewDoc", printingtools.previewDoc)
+
 					printingtools.restoreInlinePref();
 
 					if (printingtools.restoreWithInlineAttsPref && (selection.rangeCount == 1)) {
@@ -435,10 +436,14 @@ var printingtools = {
 				}
 
 				printerSettings.setHdrFtrTokens(null, msgHdr);
+					console.log("sel", selection)
 
-				if (selection.rangeCount > 1) {
-					//top.PrintUtils.startPrintWindow(, { printSelectionOnly: true });
-					topWindow.PrintUtils.startPrintWindow(topWindow.PrintUtils.printBrowser.browsingContext, {printSelectionOnly: true});
+				if (selection.rangeCount) {
+				messagePaneBrowser = this.getMessagePaneBrowser();
+
+					console.log("pr sel", messagePaneBrowser)
+					topWindow.PrintUtils.startPrintWindow(messagePaneBrowser.browsingContext, { printSelectionOnly: true });
+					//topWindow.PrintUtils.startPrintWindow(topWindow.PrintUtils.printBrowser.browsingContext, { printSelectionOnly: true });
 
 				} else {
 					//top.PrintUtils.startPrintWindow(messagePaneBrowser.browsingContext, {});
