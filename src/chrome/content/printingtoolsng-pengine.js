@@ -442,7 +442,9 @@ var printingtools = {
 				messagePaneBrowser = this.getMessagePaneBrowser();
 
 					console.log("pr sel", messagePaneBrowser)
-					topWindow.PrintUtils.startPrintWindow(messagePaneBrowser.browsingContext, { printSelectionOnly: true });
+					//topWindow.PrintUtils.startPrintWindow(messagePaneBrowser.browsingContext, { printSelectionOnly: true });
+					topWindow.PrintUtils.startPrintWindow(messagePaneBrowser.browsingContext, {});
+
 					//topWindow.PrintUtils.startPrintWindow(topWindow.PrintUtils.printBrowser.browsingContext, { printSelectionOnly: true });
 
 				} else {
