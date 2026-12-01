@@ -86,7 +86,7 @@ var printingtools = {
 			return;
 		}
 
-		await printingtools.cmd_printng();
+		await printingtools.cmd_printng(data);
 		return true;
 	},
 
@@ -112,7 +112,17 @@ var printingtools = {
 
 		let url2 = await window.ptngAddon.notifyTools.notifyBackground({ command: "getCurrentURL" });
 
-		let msgList = await window.ptngAddon.notifyTools.notifyBackground({ command: "getSelectedMessages" });
+		let msgList;
+		if (options?.selectedMsgIds) {
+			msgList = options.selectedMsgIds;
+			console.log("options msgList", msgList);
+		} else {
+			options.selectedMsgEqMsgDisplay = true;
+			msgList = await window.ptngAddon.notifyTools.notifyBackground({ command: "getSelectedMessages" });
+			console.log("getsel msgList", msgList);
+
+		}
+
 		msgList.forEach(msgId => {
 			let realMessage = window.printingtoolsng.extension
 				.messageManager.get(msgId);
