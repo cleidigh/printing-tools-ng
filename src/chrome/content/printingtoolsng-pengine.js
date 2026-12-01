@@ -188,7 +188,10 @@ var printingtools = {
 			let messagePaneBrowser = this.getMessagePaneBrowser();
 			let selection = messagePaneBrowser.contentWindow.getSelection()
 			// Carret selection not valid
-			if (selection.type == "Caret") {
+			if (!selection) {
+				selection = {};
+				selection.rangeCount = 0;
+			} else if (selection && selection.type == "Caret") {
 				selection.removeAllRanges();
 			}
 
@@ -222,7 +225,7 @@ var printingtools = {
 				console.log("PTNG: Preview mode")
 			}
 
-			if (url !== "undefinedURL") {
+			if (options.selectedMsgEqMsgDisplay) {
 				let messagePaneBrowser = this.getMessagePaneBrowser();
 				// Load the only message in a hidden browser, then use the print preview UI.
 				let uri = printingtools.msgUris[0];
@@ -428,7 +431,7 @@ var printingtools = {
 				await printingtools.reformatLayout();
 
 				// set custom dr ftr tokens before preview
-				let msgHdr = top.messenger.msgHdrFromURI(uri);
+				let msgHdr = this.getHdr(uri);
 
 				printerSettings.setHdrFtrTokens(null, msgHdr);
 
