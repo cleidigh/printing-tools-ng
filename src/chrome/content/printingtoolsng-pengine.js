@@ -112,7 +112,6 @@ var printingtools = {
 
 		let url2 = await window.ptngAddon.notifyTools.notifyBackground({ command: "getCurrentURL" });
 
-		console.log("options", options)
 		let msgList;
 		if (options?.selectedMsgIds) {
 			msgList = options.selectedMsgIds;
