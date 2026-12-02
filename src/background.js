@@ -222,7 +222,7 @@ let ptngMenuDef = {
 
 async function cmd_print(ctxInfo, tab) {
 	console.log("ctxInfo", ctxInfo)
-	let selectedMsgIds = ctxInfo.selectedMessages.messages.map(msg => msg.id);
+	let selectedMsgIds = ctxInfo?.selectedMessages?.messages.map(msg => msg.id);
 
 	let msg = await messenger.messageDisplay.getDisplayedMessage(tab.id)
 	console.log("msg", msg)
