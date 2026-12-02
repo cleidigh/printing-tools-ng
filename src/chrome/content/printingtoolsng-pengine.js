@@ -116,12 +116,9 @@ var printingtools = {
 		let msgList;
 		if (options?.selectedMsgIds) {
 			msgList = options.selectedMsgIds;
-			console.log("options msgList", msgList);
 		} else {
 			options.selectedMsgEqMsgDisplay = true;
 			msgList = await window.ptngAddon.notifyTools.notifyBackground({ command: "getSelectedMessages" });
-			console.log("getsel msgList", msgList);
-
 		}
 
 		msgList.forEach(msgId => {
@@ -147,8 +144,6 @@ var printingtools = {
 		if (!printingtools.num) {
 			return;
 		}
-
-		var url = await window.ptngAddon.notifyTools.notifyBackground({ command: "getCurrentURL" });
 
 		// loadptng settings 
 
