@@ -20,12 +20,9 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Opombe ob izdaji:</h3>
     <p>
-      - Zastareli msgHdrFromURI je bil zamenjan z messageURIToMsgHdr<br />
-      - Uporabite novo metodo za določanje izbir<br />
-      - Za pogovorno okno z možnostmi uporabite datoteko messages.json<br />
-      - Odstranite metodo gumba glave sporočila z amortizacijo<br /><br />
-      Opomba: Za tiskanje iz okna s sporočili uporabite kontekstni meni, ki ga dobite ob kliku z desno miškino
-      tipko.<br />
+      - Popravek: Z desno miškino tipko kliknite neizbrano sporočilo na seznamu sporočil za tiskanje<br />
+      - Dodano: gumb za tiskanje v podoknu s sporočili WebExtension<br />
+      - Popolna posodobitev jezika - @topoldo<br /><br />
     </p>
     <br />
     <h2 id="main_help">Pregled orodij za tiskanje NG</h2>
@@ -450,15 +447,15 @@
       Možnosti strani vam omogočajo nastavitev elementov, ko je predogled ali tiskanje končano. Te možnosti
       ostanejo shranjene med tiskanjem. Če se možnosti, nastavljene v orodju PrintingTools NG, spremenijo v
       predogledu tiskanja, to ne bo vplivalo na nadaljnje tiskanje. Nekaterih elementov ni mogoče nastaviti v
-      pogovornem oknu za predogled, med njimi so glave in noge. Drugi elementi se ne ohranijo v predogledu in
+      pogovornem oknu za predogled, med njimi so glave in noge. Drugi elementi se v predogledu ne ohranijo in
       jih je običajno treba nastaviti vsakič, ko je tiskanje končano. PrintingTools NG rešuje obe težavi.
     </p>
     <p>
       Predogled ne shrani obsegov strani. Tipičen primer uporabe je, ko želimo kot privzeto natisniti samo
       prvo stran e-pošte. Običajno bi bilo treba obsege strani vsakič spremeniti. Upoštevajte, da če obseg
       strani, nastavljen v orodju PrintingTools NG, ni veljaven, na primer presega število strani, je treba
-      obseg pred tiskanjem popraviti v predogledu. Obseg strani, nastavljen na »1«, bo vedno veljaven in
-      natisne prvo stran sporočila.
+      obseg pred tiskanjem popraviti v predogledu. Obseg strani, nastavljen na »1«, bo vedno veljaven in bo
+      natisnil prvo stran sporočila.
     </p>
     <p>Opombe:</p>
     <p>Možnost skaliranja omogoča nastavitev trajnega merila.</p>
@@ -520,7 +517,7 @@
       - Različica PrintingTools NG<br />
       - Različica Thunderbirda<br />
       - Operacijski sistem in različica<br />
-      - Izpis za odpravljanje napak (kopirano iz konzole za odpravljanje napak - dostop s Control-Shift-J)<br />
+      - Izpis za odpravljanje napak (kopiranje iz konzole za odpravljanje napak - dostop s Control-Shift-J)<br />
       - Opis korakov, ki vodijo do težave<br />
     </p>
     <h2 id="debug_options_help">Možnosti odpravljanja napak</h2>
