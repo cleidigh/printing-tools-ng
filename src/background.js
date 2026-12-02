@@ -232,8 +232,16 @@ async function cmd_print(ctxInfo, tab) {
 	});
 }
 
+async function msgDisplayOnClick(tab, info) {
+	let msg = await messenger.messageDisplay.getDisplayedMessage(tab.id)
+	// don't get ctx info so just build required selectedMessages
+	// from displayed message
+	cmd_print({selectedMessages: {messages: [msg]}}, tab)
+}
+
 await((async () => {
 	await messenger.menus.create(ptngMenuDef);
 })());
 
+browser.messageDisplayAction.onClicked.addListener(msgDisplayOnClick);
 browser.browserAction.onClicked.addListener(cmd_print);
