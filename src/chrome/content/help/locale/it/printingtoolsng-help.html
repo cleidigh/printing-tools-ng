@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="../../printingtoolsng-help.css" type="text/css" />
-    <title>Guida di PrintingTools NG</title>
+    <title>Guida di Printing Tools NG</title>
   </head>
   <body>
     <table style="width: 100%">
@@ -20,84 +20,84 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Note di rilascio:</h3>
     <p>
-      - Sostituito il metodo obsoleto msgHdrFromURI con messageURIToMsgHdr<br />
-      - Utilizzare un nuovo metodo per determinare le selezioni<br />
-      - Utilizzare messages.json per la finestra di dialogo delle opzioni<br />
-      - Rimuovere il metodo obsoleto del pulsante di intestazione del messaggio<br /><br />
-      Nota: utilizzare il menu contestuale del tasto destro del mouse per stampare da una finestra di
-      messaggio.<br />
+<ul>
+<li>Sostituito <i>msgHdrFromURI</i> (deprecato) con <b>messageURIToMsgHdr</b></li>
+<li>Nuovo metodo per determinare le selezioni</li>
+<li>Uso di <b>messages.json</b> nelle finestre di dialogo con le opzioni</li>
+<li>Rimosso il metodo del pulsante nell'intestazione del messaggio (deprecato)</li>
+</ul>
     </p>
     <br />
     <h2 id="main_help">Panoramica di PrintingTools NG</h2>
     <p>
-      PrintingTools NG consente numerose personalizzazioni per la stampa delle email. L&#39;estensione offre
+      PrintingTools NG consente numerose personalizzazioni per la stampa delle email. L’estensione offre
       molte opzioni sia per le intestazioni che per il corpo del messaggio. Inoltre, è possibile impostare
-      opzioni di pagina non disponibili nell&#39;anteprima di stampa standard di Thunderbird. È anche
-      possibile generare output in PDF con denominazione automatica tramite un sistema flessibile basato su
-      token.
+      opzioni di pagina non disponibili nell’anteprima di stampa standard di Thunderbird/Betterbird. È anche
+      possibile effettuare una stampa virtuale su PDF generando automaticamente il nome del file tramite un sistema flessibile basato su
+      <i>token</i>.
     </p>
     <h3 class="indent0">
-      Aggiunta del pulsante Stampa NG alla barra degli strumenti dell&#39;intestazione della posta
-      elettronica:
+      Aggiunta del pulsante “Stampa NG” alla barra degli strumenti dell’intestazione della posta
+      elettronica
     </h3>
     <p>
-      A partire dalla versione 115 di Thunderbird, il pulsante Print NG viene aggiunto automaticamente alla
-      barra degli strumenti unificata. Il pulsante può essere aggiunto anche alla barra degli strumenti
-      dell&#39;intestazione di posta elettronica per consentire sia l&#39;accesso alla stampa che alle opzioni
-      dal riquadro di posta. Inoltre, è possibile accedere alle opzioni tramite il pulsante a forma di chiave
-      inglese nella scheda dei componenti aggiuntivi dell&#39;estensione.
+      Il pulsante “Stampa NG” viene automaticamente aggiunto alla barra unificata degli strumenti a partire 
+      dalla versione 115 di Thunderbird/Betterbird. Il pulsante può essere aggiunto anche alla barra degli strumenti
+      dell’intestazione dei messaggi di posta elettronica per consentire sia l’accesso alla stampa che alle sue opzioni
+      dal pannello dei messaggi di posta elettronica. È anche possibile accedere alle opzioni tramite il pulsante a forma di chiave
+      inglese nella scheda dei componenti aggiuntivi dell’estensione.
     </p>
     <div class="indent0"><img src="resource://printingtoolsng/icons/toolbar-button.png" /></div>
     <br />
     <p>
-      Segui questi passaggi per posizionare il pulsante nella barra degli strumenti dell&#39;intestazione
-      della posta elettronica:
+     Per posizionare il pulsante “Stampa NG” nella barra degli strumenti dell’intestazione della posta elettronica,
+     seguire questi passaggi:
     </p>
     <div class="indent1">
-      <li>Fai clic sul pulsante Altro nella barra degli strumenti dell&#39;intestazione dell&#39;e-mail</li>
-      <li>Seleziona Personalizza... Si aprirà la finestra Personalizza barra degli strumenti</li>
-      <li>Individua il pulsante Stampa NG</li>
-      <li>Trascina e rilascia il pulsante nella posizione desiderata</li>
+      <li>Fare clic sul pulsante “Altro…” presente nella barra degli strumenti dell’intestazione dell’email</li>
+      <li>Selezionare “Personalizza…”; si aprirà la finestra “Personalizza barra degli strumenti”</li>
+      <li>Individuare il pulsante “Stampa NG”</li>
+      <li>Trascinare e rilasciare tale pulsante sulla barra nella posizione desiderata</li>
       <li>Utilizzare il pulsante per Stampa, Anteprima, Opzioni e Guida</li>
     </div>
     <h3 class="indent0">Scorciatoie da tastiera di PrintingTools NG</h3>
     <p>
-      PrintingTools rimappa la scorciatoia di stampa standard di Thunderbird in modo che richiami se stesso
-      anziché il tasto Stampa standard. Su Windows e Linux utilizzare Control-P, mentre su Mac utilizzare
-      Command-P. È anche possibile aprire la finestra di dialogo Opzioni con Control-Shift-P.
+      PrintingTools NG rimappa la scorciatoia di stampa standard di Thunderbird/Betterbird così da richiamare se stesso
+      anziché il tasto di Stampa standard. Con Windows e Linux si può utilizzare <b>Ctrl+p</b>, mentre con MacOS bisogna utilizzare
+      <b>CMD+p</b>. Usando invece la combinazione <b>Ctrl+Shift+P</b> è invece possibile aprire la finestra di dialogo delle <b>Opzioni</b>.
     </p>
     <h3 class="indent0">
-      Di seguito sono riportati alcuni esempi delle funzionalità di formattazione dell&#39;intestazione:
+      Esempio di alcune caratteristiche di formattazione dell’intestazione
     </h3>
     <div class="indent1">
-      <li>Stile personalizzato del bordo dell&#39;intestazione tramite CSS (in alto e in basso, blu)</li>
-      <li>Colore di sfondo dell&#39;intestazione</li>
-      <li>Intestazioni allineate</li>
-      <li>Ordine di intestazione personalizzato</li>
-      <li>Cartella del titolo della pagina e del messaggio</li>
-      <li>Elenco degli allegati con icone nell&#39;intestazione</li>
-      <li>Formato data completamente personalizzabile, formato internazionale</li>
+      <li>Stile personalizzato del bordo dell’intestazione tramite CSS (alto e basso, color blu)</li>
+      <li>Colore di sfondo dell’intestazione</li>
+      <li>Allineamento delle intestazioni</li>
+      <li>Ordinamento personalizzato delle intestazioni</li>
+      <li>Titolo della pagina e cartella del messaggio</li>
+      <li>Elenco degli allegati nell’intestazione ciascuno con la propria icona</li>
+      <li>Formato della Data completamente personalizzabile, formattazione di tipo internazionale</li>
     </div>
     <br />
     <div class="indent0"><img src="resource://printingtoolsng/icons/Ptngex1.png" /></div>
     <br />
-    <h2 id="customdate_format_help">Formato data personalizzato</h2>
+    <h2 id="customdate_format_help">Personalizzazione del Formato della Data</h2>
     <p>
-      L&#39;opzione data personalizzata consente il controllo completo sulla formattazione della data
-      utilizzata sia per la data di inizio che per la data di fine ricezione nelle intestazioni
-      dell&#39;e-mail. La data personalizzata offre diverse opzioni localizzate che consentono di utilizzare
-      praticamente qualsiasi formato. Si noti che la stringa della data personalizzata può includere
-      separatori, caratteri letterali, inclusi caratteri Unicode, insieme ai token di data/ora elencati di
-      seguito.<br /><br />
-      Nota: i risultati della data personalizzata negli esempi seguenti varieranno in base alla data
-      effettiva, alle impostazioni locali e al fuso orario dell&#39;utente.
+      L’opzione di personalizzazione della data consente un controllo completo della sua formattazione 
+      nelle intestazioni dell’e-mail, sia per quanto riguarda la data (di spedizione ???) che della data di ricezione.
+      La personalizzazione della data offre molteplici opzioni riguardanti la localizzazione consentendo la creazione 
+      di quasi tutti i formati possibili.<br>
+      Si noti che la stringa di personalizzazione della data può includere sia diverse tipologie di separatori, sia lettere (compresi
+      i caratteri Unicode), il tutto mescolato con i diversi tipi di data/ora elencati qui di seguito.<br /><br />
+      <u>Nota</u>: l’aspetto personalizzato della data quale appare negli esempi successivi sarà diverso in funzione della data 
+      effettiva, delle impostazioni locali e del fuso orario dell’utente.
     </p>
     <br />
-    <h3 class="indent0">Esempi:</h3>
+    <h3 class="indent0">Esempi</h3>
     <table class="dateformat-table">
       <thead>
         <tr>
-          <td>Stringa di data</td>
+          <td>Stringa della data</td>
           <td>Risultato</td>
           <td>Nota</td>
         </tr>
@@ -105,54 +105,54 @@
       <tr>
         <td><code class="code1 notranslate">%Y%0%m%1%d%2 %a %t %H:%M:%S [GMT %z]</code></td>
         <td class="notranslate">2022年04月20日 水 JST 16:06:45 [GMT +0900]</td>
-        <td>ja locale con letterali</td>
+        <td>localizzazione <b>ja</b> con lettere</td>
       </tr>
       <tr>
         <td><code class="code1 notranslate">%Y%0%m%1%d%2 %a %t %H:%M:%S</code></td>
         <td class="notranslate">2022년04월20일 수 KST 16:11:06</td>
-        <td>ko locale con letterali</td>
+        <td>localizzazione <b>ko</b>  con lettere</td>
       </tr>
       <tr>
         <td><code class="code1 notranslate">%Y%0%m%1%d%2 %a %H:%M:%S %Z</code></td>
         <td class="notranslate">2022年04月20日 周三 18:01:42 北京时间</td>
-        <td>locale zh-CN, giorno corto</td>
+        <td>localizzazione <b>zh-CN</b> con giorno in formato breve</td>
       </tr>
       <tr>
         <td><code class="code1 notranslate">%Y%0%m%1%d%2 %A %H:%M:%S %t</code></td>
         <td class="notranslate">2022年04月20日 星期三 18:01:42 CST</td>
-        <td>zh-TW locale, giornata lunga</td>
+        <td>localizzazione <b>zh-TW</b> con giorno in formato lungo</td>
       </tr>
       <tr>
         <td><code class="code1 notranslate">%d.%m.%Y %H:%M:%S %t</code></td>
         <td class="notranslate">20.04.2022 18:01:42 CET</td>
-        <td>separatori di punti</td>
+        <td>separazione a mezzo di punti</td>
       </tr>
       <tr>
         <td><code class="code1 notranslate">%a, %b %d %Y %H:%M:%S</code></td>
         <td class="notranslate">Mi, Apr 20 2022 18:01:42</td>
-        <td>de locale, short day/month</td>
+        <td>localizzazione <b>de</b>, giorno/mese in formato breve</td>
       </tr>
       <tr>
         <td><code class="code1 notranslate">%A, %B %d %Y (%H:%M:%S) %t</code></td>
         <td class="notranslate">Wednesday, April 20 2022 (18:01:42) EDT</td>
-        <td>locale en-US, giorno/mese lungo</td>
+        <td>localizzazione <b>en-US</b>, giorno/mese in formato lungo</td>
       </tr>
     </table>
     <br />
     <p>
-      Il formato data personalizzato utilizza sequenze % che corrispondono alla funzionalità di tipo Unix
-      della funzione <code>strftime()</code> . Si basa su una versione JavaScript di
-      <a class="link1" href="http://man7.org/linux/man-pages/man3/strftime.3.html"><code>strftime()</code></a>
-      , una funzione per formattare data e ora.<br />
-      Versione della funzione strftime() realizzata da TH Doan (https://thdoan.github.io/strftime/)<br />
+      Il formato-data personalizzato utilizza sequenze di <code>%</code> corrispondenti alla funzione unix <code>strftime()</code>,
+      funzione utilizzata per formattare data e ora. Si tratta infatti di una <a class="link1" 
+      href="http://man7.org/linux/man-pages/man3/strftime.3.html">versione JavaScript</a> di <code>strftime()</code>,
+      realizzata da <a class="link1" href="https://thdoan.github.io/strftime/">TH Doan</a>.<br />
     </p>
     <br />
-    <h3 style="margin-left: 30px">Descrizioni delle sequenze di conversione</h3>
+    <h3 class="indent0">Esempi</h3>
     <table class="dateformat-table">
+    <h3 style="margin-left: 30px">Descrizione delle sequenze di conversione</h3>
       <thead>
         <tr>
-          <th>Sequenza</th>
-          <th>Descrizione</th>
+          <th align = "left">Sequenza</th>
+          <th align = "left">Descrizione</th>
         </tr>
       </thead>
       <tbody>
@@ -174,11 +174,11 @@
         </tr>
         <tr>
           <td><code class="code1">%c</code></td>
-          <td>Rappresentazione della data e dell&#39;ora preferite (UTC) per la località corrente.</td>
+          <td>Rappresentazione della data e dell’ora preferite (UTC) per le impostazioni locali correnti.</td>
         </tr>
         <tr>
           <td><code class="code1">%C</code></td>
-          <td>Numero del secolo (anno/100) come numero intero a 2 cifre.</td>
+          <td>Numero del secolo (= anno/100) come numero intero a 2 cifre.</td>
         </tr>
         <tr>
           <td><code class="code1">%d</code></td>
@@ -190,157 +190,159 @@
         </tr>
         <tr>
           <td><code class="code1">%F</code></td>
-          <td>Formato data ISO 8601 (equivalente a <code class="code1">%Y-%m-%d</code> ).</td>
+          <td>Formato data basato sullo standard ISO 8601 (equivalente a <code class="code1">%Y-%m-%d</code> ).</td>
         </tr>
         <tr>
           <td><code class="code1">%G</code></td>
-          <td>
-            Anno basato sulla settimana ISO 8601 con secolo come numero decimale. L&#39;anno a 4 cifre
-            corrisponde al numero della settimana ISO (vedi <code class="code1">%V</code> ). Ha lo stesso
-            formato e valore di <code class="code1">%Y</code> , tranne per il fatto che se il numero della
-            settimana ISO appartiene all&#39;anno precedente o successivo, viene utilizzato quell&#39;anno.
+          <td>Anno basato sulle settimane, secondo lo standard ISO 8601 con il secolo espresso come numero decimale. Le 4 cifre dell'anno corrispondono al numero ISO  della settimana (vedi <code class="code1">%V</code>).
+              Questo ha lo stesso formato e valore di <code class="code1">%Y</code>, tranne per il fatto che se il numero della settimana ISO appartiene
+              all’anno precedente o al successivo, viene usato tale anno.
           </td>
         </tr>
         <tr>
           <td><code class="code1">%g</code></td>
           <td>
-            Simile a <code class="code1">%G</code> , ma senza secolo, ovvero con un anno a due cifre (00-99).
+            Simile a <code class="code1">%G</code>, ma senza secolo, ovvero l’anno è a due cifre (00-99).
           </td>
         </tr>
         <tr>
           <td><code class="code1">%H</code></td>
           <td>
-            Ora espressa come numero decimale utilizzando il formato orario a 24 ore (intervallo da 00 a 23).
-            Vedi anche <code class="code1">%k</code> .
+            Ora espressa come numero decimale utilizzando il formato orario di 24 ore (intervallo da 00 a 23).
+            Vedi anche <code class="code1">%k</code>.
           </td>
         </tr>
         <tr>
           <td><code class="code1">%I</code></td>
           <td>
-            Ora espressa come numero decimale utilizzando il formato orario a 12 ore (intervallo da 01 a 12).
-            Vedi anche <code class="code1">%l</code> .
+            Ora espressa come numero decimale utilizzando il formato orario di 12 ore (intervallo da 01 a 12).
+            Vedi anche <code class="code1">%l</code>.
           </td>
         </tr>
         <tr>
           <td><code class="code1">%j</code></td>
-          <td>Giorno dell&#39;anno espresso come numero decimale (intervallo da 001 a 366).</td>
+          <td>Giorno dell’anno espresso come numero decimale (intervallo da 001 a 366).</td>
         </tr>
         <tr>
           <td><code class="code1">%k</code></td>
           <td>
-            Ora espressa come numero decimale utilizzando il formato orario a 24 ore (intervallo da 0 a 23).
-            Vedi anche <code class="code1">%H</code> .
+            Ora espressa come numero decimale utilizzando il formato orario di 24 ore (intervallo da 0 a 23).
+            Vedi anche <code class="code1">%H</code>.
           </td>
         </tr>
         <tr>
           <td><code class="code1">%l</code></td>
           <td>
-            Ora espressa come numero decimale utilizzando il formato orario a 12 ore (intervallo da 1 a 12).
-            Vedi anche <code class="code1">%I</code> .
+            Ora espressa come numero decimale utilizzando il formato orario di 12 ore (intervallo da 1 a 12).
+            Vedi anche <code class="code1">%I</code>.
           </td>
         </tr>
         <tr>
           <td><code class="code1">%m</code></td>
-          <td>Mese espresso come numero decimale (intervallo da 01 a 12).</td>
+          <td>Mese espresso come numero decimale (intervallo da 01 a 12).
+          </td>
         </tr>
         <tr>
           <td><code class="code1">%n</code></td>
-          <td>Mese espresso come numero decimale (da 1 a 12).</td>
+          <td>Mese espresso come numero decimale (intervallo da 1 a 12).</td>
         </tr>
         <tr>
           <td><code class="code1">%M</code></td>
-          <td>Minuto espresso come numero decimale (intervallo da 00 a 59).</td>
+          <td>Minuti espressi come numero decimale (intervallo da 00 a 59).</td>
         </tr>
         <tr>
           <td><code class="code1">%p</code></td>
           <td>
-            A seconda del valore orario indicato, viene utilizzato &quot;AM&quot; o &quot;PM&quot;.
-            Mezzogiorno viene considerato come &quot;PM&quot; e mezzanotte come &quot;AM&quot;.
+            A seconda del valore orario indicato, viene utilizzato “AM” o “PM”.
+            Mezzogiorno viene considerato come “PM” e mezzanotte come “AM”.
           </td>
         </tr>
         <tr>
           <td><code class="code1">%P</code></td>
-          <td>Come <code class="code1">%p</code> ma in minuscolo (&quot;am&quot; o &quot;pm&quot;).</td>
+          <td>Come <code class="code1">%p</code> ma in lettere minuscole (“am” o “pm”).
+		  </td>
         </tr>
         <tr>
           <td><code class="code1">%s</code></td>
-          <td>Numero di secondi trascorsi dall&#39;epoca 1970-01-01 00:00:00 +0000 (UTC).</td>
+          <td>Numero di secondi trascorsi dalla data iniziale informatica (<i>Epoch</i>): 1970-01-01 00:00:00 +0000 (UTC).</td>
         </tr>
         <tr>
           <td><code class="code1">%S</code></td>
-          <td>In secondo luogo, come numero decimale (intervallo da 00 a 59).</td>
+          <td>Secondo, espresso come numero decimale (intervallo da 00 a 59).</td>
         </tr>
         <tr>
           <td><code class="code1">%u</code></td>
           <td>
             Giorno della settimana espresso in forma decimale (intervallo da 1 a 7), dove 1 corrisponde al
-            lunedì. Vedi anche <code class="code1">%w</code> .
+            lunedì. Vedi anche <code class="code1">%w</code>.
           </td>
         </tr>
         <tr>
           <td><code class="code1">%V</code></td>
           <td>
-            Numero della settimana ISO 8601 dell&#39;anno corrente espresso come numero decimale (intervallo
-            da 01 a 53), dove la settimana 1 è la prima settimana del nuovo anno ad avere almeno 4 giorni
-            (ovvero, il primo giovedì).
+            Numero della settimana dell’anno corrente secondo lo standard ISO 8601, espresso come numero decimale (intervallo da 01 a
+            53) e in cui la <b>settimana 1</b> è la prima settimana del nuovo anno in cui ci sono <i>almeno</i> 4 giorni. In sostanza, il
+            l’anno deve iniziare di <b>giovedì</b> o un giorno ad esso precedente (lunedì, martedì, mercoleledì).
           </td>
         </tr>
         <tr>
           <td><code class="code1">%w</code></td>
           <td>
-            Giorno della settimana espresso in forma decimale (intervallo da 0 a 6), con 0 per la domenica.
-            Vedi anche <code class="code1">%u</code> .
+            Giorno della settimana espresso in forma decimale (intervallo da 0 a 6), in cui il numero 0 corrisponde alla domenica.
+            Vedi anche <code class="code1">%u</code>
           </td>
         </tr>
         <tr>
           <td><code class="code1">%x</code></td>
-          <td>Rappresentazione della data preferita per la località corrente, senza l&#39;ora.</td>
+          <td>Rappresentazione della data preferita per le impostazioni locali correnti, senza indicazione dell’ora.</td>
         </tr>
         <tr>
           <td><code class="code1">%X</code></td>
-          <td>Rappresentazione dell&#39;ora preferita per la località corrente, senza la data.</td>
+          <td>Rappresentazione dell’ora preferita per le impostazioni locali correnti, senza indicazione della data.</td>
         </tr>
         <tr>
           <td><code class="code1">%y</code></td>
-          <td>Anno espresso come numero decimale senza secolo (intervallo da 00 a 99).</td>
+          <td>Anno espresso come numero decimale senza il secolo (intervallo da 00 a 99).</td>
         </tr>
         <tr>
           <td><code class="code1">%Y</code></td>
-          <td>Anno espresso come numero decimale, secolo incluso.</td>
+          <td>Anno espresso come numero decimale, secolo incluso</td>
         </tr>
         <tr>
           <td><code class="code1">%z</code></td>
           <td>
-            Il fuso orario numerico <code class="code1">+hhmm</code> o
-            <code class="code1">-hhmm</code> (ovvero, l&#39;offset di ore e minuti rispetto all&#39;UTC).
+           Fuso orario numerico <code class="code1">+hhmm</code> o
+            <code class="code1">-hhmm</code>, ovvero, l’<i>offset</i> (la differenza) di ore e minuti rispetto all’UTC (<b>Universal</b> <b>Time</b> <b>Coordinated</b> ).
           </td>
         </tr>
         <tr>
           <td><code class="code1">%Z</code></td>
-          <td>Nome o abbreviazione del fuso orario.</td>
+          <td>Nome o abbreviazione del fuso orario</td>
         </tr>
         <tr>
           <td><code class="code1">%t</code></td>
-          <td>Abbreviazione del fuso orario.</td>
+          <td>Abbreviazione del fuso orario</td>
         </tr>
         <tr>
           <td><code class="code1">%0</code></td>
-          <td>Anno letterale. Localizzato, principalmente per le località asiatiche. (zh-CN: 年, ko: 년)</td>
+          <td>Anno in forma letterale. Impostazione locale principalmente per contesti asiatici (zh-CN: 年, ko: 년).</td>
         </tr>
         <tr>
           <td><code class="code1">%1</code></td>
-          <td>Mese letterale. Localizzato, principalmente per le località asiatiche. (zh-TW: 月, ko: 월)</td>
+          <td>Mese in forma letterale. Impostazione locale principalmente per contesti asiatici (zh-TW: 月, ko: 월).</td>
         </tr>
         <tr>
           <td><code class="code1">%2</code></td>
           <td>
-            Indica il giorno nella sua forma letterale. Localizzato, principalmente per contesti asiatici.
-            (ja: 日, ko: 일)
+            Giorno in forma letterale. Impostazione locale principalmente per contesti asiatici (ja: 日, ko: 일).
           </td>
         </tr>
       </tbody>
     </table>
-    <h3 class="indent0">Note sulla compatibilità:</h3>
+
+
+
+    <h3 class="indent0">Note di compatibilità:</h3>
     <ul>
       <li><code class="code1">%c</code> - la stringa formattata è leggermente diversa</li>
       <li>
@@ -352,7 +354,7 @@
       <li><code class="code1">%h</code> - non implementato (utilizzare <code class="code1">%b</code> )</li>
       <li><code class="code1">%k</code> - lo spazio non viene aggiunto</li>
       <li>
-        <code class="code1">%n</code> - come <code class="code1">%m</code> , ma senza zero iniziale (usa
+        <code class="code1">%n</code> - come <code class="code1">%m</code> , ma senza zero iniziale (usare
         <code class="code1">\n</code> per la nuova riga)
       </li>
       <li><code class="code1">%O</code> - non implementato</li>
@@ -370,220 +372,217 @@
       <li><code class="code1">%%</code> - non implementato (utilizzare <code class="code1">%</code> )</li>
     </ul>
     <br />
-    <h2 id="pdf_output_help">Output PDF e denominazione automatica dei file</h2>
+    <h2 id="pdf_output_help">Stampa su PDF e denominazione automatica dei file</h2>
     <p>
-      Ora è possibile assegnare automaticamente un nome ai file PDF in uscita utilizzando un sistema di token
-      e salvarli in una directory di output predefinita. Questa funzione è particolarmente utile quando si
-      stampano più email selezionate, in quanto non è necessario scegliere un nome e una posizione per
+      Ora è possibile effettuare una “Stampa su PDF” assegnando automaticamente un nome ai PDF 
+      e stabilendo una specifica cartella in cui vengano salvati. Ciò risulta particolarmente utile quando si selezionano
+      e si stampano più email, poiché non è necessario scegliere un nome e una cartella per
       ciascuna email.
     </p>
     <p />
     <p>
-      Abilita la directory di output PDF e scegli una directory in cui salvare il file. Il nome del file di
-      output seguirà il formato configurato.
+      Per poter fare ciò è innanzitutto necessario attivare la stampa su PDF e scegliere la cartella in cui salvare i PDF. Il nome del file
+      seguirà automaticamente il formato configurato per la sua creazione.
     </p>
     <p />
     <p>
-      Il formato del nome file è costituito da token e da eventuali caratteri statici come separatori o spazi
-      bianchi. La formattazione estesa del nome file utilizza i token. Il nome file esatto può essere
-      costruito utilizzando i token e qualsiasi testo o carattere valido per un nome file. I caratteri non
-      validi sono: <code>| * : &lt; &gt; ? \ / &quot;</code>
+      Il formato del nome del file è costituito da <i>token</i> (= variabili) e da qualsivoglia carattere statico quali separatori o spazi
+      vuoti. La formattazione estesa del nome del file utilizza i token. L’esatto nome del file può essere
+      creato utilizzando i token e qualsiasi altro carattere di testo valido per un nome di file. Caratteri <b>non
+      validi</b> sono: <code1>| * : &lt; &gt; ? \ / &quot;</code>
     </p>
     <p />
     <p>
-      Il formato predefinito del nome è: ${subject}, che corrisponde semplicemente all&#39;oggetto
-      dell&#39;email.
+      Il formato predefinito del nome del file è: <code1>${subject}</code> che corrisponde semplicemente all’Oggetto
+      dell’email.
     </p>
-    <p />
-    <p>Esempi</p>
-    <p>
-      <span class="notranslate"><code>${subject}</code></span> - Il formato predefinito, oggetto
-      dell&#39;email<br />
+    <h4>Esempi</h4>
+      <span class="notranslate"><code>${subject}</code></span> - Il formato predefinito, cioè l’oggetto della 
+      email<br />
       <span class="notranslate"><code>${prefix}_${date_custom}_${sender}</code></span> - Utilizza il formato
       data personalizzato invece di quello predefinito<br />
-      <span class="notranslate"><code>${subject}-GmailMsg-${date}-${index}</code></span> - Con del testo
+      <span class="notranslate"><code>${subject}-GmailMsg-${date}-${index}</code></span> - Contiene anche del testo
       personalizzato<br />
     </p>
     <p>
-      La tabella seguente descrive l&#39;insieme completo dei token utilizzabili nel formato del nome file.
+      La tabella seguente descrive l’insieme completo dei token utilizzabili per definire il formato del nome file.
     </p>
     <table class="token-table">
       <tr>
-        <td>Token</td>
-        <td>Descrizione</td>
+        <th align = "left">Token</th>
+        <th align = "left">Descrizione</th>
       </tr>
       <tr>
         <td class="notranslate"><code>${subject}</code></td>
-        <td>L&#39;oggetto del messaggio.</td>
+        <td>Oggetto del messaggio.</td>
       </tr>
       <tr>
         <td class="notranslate"><code>${sender}</code></td>
-        <td>Il nome del mittente del messaggio.</td>
+        <td>Nome del mittente del messaggio.</td>
       </tr>
       <tr>
         <td class="notranslate"><code>${recipient}</code></td>
-        <td>Il nome del destinatario del messaggio.</td>
+        <td>Nome del destinatario del messaggio.</td>
       </tr>
       <tr>
         <td class="notranslate"><code>${sender_email}</code></td>
-        <td>L&#39;indirizzo e-mail del mittente del messaggio.</td>
+        <td>Indirizzo e-mail del mittente del messaggio.</td>
       </tr>
       <tr>
         <td class="notranslate"><code>${recipient_email}</code></td>
-        <td>L&#39;indirizzo e-mail del destinatario del messaggio.</td>
+        <td>Indirizzo e-mail del destinatario del messaggio.</td>
       </tr>
       <tr>
         <td class="notranslate"><code>${smart_name}</code></td>
         <td>
-          I destinatari se il messaggio si trova nella cartella Posta inviata, altrimenti il nome del mittente
+          I destinatari se il messaggio si trova nella cartella <i>Posta inviata</i>, altrimenti il nome del mittente.
         </td>
       </tr>
       <tr>
         <td class="notranslate"><code>${index}</code></td>
-        <td>Il numero indice del messaggio.</td>
+        <td>Numero d’indice del messaggio.</td>
       </tr>
       <tr>
         <td class="notranslate"><code>${prefix}</code></td>
-        <td>Il valore dell&#39;opzione del testo del prefisso.</td>
+        <td>Valore assegnato all’opzione testo di prefisso.</td>
       </tr>
       <tr>
         <td class="notranslate"><code>${suffix}</code></td>
-        <td>Il valore dell&#39;opzione di testo del suffisso.</td>
+        <td>Valore assegnato all’opzione testo di suffisso.</td>
       </tr>
       <tr>
         <td class="notranslate"><code>${date}</code></td>
-        <td>Il formato data standard. Il formato predefinito è: AAAA MM GG AH mm</td>
+        <td>Formato data standard. Il formato predefinito è: AAAA MM GG AH mm</td>
       </tr>
       <tr>
         <td class="notranslate"><code>${date_custom}</code></td>
         <td>
-          Formato data personalizzato. Consultare la sezione relativa alla formattazione personalizzata della
-          data.
+          Formato data personalizzato. Si veda la sezione relativa alla “Personalizzazione del formato della
+          Data”.
         </td>
       </tr>
       <tr>
         <td class="notranslate"><code>${messageID}</code></td>
-        <td>L&#39;ID univoco del messaggio (Message-ID) dell&#39;e-mail.</td>
+        <td>L’identificativo univoco del messaggio o <i>Message-ID</i> dell’e-mail.</td>
       </tr>
     </table>
     <br />
-    <h2 id="print_options_help">Opzioni di stampa e pagina</h2>
+    <h2 id="print_options_help">Opzioni di stampa e di pagina</h2>
     <p>
-      Queste opzioni consentono di impostare la stampante predefinita e le opzioni di stampa per ogni singola
-      pagina. È inoltre possibile attivare la modalità silenziosa, in cui la finestra di anteprima non viene
-      visualizzata e la stampa viene eseguita immediatamente.
+      Queste opzioni consentono di impostare una stampante predefinita nonché le opzioni di stampa per ogni singola
+      pagina. È anche possibile attivare la “modalità silente”, in cui non compare alcuna finestra di anteprima
+      e la stampa viene eseguita immediatamente.
     </p>
     <p>
       Le opzioni di pagina consentono di impostare gli elementi sia in fase di anteprima che di stampa. Queste
-      opzioni rimangono invariate anche dopo la stampa. Se le opzioni impostate in PrintingTools NG vengono
-      modificate nell&#39;anteprima di stampa, non avranno effetto sulle stampe successive. Alcuni elementi
-      non sono impostabili nella finestra di dialogo di anteprima, tra cui intestazioni e piè di pagina. Altri
-      elementi non vengono mantenuti dall&#39;anteprima e normalmente dovrebbero essere impostati ogni volta
-      che si effettua una stampa. PrintingTools NG risolve entrambi questi problemi.
+      opzioni rimangono invariate fra le stampe. Se le opzioni impostate in PrintingTools NG vengono
+      modificate solo a livello dell’anteprima di stampa, non avranno comunque effetto sulle stampe successive.
+      Nelle opzioni di stampa di Thundrbird/Betterbird, alcuni elementi non sono disponibili nella finestra di anteprima;
+      tra di essi vi sono le intestazioni e i piè di pagina. Altri elementi non vengono mantenuti dall’anteprima
+      e normalmente devono essere reimpostati ogni volta che si effettua una stampa.
+      PrintingTools NG risolve entrambi questi problemi.
     </p>
     <p>
-      Un elemento non salvato dall&#39;anteprima è l&#39;intervallo di pagine. Un caso d&#39;uso tipico è
-      quello in cui si desidera stampare solo la prima pagina di un&#39;e-mail come impostazione predefinita.
-      Normalmente, sarebbe necessario modificare l&#39;intervallo di pagine ogni volta. Si noti che se un
-      intervallo di pagine impostato in PrintingTools NG non è valido, ad esempio perché supera il numero di
-      pagine consentito, sarà necessario correggerlo nell&#39;anteprima prima della stampa. Un intervallo di
-      pagine impostato su &quot;1&quot; sarà sempre valido e stamperà la prima pagina del messaggio.
+      Un elemento dall’anteprima che non può essere salvato è l’intervallo di pagine da stampare. Un caso d’uso tipico è
+      quello in cui si desidera stampare, come impostazione predefinita, solo la prima pagina di una e-mail.
+      Normalmente, sarebbe necessario definire l’intervallo di pagine ad ogni stampa. Si noti inoltre che, se
+      in PrintingTools NG viene impostato un intervallo di pagine non valido perché, per esempio, eccede 
+      quello possibile, sarà necessario correggerlo nell’anteprima prima della stampa. L’intervallo di
+      pagine impostato su “<b>1</b>” sarà sempre valido e stamperà la prima pagina del messaggio.
     </p>
-    <p>Note:</p>
-    <p>L&#39;opzione di ridimensionamento consente di impostare un ridimensionamento permanente.</p>
+    <p><b>Note:</b></p>
+    <p>L’opzione del <i>Fattore di scala</i> ne consente l’impostazione in modalità permanente.</p>
     <p>
-      Gli intervalli di pagine vengono descritti nello stesso modo dell&#39;anteprima. Ad esempio: 1, 1-2,
-      3-4, 5. Si noti che se un intervallo di pagine preimpostato non è valido per un determinato messaggio,
-      l&#39;anteprima visualizzerà un errore.
+      Gli intervalli di pagine vengono descritti come l’anteprima. Ad esempio: <b>1</b> oppure <b>1-2</b>,
+      o anche <b>3-4,5</b>. Si noti inoltre che se un intervallo di pagine preimpostato non è valido per un determinato messaggio,
+      l’anteprima visualizzerà un errore.
     </p>
     <p>
       I margini possono essere impostati utilizzando le unità di misura appropriate per le impostazioni locali
-      dell&#39;utente, ovvero pollici o millimetri (in o mm). Si noti che, a causa di errori di
-      arrotondamento, alcuni valori in mm potrebbero presentare piccole differenze.
+      dell’utente, ovvero pollici (<b>in</b>) o millimetri (<b>mm</b>). Si noti che, a causa di errori di
+      arrotondamento, alcuni valori espressi in millimetri potrebbero presentare piccole differenze rispetto a quelle in pollici.
     </p>
     <p></p>
     <p>
-      È possibile impostare intestazioni e piè di pagina per includere diverse variabili di messaggio,
-      elencate di seguito. Inoltre, è possibile inserire anche testo libero. Per non stampare intestazioni o
-      piè di pagina e risparmiare spazio di stampa, è sufficiente lasciare vuoti tutti i campi.
+      Le intestazioni e i piè di pagina possono essere impostati così da includere nel messaggio diverse <i>variabili</i>,
+      elencate qui sotto e si può anche anche introdurre del <i>testo libero</i>. Se invece non si vogliono stampare intestazioni
+      e/o piè di pagina, risparmiando così spazio di stampa, è sufficiente lasciare vuoti tutti i campi.
     </p>
     <div class="indent1">
       <li>&amp;D = Data di stampa</li>
       <li>&amp;MD = Data del messaggio</li>
       <li>&amp;P = Numero di pagina</li>
-      <li>&amp;PT = Numero di pagina con totale (“3 di 5”)</li>
-      <li>&amp;T = Titolo della pagina (Oggetto del messaggio)</li>
-      <li>&amp;U = URL (L&#39;URL del messaggio)</li>
+      <li>&amp;PT = Numero di pagina con totale (per esempio: “3 di 5”)</li>
+      <li>&amp;T = Titolo della pagina (cioè: Oggetto del messaggio)</li>
+      <li>&amp;U = URL (URL del messaggio)</li>
     </div>
     <h2 id="advanced_options_help">Opzioni avanzate</h2>
     <p>
-      Si tratta di opzioni che consentono di configurare gli elementi di stampa oltre le impostazioni di base
-      dell&#39;interfaccia utente. Le opzioni si trovano nella sezione &quot;Opzioni avanzate&quot; della
-      scheda &quot;Varie&quot; e sono contrassegnate da tag separati da spazi.<br />
-      Di seguito sono riportati i tag e i formati delle opzioni:<br /><br />
-      <b>Aggiungi l&#39;ID del messaggio alla fine del tag di intestazione:</b><br /><br />
-      <b>addMessageIdToHdr</b><br /><br />
-      <b>Imposta la larghezza della colonna per il tag di intestazione:</b><br /><br />
-      <b>hdrColWidth: <i>nnn</i></b> Dove <i>nnn</i> è il numero di pixel<br /><br />
-      <b>Margini di intestazione e piè di pagina:</b><br /><br />
-      P: <i>nome-stampante</i> ::S: <i>nome-opzione</i> = <i>valore</i><br /><br />
-      Il nome della stampante ha gli spazi sostituiti da trattini bassi e la funzione integrata Salva in PDF è
-      Mozilla_Save_to_PDF<br /><br />
-      Un altro esempio: Microsoft_Print_to_PDF<br /><br />
-      Le attuali possibilità per il nome dell&#39;opzione sono:<br />
-      <span class="notranslate">edges, edgeTop, edgeBottom, edgeLeft, edgeRight</span><br /><br />
-      <span class="notranslate">edges</span> è una pseudo opzione che imposta tutti i margini dei bordi allo
-      stesso valore. I margini dei bordi sono espressi in pollici.<br /><br />
-      Esempi:<br /><br />
-      P:Mozilla_Save_to_PDF::S:edges=0.25<br />
-      P:Microsoft_Print_to_PDF::S:edgeTop=0.1<br /><br />
-      Se si desidera impostare tutti i margini dei bordi a 0,10 pollici tranne il bordo superiore a 0,25
-      pollici, inserire quanto segue:<br /><br />
-      P:Mozilla_Save_to_PDF::S:edges=0.10 P:Mozilla_Save_to_PDF::S:edgeTop=0.25
-    </p>
+      Sono quelle opzioni che consentono una configurazione più granulare di elementi di stampa rispetto a ciò che è disponibile 
+      nell’interfaccia-utente standard. Si trovano nella scheda “<b>Varie</b>” delle Opzioni, nella sezione “<i>Opzioni avanzate</i>”
+      e si ottengono utilizzando dei contrassegni (<i>tag</i>) separati da spazi.
+      Qui sotto sono riportati i <i>tag</i> e il formato con cui si debbono usare.<br /><br />
+	  <ol>
+		<li>Aggiunta di <i>Message-ID</i> dopo il contrassegno delle intestazioni: <b>addMessageIdToHdr</b></li><br />
+		<li>Impostazione dell’<i>ampiezza della colonna</i> per il contrassegno delle intestazioni: <b>hdrColWidth: <i>nnn</i></b></li>
+		dove <i>nnn</i> rappresenta il numero di pixel di ampiezza.<br /><br />
+		<li><i>Margini per l’intestazione e per il piè di pagina</i>: <b>P:</b><i>nome-stampante</i>::<b>S</b>:<i>nome-opzione</i>=<i>valore</i></li>
+		dove:
+			<ul>
+			<li><i>Nome stampante</i>: gli spazi nel nome della stampante vengono sostituiti da trattini bassi (<i>underscore</i>)<br />
+			Se si utilizza la funzione integrata <b>Salva in PDF</b> nomi validi sono: <i>Mozilla_Save_to_PDF</i> oppure <i>Microsoft_Print_to_PDF</i>.</li>
+			<li><i>Nome dell’opzione</i>: le attuali possibilità sono:
+			<span class="notranslate"><i>edges</i>, <i>edgeTop</i>, <i>edgeBottom</i>, <i>edgeLeft</i>, <i>edgeRight</i></span><br />
+			<span class="notranslate">dove <i>edges</i></span> è una pseudo opzione che imposta tutti i margini dei bordi allo stesso valore.<br /></li>
+			<li><i>Valore dei margini dei bordi</i>: sono espressi in pollici.</li><br />
+			</ul>
+      Esempi:<br />
+      <ul>
+	  <li>P:Mozilla_Save_to_PDF::S:edges=0.25</li>
+      <li>P:Microsoft_Print_to_PDF::S:edgeTop=0.1</li>
+      Se si desidera impostare tutti i margini dei bordi a 0,10 pollici tranne il bordo superiore che si vuole a 0,25 pollici, inserire quanto segue:<br />
+      <li>P:Mozilla_Save_to_PDF::S:edges=0.10 P:Mozilla_Save_to_PDF::S:edgeTop=0.25</li>
+    <ul>
+	</ol>
+	</p>
+	
     <h2>Supporto</h2>
     <p>
-      Segnala eventuali problemi o richieste di nuove funzionalità nel repository GitHub dell&#39;estensione:
-      <a class="link1" href="https://github.com/cleidigh/printing-tools-ng/issues">PrintingTools NG Issues</a
-      ><br /><br />
-      In caso di segnalazioni di bug, si prega di includere le seguenti informazioni per facilitare la
+      Si prega di segnalare eventuali problemi o di richiedere nuove funzionalità nel sito GitHub dell’estensione:
+      <a class="link1" href="https://github.com/cleidigh/printing-tools-ng/issues">PrintingTools NG</a
+      ><br />
+      Quando si segnalano bug, si prega di includere le seguenti informazioni per facilitare la
       risoluzione del problema:<br />
-      - PrintingTools versione NG<br />
-      - Versione Thunderbird<br />
-      - Sistema operativo e versione<br />
-      - Output di debug (copia dalla console di debug - accesso tramite Control-Shift-J)<br />
-      - Descrizione delle fasi che hanno portato al problema<br />
+	  <ul>
+	  <li>Versione di PrintingTools NG</li>
+      <li>Versione di Thunderbird/Betterbird</li>
+      <li>Tipo di Sistema operativo e sua versione</li>
+      <li>Copia dal contenuto della console di debug (cui si accede con la scorciatoia Ctrl+Shift+J<</li>
+      <li>Descrizione delle fasi che hanno portato al problema</li>
+	  </ul>
     </p>
     <h2 id="debug_options_help">Opzioni di debug</h2>
     <p>
-      Le opzioni di debug sono un insieme di parole chiave che vengono inserite come un elenco separato da
-      spazi. Queste opzioni vengono generalmente utilizzate per l&#39;output di debug della console, ma
-      possono essere impiegate anche per test o modalità diverse.
+      Le opzioni di debug costituiscono un elenco di parole-chiave separato da spazi.
+	  Vengono generalmente utilizzate per ottenere una visualizzazione del debug sulla console, ma
+      possono essere impiegate anche per effettuare dei test o per altri motivi. Queste parole-chiave sono:<br>
     </p>
     <div class="indent1">
-      <li>
-        <code class="notranslate">initialsource</code> - mostra il codice sorgente del messaggio prima che
-        PTNG esegua qualsiasi formattazione
-      </li>
-      <li><code class="notranslate">finaloutput</code> - mostra l&#39;output del messaggio finale</li>
-      <li><code class="notranslate">pdfoutput</code> - output di debug per l&#39;output del messaggio PDF</li>
-      <li>
-        <code class="notranslate">printsettings</code> - output di debug per le opzioni di stampa e pagina
-      </li>
-      <li>
-        <code class="notranslate">helpinwin</code> - flag di modalità per mostrare la guida in una finestra
-        anziché nella scheda standard
-      </li>
+      - <code class="notranslate">initialsource</code>: mostra il sorgente del messaggio prima che PrintingTools NG esegua qualsiasi tipo di formattazione<br />
+      - <code class="notranslate">finaloutput</code>: visualizza il contenuto del messaggio finale<br />
+      - <code class="notranslate">pdfoutput</code>: visualizza il debug del contenuto del messaggio PDF<br />
+      - <code class="notranslate">printsettings</code>: visualizza il debug delle opzioni di stampa e di pagina<br />
+      - <code class="notranslate">helpinwin</code>: opzione che consente di visualizzare la guida in una finestra anziché in una scheda<br />
     </div>
     <h2>Crediti</h2>
     <div class="indent1">
-      <li>PrintingTools NG si basa sull&#39;estensione originale di Paolo &quot;Kosmos&quot;</li>
-      <li>List.js di Jonny Strömberg https://listjs.com</li>
-      <li>Latinize.js di Jakub Dundalek https://github.com/dundalek/latinize</li>
+      <li>PrintingTools NG si basa sull’estensione originale di Paolo “Kaosmos”</li>
+      <li>List.js è opera di <a href ="https://listjs.com"> Jonny Strömberg</a></li>
+      <li>Latinize.js è opera di <a href ="https://github.com/dundalek/latinize">Jakub Dundalek</a></li>
     </div>
     <p>
-      Ringraziamo i seguenti utenti per i suggerimenti di miglioramento e l&#39;aiuto nei test:<br /><br />
-      - <code class="notranslate">@kiki-ja (major release and feature management help)</code><br />
+      Si ringraziano i seguenti utenti per i suggerimenti di miglioramento e per l’aiuto fornito nei test:<br />
+      - <code class="notranslate">@kiki-ja</code> (supporto per il rilascio delle versioni principali e per la gestione delle funzionalità)<br />
       - <code class="notranslate">@RRoenn</code><br />
       - <code class="notranslate">@tidebre67</code><br />
       - <code class="notranslate">@reinerblock</code><br />
