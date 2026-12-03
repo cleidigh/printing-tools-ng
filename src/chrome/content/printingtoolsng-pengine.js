@@ -664,7 +664,7 @@ var printingtools = {
 
 		}
 		let messageService = MailServices.messageServiceFromURI(msgURI);
-		let msgHdr = top.messenger.msgHdrFromURI(msgURI);
+		let msgHdr = this.getHdr(msgURI);
 		let msgSubject = msgHdr.mime2DecodedSubject;
 
 		if (dbgopts.indexOf("trace1") > -1) {
@@ -2424,7 +2424,7 @@ var printingtools = {
 	},
 
 	getFullMessage: async function (msgUri) {
-		printingtools.hdr = messenger.msgHdrFromURI(msgUri);
+		printingtools.hdr = this.getHdr(msgUri);
 
 		let mHdr = window.printingtoolsng.extension.messageManager.convert(printingtools.hdr);
 		let message = await window.ptngAddon.notifyTools.notifyBackground({ command: "getFullMessage", messageId: mHdr.id });
