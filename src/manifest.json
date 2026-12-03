@@ -43,9 +43,7 @@
           }
     },
     "permissions" : [
-      "activeTab",
       "messagesRead",
-      "tabs",
       "menus"
     ],
     "background": {

@@ -58,10 +58,6 @@ messenger.WindowListener.registerWindow(
 	"about:message",
 	"chrome://printingtoolsng/content/aboutMessageOL.js");
 
-messenger.WindowListener.registerWindow(
-	"chrome://messenger/content/customizeToolbar.xhtml",
-	"chrome://printingtoolsng/content/customizeToolbar.js");
-
 messenger.WindowListener.startListening();
 
 // listener for external print requests eg FiltaQuila 
