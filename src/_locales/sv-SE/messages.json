@@ -3,28 +3,28 @@
         "message": "Hjälp"
     },
     "HideInlineAttList": {
-        "message": "Dölj inline bilaga lista"
+        "message": "Dölj bilagelistan i meddelandetexten"
     },
     "PMDcaptionlabel": {
-        "message": "Alternativ för meddelandeutskrift"
+        "message": "Inställningar för meddelandeutskrift"
     },
     "PMDcaptionlabel2": {
-        "message": "Globala utskriftsalternativ"
+        "message": "Globala utskriftsinställningar"
     },
     "PMDcaptionlabel3": {
-        "message": "Alternativ för adressboksutskrift"
+        "message": "Inställningar för adressboksutskrift"
     },
     "PMDlabel1": {
-        "message": "Aktivera anpassade datuminställningar"
+        "message": "Använd språkanpassat datum"
     },
     "PMDlabel10": {
         "message": "Dölj infogade bilagor"
     },
     "PMDlabel11": {
-        "message": "Lägg till användarnamn i huvuden"
+        "message": "Lägg till användarnamn i meddelandehuvudet"
     },
     "PMDlabel12": {
-        "message": "Teckensnitt: "
+        "message": "Använd anpassat teckensnitt"
     },
     "PMDlabel13": {
         "message": "Dölj kontakthuvudet"
@@ -36,25 +36,25 @@
         "message": "Använd kompakt layout"
     },
     "PMDlabel16": {
-        "message": "Skriv endast ut markering, när sådan finns"
+        "message": "Skriv endast ut markerad text om något är markerat"
     },
     "PMDlabel17": {
         "message": "Lägg till en filtypsikon"
     },
     "PMDlabel18": {
-        "message": "Teckensnitt:"
+        "message": "Använd teckensnitt:"
     },
     "PMDlabel19": {
-        "message": "Trunkera fältet &quot;Anteckningar&quot; efter 100 tecken"
+        "message": "Korta av fältet ”Anteckningar” efter 100 tecken"
     },
     "PMDlabel2": {
-        "message": "Aktivera anpassad vy för bilagelistan"
+        "message": "Anpassa bilagelistan"
     },
     "PMDlabel20": {
         "message": "Lägg till adressbokens namn och datum"
     },
     "PMDlabel21": {
-        "message": "Dölj alltid expanderade huvuden"
+        "message": "Dölj alltid utökade huvudfält"
     },
     "PMDlabel22": {
         "message": "Lägg till p7m- och vCard-bilagor"
@@ -66,13 +66,13 @@
         "message": "Använd svart som grundfärg för text"
     },
     "PMDlabel3": {
-        "message": "Rita en kantlinje runt huvuden"
+        "message": "Rita en kantlinje runt meddelandehuvudet"
     },
     "PMDlabel4": {
-        "message": "Dölj huvuden"
+        "message": "Dölj meddelandehuvudet"
     },
     "PMDlabel5": {
-        "message": "Trunkera huvudrader längre än"
+        "message": "Korta av huvudrader längre än cirka"
     },
     "PMDlabel6": {
         "message": "tecken"
@@ -84,10 +84,10 @@
         "message": "Skriv ut utan att öppna dialogrutan"
     },
     "PMDlabel9": {
-        "message": "Dölj utskriftsförloppsindikatorn"
+        "message": "Dölj förloppsindikatorn för utskrift"
     },
     "PMDmenuitem": {
-        "message": "Utskriftsalternativ"
+        "message": "Utskriftsinställningar"
     },
     "RG1.label": {
         "message": "Ingenting"
@@ -99,22 +99,22 @@
         "message": "Skala"
     },
     "addNameRG.label": {
-        "message": "Att infoga före huvuden:"
+        "message": "Lägg till före meddelandehuvudet:"
     },
     "addRdate.label": {
-        "message": "Lägg till mottaget datum"
+        "message": "Lägg till mottagningsdatum"
     },
     "advancedOptions.label": {
-        "message": "Avancerade alternativ"
+        "message": "Avancerade inställningar"
     },
     "alignHeaders.label": {
-        "message": "Justera huvuden"
+        "message": "Justera meddelandehuvudets fält"
     },
     "all": {
-        "message": "Allt"
+        "message": "Alla"
     },
     "allowFonts": {
-        "message": "Systemalternativet: Tillåt att meddelanden använder andra teckensnitt har aktiverats"
+        "message": "Systeminställningen:\n  Tillåt meddelanden att använda andra teckensnitt\nhar aktiverats"
     },
     "attachments": {
         "message": "Bilagor"
@@ -123,22 +123,22 @@
         "message": "Bilagor per rad:"
     },
     "body": {
-        "message": "Kropp"
+        "message": "Brödtext"
     },
     "borderStyle": {
-        "message": "Gränsstil:"
+        "message": "Kantlinjestil:"
     },
     "bottom": {
-        "message": "Botten"
+        "message": "Underkant"
     },
     "browse": {
         "message": "Bläddra"
     },
     "cancel": {
-        "message": "Annullera"
+        "message": "Avbryt"
     },
     "center": {
-        "message": "Centrum"
+        "message": "Mitten"
     },
     "cite.checkbox": {
         "message": "Använd ett format för citerad text"
@@ -150,16 +150,16 @@
         "message": "Storlek:"
     },
     "colorsNote": {
-        "message": "Obs! &#39;Bilder och färger&#39; måste aktiveras i dialogrutan Utskriftsformat"
+        "message": "Obs! Aktivera utskrift av bakgrunder i utskriftsdialogrutan"
     },
     "confirm_pdf_autosave": {
-        "message": "Klicka på OK för att spara PDF automatiskt eller Avbryt för att förhandsgranska"
+        "message": "Klicka på OK för att spara PDF-filen automatiskt eller på Avbryt för att förhandsgranska"
     },
     "copies": {
         "message": "Kopior"
     },
     "custom": {
-        "message": "Beställnings"
+        "message": "Anpassat"
     },
     "custom_date_format": {
         "message": "Anpassat datumformat"
@@ -168,46 +168,46 @@
         "message": "Datumformat:"
     },
     "date_custom.label": {
-        "message": "Beställnings"
+        "message": "Anpassat"
     },
     "dateformatTB5": {
         "message": "(Thunderbirds format)"
     },
     "debugOptions.label": {
-        "message": "Felsökningsalternativ"
+        "message": "Felsökningsinställningar"
     },
     "defaultPrinter": {
         "message": "Standardskrivare"
     },
     "disallowFonts": {
-        "message": "Systemalternativet: Tillåt att meddelanden använder andra teckensnitt har inaktiverats"
+        "message": "Systeminställningen:\n  Tillåt meddelanden att använda andra teckensnitt\nhar inaktiverats"
     },
     "down": {
         "message": "Nedåt"
     },
     "enable_pdfdir": {
-        "message": "Aktivera PDF Output Directory"
+        "message": "Använd utdatamapp för PDF-filer"
     },
     "err_copies_val_notzero": {
-        "message": "Kopior kan inte vara noll"
+        "message": "Skalan får inte vara noll"
     },
     "err_copies_val_req": {
-        "message": "Kopieringsvärde krävs"
+        "message": "Ange en skala mellan 10 och 200"
     },
     "err_pageranges_val_endgrbeg": {
-        "message": "Sidintervallets slut måste vara större än början"
+        "message": "Slutsidan får inte komma före startsidan"
     },
     "err_pageranges_val_notzero": {
-        "message": "Värdet för sidintervall kan inte vara noll"
+        "message": "Sidnumret får inte vara noll"
     },
     "err_pageranges_val_req": {
-        "message": "Värde för sidintervall krävs"
+        "message": "Ange ett sidintervall"
     },
     "err_scale_val_req": {
-        "message": "Skalvärde krävs mellan 10 och 200"
+        "message": "Ange en skala mellan 10 och 200"
     },
     "extensionDescription": {
-        "message": "Meddelandeutskrift, rubriker och PDF-utmatningsverktyg (Nextgen)"
+        "message": "Verktyg för meddelandeutskrift, meddelandehuvuden och PDF-utdata (Nextgen)"
     },
     "extensionName": {
         "message": "PrintingTools NG"
@@ -231,13 +231,13 @@
         "message": "för brödtext"
     },
     "forHeaders": {
-        "message": "endast för huvuden"
+        "message": "endast för meddelandehuvudet"
     },
     "headers": {
-        "message": "Huvuden"
+        "message": "Meddelandehuvud"
     },
     "headers_order": {
-        "message": "Beställning av rubriker"
+        "message": "Fältordning i meddelandehuvudet"
     },
     "images": {
         "message": "Bilder"
@@ -249,7 +249,7 @@
         "message": "Vänster"
     },
     "long.label": {
-        "message": "långt"
+        "message": "långt UTC-format"
     },
     "longLoc.label": {
         "message": "långt och språkanpassat"
@@ -258,10 +258,10 @@
         "message": "Marginaler"
     },
     "maxPreLen": {
-        "message": "Ange största tillåtna radlängd i textstycken:"
+        "message": "Största radlängd för text:"
     },
     "messageBody": {
-        "message": "Meddelandetext"
+        "message": "Brödtext"
     },
     "misc": {
         "message": "Allmänt"
@@ -270,22 +270,22 @@
         "message": "Skriv ut alla markerade kontakter"
     },
     "options": {
-        "message": "Utskriftsalternativ"
+        "message": "Utskriftsinställningar"
     },
     "order": {
-        "message": "Ordna huvuden"
+        "message": "Fältordning i meddelandehuvudet"
     },
     "otherHeaders": {
-        "message": "Övriga huvuden, om sådana finns, placeras efter dessa"
+        "message": "Övriga huvudfält placeras därefter"
     },
     "output_dir": {
-        "message": "Utdatakatalog"
+        "message": "Utdatamapp"
     },
     "page_headers": {
-        "message": "Rubriker"
+        "message": "Sidhuvuden"
     },
     "page_options": {
-        "message": "Sidalternativ"
+        "message": "Sidinställningar"
     },
     "page_ranges": {
         "message": "Sidintervall"
@@ -297,34 +297,34 @@
         "message": "PDF-utdata"
     },
     "persistent": {
-        "message": "Beständig"
+        "message": "Behåll skrivarvalet"
     },
     "prefix": {
         "message": "Prefix"
     },
     "print.label": {
-        "message": "Skriva ut"
+        "message": "Skriv ut"
     },
     "printLabel": {
-        "message": "Skriva ut"
+        "message": "Skriv ut"
     },
     "printPreview.label": {
-        "message": "Förhandsgranskning"
+        "message": "Förhandsgranska"
     },
     "print_and_pageoptions": {
-        "message": "Utskrifts- och sidalternativ"
+        "message": "Utskrifts- och sidinställningar"
     },
     "printing": {
-        "message": "Utskrift"
+        "message": "Skriver ut"
     },
     "ptng.label": {
-        "message": "Utskriftsverktyg NG"
+        "message": "PrintingTools NG"
     },
     "ptngOptions.label": {
-        "message": "UTSKRIFTSVERKTYG FÖR ALTERNATIV"
+        "message": "Inställningar för PrintingTools NG"
     },
     "received": {
-        "message": "Mottagen"
+        "message": "Mottaget"
     },
     "remove_emojis": {
         "message": "Ta bort Unicode-emojis och symboler"
@@ -336,16 +336,16 @@
         "message": "Höger"
     },
     "save_to_pdf": {
-        "message": "Spara till PDF"
+        "message": "Spara som PDF"
     },
     "select_pdf_dir": {
-        "message": "Välj PDF Output Directory"
+        "message": "Välj utdatamapp för PDF-filer"
     },
     "short.label": {
         "message": "kort"
     },
     "showButton.label": {
-        "message": "Via knappen &quot;Utskriftsalternativ&quot; i förhandsgranskningsfönstret"
+        "message": "Visa inställningsknappen i förhandsgranskningsfönstret"
     },
     "showSignatureVCFfiles": {
         "message": "Visa signatur- och vcf-filer"
@@ -357,27 +357,27 @@
         "message": "Format"
     },
     "suffix": {
-        "message": "Ändelse"
+        "message": "Suffix"
     },
     "top": {
-        "message": "Topp"
+        "message": "Överkant"
     },
     "up": {
         "message": "Uppåt"
     },
     "useCcBccAlways": {
-        "message": "Använd förkortningar &#39;Cc&#39; och &#39;Bcc&#39; för alla språk"
+        "message": "Använd förkortningarna ”Cc” och ”Bcc” för alla språk"
     },
     "useHeadersBkColor": {
-        "message": "Använd sidhuvudets bakgrundsfärg:"
+        "message": "Använd bakgrundsfärg för meddelandehuvudet:"
     },
     "withSize": {
         "message": "Teckenstorlek (px): "
     },
     "wrap": {
-        "message": "Slå in"
+        "message": "Radbryt"
     },
     "writing": {
-        "message": "Skrivande"
+        "message": "Skriver"
     }
 }
