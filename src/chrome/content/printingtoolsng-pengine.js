@@ -179,6 +179,7 @@ var printingtools = {
 				isEML = true;
 			}
 
+			isEML = true
 			let messagePaneBrowser = this.getMessagePaneBrowser();
 			let selection = messagePaneBrowser.contentWindow.getSelection()
 			// Carret selection not valid
