@@ -58,10 +58,6 @@ messenger.WindowListener.registerWindow(
 	"about:message",
 	"chrome://printingtoolsng/content/aboutMessageOL.js");
 
-messenger.WindowListener.registerWindow(
-	"chrome://messenger/content/customizeToolbar.xhtml",
-	"chrome://printingtoolsng/content/customizeToolbar.js");
-
 messenger.WindowListener.startListening();
 
 // listener for external print requests eg FiltaQuila 
@@ -220,17 +216,28 @@ let ptngMenuDef = {
 }
 
 
-async function cmd_print(ctxInfo) {
+async function cmd_print(ctxInfo, tab) {
+	let selectedMsgIds = ctxInfo?.selectedMessages?.messages.map(msg => msg.id);
+	let msg = await messenger.messageDisplay.getDisplayedMessage(tab.id);
+	let selectedMsgEqMsgDisplay = (ctxInfo?.selectedMessages?.messages[0]?.id == msg?.id);
 	var windows = await browser.windows.getAll({ populate: true });
 	let currentWin = windows.find(fw => fw.focused)
 	let currentTab = currentWin.tabs.find(t => t.active);
-	messenger.NotifyTools.notifyExperiment({ command: "WEXT_cmd_print", tabId: currentTab.id, windowId: currentWin.id }).then((data) => {
+	messenger.NotifyTools.notifyExperiment({ command: "WEXT_cmd_print", selectedMsgIds: selectedMsgIds, selectedMsgEqMsgDisplay: selectedMsgEqMsgDisplay, tabId: currentTab.id, windowId: currentWin.id }).then((data) => {
 		//console.log(data)
 	});
+}
+
+async function msgDisplayOnClick(tab, info) {
+	let msg = await messenger.messageDisplay.getDisplayedMessage(tab.id)
+	// don't get ctx info so just build required selectedMessages
+	// from displayed message
+	cmd_print({selectedMessages: {messages: [msg]}}, tab)
 }
 
 await((async () => {
 	await messenger.menus.create(ptngMenuDef);
 })());
 
+browser.messageDisplayAction.onClicked.addListener(msgDisplayOnClick);
 browser.browserAction.onClicked.addListener(cmd_print);

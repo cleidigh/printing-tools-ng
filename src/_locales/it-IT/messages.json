@@ -1,9 +1,9 @@
 {
     "Help": {
-        "message": "Aiuto"
+        "message": "Guida"
     },
     "HideInlineAttList": {
-        "message": "Nascondi l&#39;elenco degli allegati in linea"
+        "message": "Nascondi l’elenco degli allegati in linea"
     },
     "PMDcaptionlabel": {
         "message": "Opzioni per la stampa dei messaggi"
@@ -21,34 +21,34 @@
         "message": "Nascondi gli allegati in linea"
     },
     "PMDlabel11": {
-        "message": "Inserisci il nome dell'utente prima delle intestazioni"
+        "message": "Inserisci il nome dell’utente prima delle intestazioni"
     },
     "PMDlabel12": {
-        "message": "Usa il carattere "
+        "message": "Usa il tipo di caratteri: "
     },
     "PMDlabel13": {
-        "message": "Nascondi l'intestazione dei contatti ('Scheda per')"
+        "message": "Nascondi l’intestazione dei contatti (‘Scheda di’)"
     },
     "PMDlabel14": {
-        "message": "Inserisci solo il nome e gli indirizzi email"
+        "message": "Inserisci solo il nome e gli indirizzi di email"
     },
     "PMDlabel15": {
         "message": "Usa il formato compatto"
     },
     "PMDlabel16": {
-        "message": "Se esiste una selezione, stampa solo quella parte"
+        "message": "Se esiste un’area selezionata, stampa solo quella"
     },
     "PMDlabel17": {
-        "message": "Aggiungi un'icona per il tipo di file"
+        "message": "Aggiungi un’icona per i tipi di file"
     },
     "PMDlabel18": {
         "message": "Usa il carattere:"
     },
     "PMDlabel19": {
-        "message": "Taglia il campo 'Note' a 100 caratteri"
+        "message": "Tronca il campo ‘Note’ a 100 caratteri"
     },
     "PMDlabel2": {
-        "message": "Attiva la modifica della visualizzazione dell'elenco allegati"
+        "message": "Attiva la visualizzazione personalizzata dell’elenco degli allegati"
     },
     "PMDlabel20": {
         "message": "Aggiungi il nome della rubrica e la data"
@@ -57,25 +57,25 @@
         "message": "Nascondi sempre le intestazioni estese"
     },
     "PMDlabel22": {
-        "message": "Aggiungi gli allegati p7m e vCard"
+        "message": "Aggiunge gli allegati p7m e vCard"
     },
     "PMDlabel23": {
-        "message": "Inserisci il nome della cartella"
+        "message": "Aggiungi il nome della cartella"
     },
     "PMDlabel25": {
-        "message": "Usa il nero come colore di base per il testo"
+        "message": "Usa il nero come colore predefinito per il testo"
     },
     "PMDlabel3": {
-        "message": "Racchiudi l'intestazione in un bordo"
+        "message": "Aggiungi un bordo attorno all’intestazione"
     },
     "PMDlabel4": {
-        "message": "Nascondi l'intestazione"
+        "message": "Nascondi le intestazioni"
     },
     "PMDlabel5": {
-        "message": "Tronca le linee dell'intestazione più lunghe di circa"
+        "message": "Tronca le linee delle intestazioni più lunghe di "
     },
     "PMDlabel6": {
-        "message": "caratteri."
+        "message": "caratteri circa."
     },
     "PMDlabel7": {
         "message": "Nascondi le immagini"
@@ -87,22 +87,22 @@
         "message": "Nascondi la barra di avanzamento della stampa"
     },
     "PMDmenuitem": {
-        "message": "Opzioni stampa"
+        "message": "Opzioni di Stampa"
     },
     "RG1.label": {
-        "message": "Nulla"
+        "message": "Niente"
     },
     "RG2.label": {
         "message": "Nome utente"
     },
     "Scale": {
-        "message": "Scala"
+        "message": "Fattore di scala"
     },
     "addNameRG.label": {
-        "message": "Aggiungi alle intestazioni:"
+        "message": "Aggiungi prima delle intestazioni:"
     },
     "addRdate.label": {
-        "message": "Aggiungi il campo 'Ricevuto'"
+        "message": "Aggiungi la data di ricezione"
     },
     "advancedOptions.label": {
         "message": "Opzioni avanzate"
@@ -111,16 +111,16 @@
         "message": "Allinea le intestazioni"
     },
     "all": {
-        "message": "Tutti"
+        "message": "Tutte"
     },
     "allowFonts": {
-        "message": "L&#39;opzione di sistema: Consenti ai messaggi di utilizzare altri caratteri è stata abilitata"
+        "message": "L’opzione di sistema:\n“Consenti ai messaggi di utilizzare altri caratteri”\n è stata attivata"
     },
     "attachments": {
         "message": "Allegati"
     },
     "attachmentsPerLine": {
-        "message": "Allegati per riga:"
+        "message": "Allegati per riga: "
     },
     "body": {
         "message": "Corpo"
@@ -132,7 +132,7 @@
         "message": "Inferiore"
     },
     "browse": {
-        "message": "Navigare"
+        "message": "Sfoglia…"
     },
     "cancel": {
         "message": "Annulla"
@@ -147,19 +147,19 @@
         "message": "Colore:"
     },
     "cite.size": {
-        "message": "Grandezza:"
+        "message": "Dimensioni:"
     },
     "colorsNote": {
-        "message": "Nota: &quot;Immagini e colori&quot; deve essere abilitato nella finestra di dialogo Imposta pagina di stampa"
+        "message": "Nota: Attivare ‘Stampa sfondo’ nella finestra di dialogo ‘Imposta pagina di stampa’"
     },
     "confirm_pdf_autosave": {
-        "message": "Fare clic su OK per salvare automaticamente il PDF o su Annulla per visualizzare l&#39;anteprima"
+        "message": "Fare clic su OK per salvare automaticamente il PDF o su Annulla per visualizzare l’anteprima"
     },
     "copies": {
         "message": "Copie"
     },
     "custom": {
-        "message": "Costume"
+        "message": "Personalizzato"
     },
     "custom_date_format": {
         "message": "Formato data personalizzato"
@@ -168,7 +168,7 @@
         "message": "Formato della data:"
     },
     "date_custom.label": {
-        "message": "Costume"
+        "message": "Personalizzato"
     },
     "dateformatTB5": {
         "message": "(nativo)"
@@ -180,55 +180,49 @@
         "message": "Stampante predefinita"
     },
     "disallowFonts": {
-        "message": "L&#39;opzione di sistema: Consenti ai messaggi di utilizzare altri caratteri è stata disabilitata"
+        "message": "L’opzione di sistema:\n“Consenti ai messaggi di utilizzare altri caratteri”\n è stata disattivata"
     },
     "down": {
         "message": "Giù"
     },
     "enable_pdfdir": {
-        "message": "Abilita directory di output PDF"
+        "message": "Attiva la cartella di salvataggio dei PDF"
     },
     "err_copies_val_notzero": {
-        "message": "Il valore delle copie non può essere zero"
+        "message": "Il numero di copie non può essere uguale a zero"
     },
     "err_copies_val_req": {
-        "message": "Copia il valore richiesto"
+        "message": "Il fattore di scala richiesto è compreso tra 10 e 200"
     },
     "err_pageranges_val_endgrbeg": {
-        "message": "La fine dell&#39;intervallo di pagine deve essere maggiore dell&#39;inizio"
+        "message": "Il valore finale dell’intervallo di pagine deve essere superiore a quello iniziale"
     },
     "err_pageranges_val_notzero": {
-        "message": "Il valore degli intervalli di pagine non può essere zero"
+        "message": "Il valore dell’lntervallo delle pagine non può essere zero"
     },
     "err_pageranges_val_req": {
-        "message": "Valore Intervalli pagine obbligatorio"
+        "message": "È obbligatorio definire l’lntervallo delle pagine"
     },
     "err_scale_val_req": {
-        "message": "Valore di scala richiesto tra 10 e 200"
+        "message": "Il fattore di scala richiesto è compreso tra 10 e 200"
     },
     "extensionDescription": {
-        "message": "Stampa di messaggi, intestazioni e strumenti di output PDF (Nextgen)"
+        "message": "Stampa di messaggi, intestazioni e strumenti di salvataggio in PDF (Nextgen)"
     },
     "extensionName": {
-        "message": "Strumenti di stampa NG"
-    },
-    "extensions.{5e9999c2-ba1d-44b6-bcee-5b30ce37d3b0}.description": {
-        "message": "Aggiunge alcune opzioni per la stampa dei messaggi e della rubrica"
+        "message": "PrintingTools NG"
     },
     "filename_format": {
-        "message": "Formato nome file"
+        "message": "Formato del nome del file"
     },
     "filter_characters": {
-        "message": "Filtra caratteri"
+        "message": "Filtra i caratteri"
     },
     "fitToWidth": {
         "message": "Adatta alla larghezza"
     },
     "footers": {
         "message": "Piè di pagina"
-    },
-    "forBody": {
-        "message": "per l'intero messaggio"
     },
     "forHeaders": {
         "message": "solo per le intestazioni"
@@ -237,31 +231,31 @@
         "message": "Intestazioni"
     },
     "headers_order": {
-        "message": "Ordine delle intestazioni"
+        "message": "Ordinamento delle intestazioni"
     },
     "images": {
-        "message": "immagini"
+        "message": "Immagini"
     },
     "latinize": {
-        "message": "Latinizza soggetto e nomi"
+        "message": "Translittera l’Oggetto e i Nomi in caratteri latini"
     },
     "left": {
-        "message": "Sinistra"
+        "message": "Sinistro"
     },
     "long.label": {
-        "message": "lungo UTC"
+        "message": "Lungo (UTC)"
     },
     "longLoc.label": {
-        "message": "lungo e localizzato"
+        "message": "Lungo e localizzato"
     },
     "margins": {
         "message": "Margini"
     },
     "maxPreLen": {
-        "message": "Lunghezza massima delle righe di testo:"
+        "message": "Numero massimo di caratteri per riga di testo:"
     },
     "messageBody": {
-        "message": "corpo del messaggio"
+        "message": "Corpo del messaggio"
     },
     "misc": {
         "message": "Varie"
@@ -270,13 +264,13 @@
         "message": "Stampa tutti i contatti selezionati"
     },
     "options": {
-        "message": "Opzioni stampa"
+        "message": "Opzioni di stampa"
     },
     "order": {
-        "message": "Ordine intestazioni"
+        "message": "Ordinamento delle intestazioni"
     },
     "otherHeaders": {
-        "message": "Seguono le altre eventuali intestazioni"
+        "message": "Seguono eventuali altre intestazioni"
     },
     "output_dir": {
         "message": "Cartella di destinazione"
@@ -285,16 +279,16 @@
         "message": "Intestazioni"
     },
     "page_options": {
-        "message": "Opzioni pagina"
+        "message": "Opzioni di pagina"
     },
     "page_ranges": {
-        "message": "Intervalli di pagine"
+        "message": "Intervallo pagine"
     },
     "pdf_file_naming": {
-        "message": "Denominazione file PDF"
+        "message": "Denominazione del file PDF"
     },
     "pdf_output": {
-        "message": "Uscita PDF"
+        "message": "Stampa su PDF"
     },
     "persistent": {
         "message": "Persistente"
@@ -312,46 +306,46 @@
         "message": "Anteprima di stampa"
     },
     "print_and_pageoptions": {
-        "message": "Opzioni di stampa e pagina"
+        "message": "Opzioni di stampa e di pagina"
     },
     "printing": {
-        "message": "Stampa"
+        "message": "Sto stampando…"
     },
     "ptng.label": {
-        "message": "Strumenti di stampa NG"
+        "message": "Printing Tools NG"
     },
     "ptngOptions.label": {
-        "message": "Opzioni di stampa NG"
+        "message": "Opzioni di Printing Tools NG"
     },
     "received": {
         "message": "Ricevuto"
     },
     "remove_emojis": {
-        "message": "Rimuovi emoji e simboli Unicode"
+        "message": "Rimuovi gli Emoji e i Simboli Unicode"
     },
     "resizeImgs.label": {
         "message": "Ridimensiona le immagini troppo grandi"
     },
     "right": {
-        "message": "Destra"
+        "message": "Destro"
     },
     "save_to_pdf": {
         "message": "Salva come PDF"
     },
     "select_pdf_dir": {
-        "message": "Selezionare Directory di output PDF"
+        "message": "Selezionare la cartella di salvataggio per i PDF"
     },
     "short.label": {
-        "message": "corto"
+        "message": "Breve"
     },
     "showButton.label": {
-        "message": "Mostra il pulsante delle opzioni nell'anteprima di stampa"
+        "message": "Mostra il pulsante delle opzioni nella finestra di anteprima"
     },
     "showSignatureVCFfiles": {
         "message": "Mostra la firma e i file vcf"
     },
     "showhide": {
-        "message": "Mostra o nascondi"
+        "message": "Mostra/Nascondi"
     },
     "style": {
         "message": "Stile"
@@ -366,18 +360,18 @@
         "message": "Su"
     },
     "useCcBccAlways": {
-        "message": "Utilizza le abbreviazioni &quot;Cc&quot; e &quot;Bcc&quot; per tutte le lingue"
+        "message": "Usa le abbreviazioni ‘Cc’ e ‘Bcc’ per tutte le lingue"
     },
     "useHeadersBkColor": {
-        "message": "Usa il colore di sfondo dell&#39;intestazione:"
+        "message": "Usa il colore di sfondo dell’intestazione:"
     },
     "withSize": {
-        "message": "con dimensione "
+        "message": "Dimensione (pt) "
     },
     "wrap": {
-        "message": "Avvolgere"
+        "message": "Automatico"
     },
     "writing": {
-        "message": "Scrivere"
+        "message": "Sto creando…"
     }
 }

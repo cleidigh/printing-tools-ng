@@ -69,7 +69,7 @@ WL.injectElements(`
 
 let ctxMenu =
 		`<menupopup>
-			<menuitem id="ptng-button-print" accesskey="__MSG_contextPrint.accesskey__" label="__MSG_print.label__" oncommand="printingtools.cmd_printng({printSilent: true}); event.stopPropagation();" />
+			<menuitem id="ptng-button-print" accesskey="P" label="__MSG_print.label__" oncommand="printingtools.cmd_printng({printSilent: true}); event.stopPropagation();" />
 			<menuitem id="ptng-button-printpreview" label="__MSG_printPreview.label__" oncommand="printingtools.cmd_printng({printSilent: false}); event.stopPropagation();"/>
 			<menuseparator />
 			<menuitem accesskey="o" label="__MSG_ptngOptions.label__" oncommand="openPTdialog(false); event.stopPropagation();" />

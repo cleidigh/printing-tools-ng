@@ -1,107 +1,112 @@
 <!ENTITY PMDlabel1 "Attiva la localizzazione della data">
-<!ENTITY PMDlabel2 "Attiva la modifica della visualizzazione dell'elenco allegati">
-<!ENTITY PMDlabel3 "Racchiudi l'intestazione in un bordo">
-<!ENTITY PMDlabel4 "Nascondi l'intestazione">
-<!ENTITY PMDlabel5 "Tronca le linee dell'intestazione più lunghe di circa">
-<!ENTITY PMDlabel6 "caratteri.">
+<!ENTITY PMDlabel2 "Attiva la visualizzazione personalizzata dell’elenco degli allegati">
+<!ENTITY PMDlabel3 "Aggiungi un bordo attorno all’intestazione">
+<!ENTITY PMDlabel4 "Nascondi le intestazioni">
+<!ENTITY PMDlabel5 "Tronca le linee delle intestazioni più lunghe di">
+<!ENTITY PMDlabel6 "caratteri circa.">
 <!ENTITY PMDlabel7 "Nascondi le immagini">
 <!ENTITY PMDlabel8 "Stampa senza mostrare la finestra di dialogo">
 <!ENTITY PMDlabel9 "Nascondi la barra di avanzamento della stampa">
 <!ENTITY PMDlabel10 "Nascondi gli allegati in linea">
-<!ENTITY PMDlabel11 "Inserisci il nome dell'utente prima delle intestazioni">
-<!ENTITY PMDmenuitem "Opzioni stampa">
+<!ENTITY PMDlabel11 "Inserisci il nome dell’utente prima delle intestazioni">
+<!ENTITY PMDmenuitem "Opzioni di stampa">
 <!ENTITY PMDcaptionlabel "Opzioni per la stampa dei messaggi">
 <!ENTITY PMDcaptionlabel2 "Opzioni globali di stampa">
-<!ENTITY PMDlabel12 "Usa il carattere ">
-<!ENTITY PMDlabel13 "Nascondi l'intestazione dei contatti ('Scheda per')">
+<!ENTITY PMDlabel12 "Usa il tipo di caratteri:">
+<!ENTITY PMDlabel13 "Nascondi l’intestazione dei contatti (‘Scheda di’)">
 <!ENTITY PMDlabel14 "Inserisci solo il nome e gli indirizzi email">
-<!ENTITY PMDcaptionlabel3 "Opzioni per la stampa della rubrica">
+<!ENTITY PMDcaptionlabel3 "Opzioni di stampa della rubrica">
 <!ENTITY PMDlabel15 "Usa il formato compatto">
-<!ENTITY PMDlabel16 "Se esiste una selezione, stampa solo quella parte">
+<!ENTITY PMDlabel16 "Se esiste un’area selezionata, stampa solo quella">
 <!ENTITY cite.checkbox "Applica uno stile alle citazioni">
 <!ENTITY cite.color "Colore:">
-<!ENTITY cite.size "Grandezza:">
-<!ENTITY PMDlabel17 "Aggiungi un'icona per il tipo di file">
+<!ENTITY cite.size "Dimensioni:">
+<!ENTITY PMDlabel17 "Aggiungi un’icona per i tipi di file">
 <!ENTITY PMDlabel18 "Usa il carattere:">
-<!ENTITY PMDlabel19 "Taglia il campo 'Note' a 100 caratteri">
+<!ENTITY PMDlabel19 "Tronca il campo ‘Note’ a 100 caratteri">
 <!ENTITY PMDlabel20 "Aggiungi il nome della rubrica e la data">
 <!ENTITY style "Stile">
 <!ENTITY PMDlabel21 "Nascondi sempre le intestazioni estese">
-<!ENTITY withSize "con dimensione ">
-<!ENTITY forBody "per l'intero messaggio">
+<!ENTITY withSize "Dimensione (pt) ">
+<!ENTITY messageBody "Corpo del messaggio">
 <!ENTITY forHeaders "solo per le intestazioni">
+<!ENTITY useHeadersBkColor "Usa il colore di sfondo dell’intestazione:">
 <!ENTITY misc "Varie">
-<!ENTITY order "Ordine intestazioni">
+<!ENTITY order "Ordinamento delle intestazioni">
 <!ENTITY headers "Intestazioni">
 <!ENTITY up "Su">
 <!ENTITY down "Giù">
-<!ENTITY otherHeaders "Seguono le altre eventuali intestazioni">
-<!ENTITY PMDlabel22 "Aggiungi gli allegati p7m e vCard">
-<!ENTITY PMDlabel23 "Inserisci il nome della cartella">
-<!ENTITY PMDlabel25 "Usa il nero come colore di base per il testo">
-<!ENTITY long.label "lungo UTC">
-<!ENTITY longLoc.label "lungo e localizzato">
-<!ENTITY short.label "corto">
+<!ENTITY otherHeaders " Seguono eventuali altre intestazioni">
+<!ENTITY PMDlabel22 "Aggiunge gli allegati p7m e vCard">
+<!ENTITY PMDlabel23 "Aggiungi Il nome della cartella">
+<!ENTITY PMDlabel25 "Usa il nero come colore predefinito per il testo">
+<!ENTITY long.label "Lungo (UTC)">
+<!ENTITY longLoc.label "Lungo e localizzato">
+<!ENTITY short.label "Breve">
 <!ENTITY date.label "Formato della data:">
-<!ENTITY addNameRG.label "Aggiungi alle intestazioni:">
-<!ENTITY RG1.label "Nulla">
+<!ENTITY addNameRG.label "Aggiungi prima delle intestazioni:">
+<!ENTITY RG1.label "Niente">
 <!ENTITY RG2.label "Nome utente">
 <!ENTITY alignHeaders.label "Allinea le intestazioni">
 <!ENTITY multipleCards.label "Stampa tutti i contatti selezionati">
-<!ENTITY maxPreLen "Lunghezza massima delle righe di testo:">
-<!ENTITY showButton.label "Mostra il pulsante delle opzioni nell'anteprima di stampa">
+<!ENTITY maxPreLen "Numero massimo di caratteri per riga di testo:">
+<!ENTITY showButton.label "Mostra il pulsante delle opzioni nella finestra di anteprima">
 <!ENTITY resizeImgs.label "Ridimensiona le immagini troppo grandi">
-<!ENTITY addRdate.label "Aggiungi il campo 'Ricevuto'">
+<!ENTITY addRdate.label "Aggiungi la data di ricezione">
 <!ENTITY defaultPrinter "Stampante predefinita">
-<!ENTITY attachmentsPerLine "Allegati per riga:">
-<!ENTITY wrap "Avvolgere">
-<!ENTITY showhide "Mostra o nascondi">
-<!ENTITY useHeadersBkColor "Usa il colore di sfondo dell&#39;intestazione:">
+
+<!ENTITY attachmentsPerLine "Allegati per riga: ">
+<!ENTITY wrap "Automatico">
+<!ENTITY showhide "Mostra/Nascondi">
 <!ENTITY borderStyle "Stile del bordo:">
-<!ENTITY colorsNote "Nota: &quot;Immagini e colori&quot; deve essere abilitato nella finestra di dialogo Imposta pagina di stampa">
+<!ENTITY colorsNote "Nota: Attivare ‘Stampa sfondo’ nella finestra di dialogo ‘Imposta pagina di stampa’">
 <!ENTITY showSignatureVCFfiles "Mostra la firma e i file vcf">
-<!ENTITY useCcBccAlways "Utilizza le abbreviazioni &quot;Cc&quot; e &quot;Bcc&quot; per tutte le lingue">
-<!ENTITY HideInlineAttList "Nascondi l&#39;elenco degli allegati in linea">
+<!ENTITY useCcBccAlways "Usa le abbreviazioni ‘Cc’ e ‘Bcc’ per tutte le lingue">
+<!ENTITY HideInlineAttList "Nascondi l’elenco degli allegati in linea">
 <!ENTITY print.label "Stampa">
 <!ENTITY printPreview.label "Anteprima di stampa">
-<!ENTITY ptng.label "Strumenti di stampa NG">
-<!ENTITY ptngOptions.label "Opzioni di stampa NG">
+<!ENTITY ptng.label "Printing Tools NG">
+<!ENTITY ptngOptions.label "Opzioni di Printing Tools NG">
 <!ENTITY debugOptions.label "Opzioni di debug">
-<!ENTITY date_custom.label "Costume">
-<!ENTITY messageBody "corpo del messaggio">
+<!ENTITY date_custom.label "Personalizzato">
+
 <!ENTITY body "Corpo">
-<!ENTITY pdf_output "Uscita PDF">
-<!ENTITY print_and_pageoptions "Opzioni di stampa e pagina">
-<!ENTITY headers_order "Ordine delle intestazioni">
+<!ENTITY pdf_output "Stampa su PDF">
+<!ENTITY print_and_pageoptions "Opzioni di stampa e di pagina">
+
+<!ENTITY headers_order "Ordinamento delle intestazioni">
+
 <!ENTITY attachments "Allegati">
-<!ENTITY images "immagini">
-<!ENTITY pdf_file_naming "Denominazione file PDF">
-<!ENTITY enable_pdfdir "Abilita directory di output PDF">
+<!ENTITY images "Immagini">
+
+<!ENTITY pdf_file_naming "Denominazione del file PDF">
+<!ENTITY enable_pdfdir "Attiva la cartella di salvataggio dei PDF">
 <!ENTITY output_dir "Cartella di destinazione">
-<!ENTITY browse "Navigare">
+<!ENTITY browse "Sfoglia…">
 <!ENTITY custom_date_format "Formato data personalizzato">
 <!ENTITY prefix "Prefisso">
 <!ENTITY suffix "Suffisso">
-<!ENTITY latinize "Latinizza soggetto e nomi">
-<!ENTITY remove_emojis "Rimuovi emoji e simboli Unicode">
-<!ENTITY filter_characters "Filtra caratteri">
-<!ENTITY filename_format "Formato nome file">
-<!ENTITY page_options "Opzioni pagina">
+<!ENTITY latinize "Translittera l’Oggetto e i Nomi in caratteri latini">
+<!ENTITY remove_emojis "Rimuovi gli Emoji e i Simboli Unicode">
+<!ENTITY filter_characters "Filtra i caratteri">
+<!ENTITY filename_format "Formato del nome del file">
+
+<!ENTITY page_options "Opzioni di pagina">
 <!ENTITY copies "Copie">
-<!ENTITY all "Tutti">
-<!ENTITY custom "Costume">
-<!ENTITY page_ranges "Intervalli di pagine">
+<!ENTITY all "Tutte">
+<!ENTITY page_ranges "Intervallo pagine">
 <!ENTITY margins "Margini">
+<!ENTITY custom "Personalizzato">
 <!ENTITY top "Superiore">
 <!ENTITY bottom "Inferiore">
-<!ENTITY left "Sinistra">
-<!ENTITY right "Destra">
+<!ENTITY left "Sinistro">
+<!ENTITY right "Destro">
+<!ENTITY page_headers "Intestazioni">
 <!ENTITY center "Centro">
 <!ENTITY footers "Piè di pagina">
 <!ENTITY cancel "Annulla">
-<!ENTITY page_headers "Intestazioni">
-<!ENTITY Help "Aiuto">
-<!ENTITY Scale "Scala">
+<!ENTITY Help "Guida">
+<!ENTITY Scale "Fattore di scala">
 <!ENTITY fitToWidth "Adatta alla larghezza">
 <!ENTITY persistent "Persistente">
 <!ENTITY advancedOptions.label "Opzioni avanzate">

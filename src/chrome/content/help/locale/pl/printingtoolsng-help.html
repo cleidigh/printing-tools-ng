@@ -20,11 +20,10 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Informacje o wydaniu:</h3>
     <p>
-      - Zastąpiono przestarzałą funkcję msgHdrFromURI funkcją messageURIToMsgHdr<br />
-      - Użyj nowej metody do określania selekcji<br />
-      - Użyj messages.json dla okna dialogowego opcji<br />
-      - Usuń przestarzałą metodę przycisku nagłówka wiadomości<br /><br />
-      Uwaga: Aby wydrukować z okna wiadomości, użyj menu kontekstowego prawego przycisku myszy<br />
+      - Naprawiono: Kliknij prawym przyciskiem myszy na niezaznaczoną wiadomość na liście wiadomości, aby ją
+      wydrukować<br />
+      - Dodaj: przycisk drukowania w panelu wiadomości WebExtension<br />
+      - Pełna aktualizacja ustawień regionalnych - @topoldo<br /><br />
     </p>
     <br />
     <h2 id="main_help">Przegląd PrintingTools NG</h2>
@@ -511,7 +510,7 @@
       <span class="notranslate">edges</span> to pseudoopcja, która ustawia wszystkie marginesy krawędzi na tę
       samą wartość. Marginesy krawędzi są podane w calach.<br /><br />
       Przykłady:<br /><br />
-      P:Mozilla_Zapisz_do_PDF::S:krawędzie=0,25<br />
+      P:Mozilla_Save_to_PDF::S:edges=0.25<br />
       P:Microsoft_Print_to_PDF::S:edgeTop=0.1<br /><br />
       Jeśli chcesz ustawić wszystkie marginesy krawędziowe na 0,10 cala, z wyjątkiem marginesu edgeTop na 0,25
       cala, wpisz następujące polecenie:<br /><br />

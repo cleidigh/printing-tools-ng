@@ -1,7 +1,7 @@
 {
     "manifest_version": 2,
     "name": "PrintingTools NG",
-    "version": "3.1.17",
+    "version": "3.1.18",
     
     "description": "__MSG_extensionDescription__",
     "author": "Christopher Leidigh",
@@ -9,7 +9,7 @@
         "gecko": {
             "id": "PrintingToolsNG@cleidigh.kokkini.net",
             "strict_min_version": "153.0",
-            "strict_max_version": "161.*"
+            "strict_max_version": "163.*"
         }
     },
     "browser_action": {
@@ -17,6 +17,11 @@
       "default_icon": "./chrome/content/icons/printing-tools-ng-icon-32px.png",
       "default_popup": "./chrome/content/test.html"
       
+    },
+     "message_display_action": {
+      "type":"button",
+      "default_label":"__MSG_printLabel__ NG",
+      "default_icon": "./chrome/content/icons/printing-tools-ng-icon-32px.png"
     },
     "experiment_apis": {
         "WindowListener": {
@@ -38,9 +43,7 @@
           }
     },
     "permissions" : [
-      "activeTab",
       "messagesRead",
-      "tabs",
       "menus"
     ],
     "background": {

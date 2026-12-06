@@ -86,7 +86,7 @@ var printingtools = {
 			return;
 		}
 
-		await printingtools.cmd_printng();
+		await printingtools.cmd_printng(data);
 		return true;
 	},
 
@@ -112,7 +112,14 @@ var printingtools = {
 
 		let url2 = await window.ptngAddon.notifyTools.notifyBackground({ command: "getCurrentURL" });
 
-		let msgList = await window.ptngAddon.notifyTools.notifyBackground({ command: "getSelectedMessages" });
+		let msgList;
+		if (options?.selectedMsgIds) {
+			msgList = options.selectedMsgIds;
+		} else {
+			options.selectedMsgEqMsgDisplay = true;
+			msgList = await window.ptngAddon.notifyTools.notifyBackground({ command: "getSelectedMessages" });
+		}
+
 		msgList.forEach(msgId => {
 			let realMessage = window.printingtoolsng.extension
 				.messageManager.get(msgId);
@@ -136,8 +143,6 @@ var printingtools = {
 		if (!printingtools.num) {
 			return;
 		}
-
-		var url = await window.ptngAddon.notifyTools.notifyBackground({ command: "getCurrentURL" });
 
 		// loadptng settings 
 
@@ -177,7 +182,10 @@ var printingtools = {
 			let messagePaneBrowser = this.getMessagePaneBrowser();
 			let selection = messagePaneBrowser.contentWindow.getSelection()
 			// Carret selection not valid
-			if (selection.type == "Caret") {
+			if (!selection) {
+				selection = {};
+				selection.rangeCount = 0;
+			} else if (selection && selection.type == "Caret") {
 				selection.removeAllRanges();
 			}
 
@@ -211,7 +219,7 @@ var printingtools = {
 				console.log("PTNG: Preview mode")
 			}
 
-			if (url !== "undefinedURL") {
+			if (options.selectedMsgEqMsgDisplay) {
 				let messagePaneBrowser = this.getMessagePaneBrowser();
 				// Load the only message in a hidden browser, then use the print preview UI.
 				let uri = printingtools.msgUris[0];
@@ -417,7 +425,7 @@ var printingtools = {
 				await printingtools.reformatLayout();
 
 				// set custom dr ftr tokens before preview
-				let msgHdr = top.messenger.msgHdrFromURI(uri);
+				let msgHdr = this.getHdr(uri);
 
 				printerSettings.setHdrFtrTokens(null, msgHdr);
 
@@ -656,7 +664,7 @@ var printingtools = {
 
 		}
 		let messageService = MailServices.messageServiceFromURI(msgURI);
-		let msgHdr = top.messenger.msgHdrFromURI(msgURI);
+		let msgHdr = this.getHdr(msgURI);
 		let msgSubject = msgHdr.mime2DecodedSubject;
 
 		if (dbgopts.indexOf("trace1") > -1) {
@@ -2416,7 +2424,7 @@ var printingtools = {
 	},
 
 	getFullMessage: async function (msgUri) {
-		printingtools.hdr = messenger.msgHdrFromURI(msgUri);
+		printingtools.hdr = this.getHdr(msgUri);
 
 		let mHdr = window.printingtoolsng.extension.messageManager.convert(printingtools.hdr);
 		let message = await window.ptngAddon.notifyTools.notifyBackground({ command: "getFullMessage", messageId: mHdr.id });

@@ -20,11 +20,9 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Utgivelsesmerknader:</h3>
     <p>
-      – Erstattet utdatert msgHdrFromURI med messageURIToMsgHdr<br />
-      - Bruk ny metode for å bestemme valg<br />
-      – Bruk messages.json for alternativdialogboksen<br />
-      - Fjern avskrevet knappmetode for meldingshode<br /><br />
-      Merk: Bruk høyreklikk-kontekstmenyen for å skrive ut fra et meldingsvindu<br />
+      – Rettelse: Høyreklikk på uvalgt melding i meldingslisten for utskrift<br />
+      – Legg til: Utskriftsknapp for WebExtension-meldingsruten<br />
+      - Fullstendig oppdatering av it-språkvalg - @topoldo<br /><br />
     </p>
     <br />
     <h2 id="main_help">Oversikt over PrintingTools NG</h2>
@@ -160,7 +158,7 @@
         </tr>
         <tr>
           <td><code class="code1">%c</code></td>
-          <td>Foretrukket dato- og klokkeslettrepresentasjon (UTC) for gjeldende språk.</td>
+          <td>Foretrukket dato- og klokkeslettrepresentasjon (UTC) for gjeldende språkinnstilling.</td>
         </tr>
         <tr>
           <td><code class="code1">%C</code></td>
@@ -462,8 +460,7 @@
     </p>
     <p>
       Marginene kan angis med enheter som passer for brukerens lokale innstilling, enten tommer eller
-      millimeter (in eller mm). Merk at på grunn av avrundingsfeil kan noen mm-verdier lagres med små
-      forskjeller.
+      millimeter (in eller mm). Merk at på grunn av avrundingsfeil kan noen mm-verdier lagres med små avvik.
     </p>
     <p></p>
     <p>
@@ -486,7 +483,7 @@
       mellomromseparerte tagger.<br />
       Alternativkodene og formatene er gitt nedenfor:<br /><br />
       <b>Legg til meldings-ID-en på slutten av overskriftstaggen:</b><br /><br />
-      <b>leggMeldings-IDTilHDR</b><br /><br />
+      <b>legg til meldings-ID til HDR</b><br /><br />
       <b>Angi kolonnebredden for overskriftstaggen:</b><br /><br />
       <b>hdrColWidth: <i>nnn</i></b> Der <i>nnn</i> er antall piksler<br /><br />
       <b>Kantmarginer for topptekst og bunntekst:</b><br /><br />

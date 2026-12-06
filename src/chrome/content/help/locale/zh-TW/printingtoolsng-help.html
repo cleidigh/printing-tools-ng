@@ -1,559 +1,562 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="../../printingtoolsng-help.css" type="text/css" />
-    <title>PrintingTools NG 使用說明</title>
-  </head>
-  <body>
-    <table style="width: 100%;">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../../printingtoolsng-help.css" type="text/css" />
+  <title>PrintingTools NG 使用說明</title>
+</head>
+
+<body>
+  <table style="width: 100%;">
+    <tr>
+      <td style="vertical-align: top;">
+        <div style="font-size: 1.8em; font-weight: bold;">PrintingTools NG 使用說明</div>
+        <div id="extVersion" style="padding-left: 4px;">v2.2.1</div>
+      </td>
+      <td style="text-align: right; padding-right: 30px;">
+        <img src="resource://printingtoolsng/icons/printing-tools-ng-icon-64px.png" />
+      </td>
+    </tr>
+  </table>
+  <h3 id="release_notes" style="padding-left: 4px;">发行说明：</h3>
+  <p>
+
+    - 修復：在郵件列表中對未選取的郵件按右鍵即可列印<br>
+    - 新增：WebExtension 郵件窗格列印按鈕<br>
+    - 更新義大利語 (it) 語系檔 - @topoldo <br>
+    <br>
+  </p>
+  <br />
+  <h2 id="main_help">PrintingTools NG 簡介</h2>
+  <p>
+    PrintingTools NG 提供多種電子郵件列印的自訂選項。
+    這個擴充套件可以調整標題與郵件內容的多種設定，
+    此外，也能設定一般 Thunderbird 預覽列印中無法修改的頁面選項。
+    你也可以透過強大的「自訂欄位命名系統」自動命名匯出的 PDF 檔案。
+  </p>
+  <h3 class="indent0">將 Print NG 按鈕加入郵件標題工具列：</h3>
+  <p>
+    自 Thunderbird 版本 115 起，Print NG 按鈕會自動加入工具列。
+    你也可以將此按鈕加入郵件標題工具列，以便在郵件視窗中快速存取列印功能與相關選項。
+    此外，透過附加元件分頁中的扳手圖示按鈕，也能開啟進階選項設定。
+  </p>
+  <div class="indent0"><img src="resource://printingtoolsng/icons/toolbar-button.png" /></div>
+  <br />
+  <p>按照以下步驟將按鈕加入在郵件標題工具列上</p>
+  <div class="indent1">
+    <li>點擊郵件標題工具列上的「更多」按鈕</li>
+    <li>選擇「自訂...」，這會開啟自訂工具列視窗</li>
+    <li>找到「Print NG」按鈕</li>
+    <li>將按鈕拖曳至你想放置的位置</li>
+    <li>使用該按鈕可執行列印、預覽、選項與說明功能</li>
+  </div>
+  <h3 class="indent0">鍵盤快捷鍵說明</h3>
+  <p>
+    PrintingTools 會重新指定 Thunderbird 原本的列印快捷鍵，
+    讓它啟動 PrintingTools 自身的列印功能，而不是使用內建的列印功能。
+    在 Windows 和 Linux 系統上，請使用 Ctrl + P，在 Mac 上則使用 Command + P。
+    此外，也可以使用 Ctrl + Shift + P 快捷鍵開啟選項設定視窗。
+  </p>
+  <h3 class="indent0">以下是標題格式功能的範例：</h3>
+  <div class="indent1">
+    <li>使用 CSS 自訂標題邊框樣式（上下邊框、藍色）</li>
+    <li>標題背景顏色</li>
+    <li>標題對齊</li>
+    <li>自訂標題顯示順序</li>
+    <li>頁面標題與郵件資料夾名稱</li>
+    <li>標題中顯示附加檔案清單與圖示</li>
+    <li>可完全自訂的國際化日期格式</li>
+  </div>
+  <br />
+  <div class="indent0"><img src="resource://printingtoolsng/icons/Ptngex1.png" /></div>
+  <br />
+  <h2 id="customdate_format_help">自訂日期格式</h2>
+  <p>
+    自訂日期選項可讓你完全掌控電子郵件標題中「日期」與「接收日期」的格式。
+    你可以使用多種在地化格式，自由調整幾乎任何顯示樣式。
+    請注意，自訂日期字串中可以包含分隔符號、文字（包括 Unicode 字元），並與下方列出的日期／時間代碼混合使用。<br /><br />**注意：**以下範例中的自訂日期結果，會根據實際日期、使用者的語系與時區而有所不同。
+  </p>
+  <br />
+  <h3 class="indent0">範例：</h3>
+  <table class="dateformat-table">
+    <thead>
       <tr>
-        <td style="vertical-align: top;">
-          <div style="font-size: 1.8em; font-weight: bold;">PrintingTools NG 使用說明</div>
-          <div id="extVersion" style="padding-left: 4px;">v2.2.1</div>
+        <td>日期字串</td>
+        <td>結果</td>
+        <td>說明</td>
+      </tr>
+    </thead>
+    <tr>
+      <td><code class="code1 notranslate">%Y%0%m%1%d%2 %a %t %H:%M:%S [GMT %z]</code></td>
+      <td class="notranslate">2022年04月20日 水 JST 16:06:45 [GMT +0900]</td>
+      <td>ja 日文語系（含自訂文字）</td>
+    </tr>
+    <tr>
+      <td><code class="code1 notranslate">%Y%0%m%1%d%2 %a %t %H:%M:%S</code></td>
+      <td class="notranslate">2022년04월20일 수 KST 16:11:06</td>
+      <td>ko 韓國語系（含自訂文字）</td>
+    </tr>
+    <tr>
+      <td><code class="code1 notranslate">%Y%0%m%1%d%2 %a %H:%M:%S %Z</code></td>
+      <td class="notranslate">2022年04月20日 周三 18:01:42 北京时间</td>
+      <td>zh-CN 中國語系，精簡日期</td>
+    </tr>
+    <tr>
+      <td><code class="code1 notranslate">%Y%0%m%1%d%2 %A %H:%M:%S %t</code></td>
+      <td class="notranslate">2022年04月20日 星期三 18:01:42 CST</td>
+      <td>zh-TW 台灣語系，完整日期</td>
+    </tr>
+    <tr>
+      <td><code class="code1 notranslate">%d.%m.%Y %H:%M:%S %t</code></td>
+      <td class="notranslate">20.04.2022 18:01:42 CET</td>
+      <td>"."作為分割符號</td>
+    </tr>
+    <tr>
+      <td><code class="code1 notranslate">%a, %b %d %Y %H:%M:%S</code></td>
+      <td class="notranslate">Mi, Apr 20 2022 18:01:42</td>
+      <td>de 德國語系，精簡日期(日/月)</td>
+    </tr>
+    <tr>
+      <td><code class="code1 notranslate">%A, %B %d %Y (%H:%M:%S) %t</code></td>
+      <td class="notranslate">Wednesday, April 20 2022 (18:01:42) EDT</td>
+      <td>en-US 美國(英文)語系，完整日期(日/月)</td>
+    </tr>
+  </table>
+  <br />
+  <p>
+    自訂日期格式是透過 % 開頭來進行的，這些格式符號與 Unix 的<code>strftime()</code>函式的功能類似。它是基於 JavaScript 的<a class="link1"
+      href="http://man7.org/linux/man-pages/man3/strftime.3.html"><code>strftime()</code></a>
+    所開發，該函式可用來格式化日期與時間。<br />
+    這個 JavaScript 移植版本由 T. H. Doan 製作（<a
+      href="https://thdoan.github.io/strftime/">https://thdoan.github.io/strftime/</a>）<br />
+  </p>
+  <br />
+  <h3 style="margin-left: 30px;">格式轉換符號說明</h3>
+  <table class="dateformat-table">
+    <thead>
+      <tr>
+        <th>代碼</th>
+        <th>說明</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code class="code1">%a</code></td>
+        <td>星期幾的縮寫</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%A</code></td>
+        <td>星期幾的完整名稱</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%b</code></td>
+        <td>月份縮寫</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%B</code></td>
+        <td>月份完整名稱</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%c</code></td>
+        <td>目前語系偏好的日期與時間（UTC）格式</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%C</code></td>
+        <td>世紀數（年份除以 100），以兩位數表示</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%d</code></td>
+        <td>月份中的日期（十進位，範圍 01 到 31）</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%e</code></td>
+        <td>月份中的日期（十進位，範圍 1 到 31）</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%F</code></td>
+        <td> ISO 8601 日期格式（相當於<code class="code1">%Y-%m-%d</code> ）。</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%G</code></td>
+        <td>
+          ISO 8601 以週為基準的年份（含世紀，四位數）。這個四位數的年份會對應到 ISO 週數（請參考 <code class="code1">%V</code>）。
+          其格式與數值通常與 <code class="code1">%Y</code> 相同，
+          但若該 ISO 週數屬於前一年或下一年，則會顯示對應的那一年的年份。
         </td>
-        <td style="text-align: right; padding-right: 30px;">
-          <img src="resource://printingtoolsng/icons/printing-tools-ng-icon-64px.png" />
+      </tr>
+      <tr>
+        <td><code class="code1">%g</code></td>
+        <td>類似<code class="code1">%G</code>，但只顯示兩位數年份（00–99）</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%H</code></td>
+        <td>
+          24 小時制的小時（00 到 23），另見<code class="code1">%k</code>
         </td>
       </tr>
-    </table>
-    <h3 id="release_notes" style="padding-left: 4px;">发行说明：</h3>
-    <p>
-- 將已棄用的 `msgHdrFromURI` 替換為 `messageURIToMsgHdr`<br>
-- 使用新方法來確定所選內容<br>
-- 在選項對話方塊中使用 `messages.json`<br>
-- 移除已棄用的郵件頭按鈕相關方法<br>
-<br><br>
-注意：若要在郵件視窗中進行列印，請使用右鍵上下文功能表。
-    </p>
-    <br />
-    <h2 id="main_help">PrintingTools NG 簡介</h2>
-    <p>
-		PrintingTools NG 提供多種電子郵件列印的自訂選項。
-		這個擴充套件可以調整標題與郵件內容的多種設定，
-		此外，也能設定一般 Thunderbird 預覽列印中無法修改的頁面選項。
-		你也可以透過強大的「自訂欄位命名系統」自動命名匯出的 PDF 檔案。
-    </p>
-    <h3 class="indent0">將 Print NG 按鈕加入郵件標題工具列：</h3>
-    <p>
-		自 Thunderbird 版本 115 起，Print NG 按鈕會自動加入工具列。
-		你也可以將此按鈕加入郵件標題工具列，以便在郵件視窗中快速存取列印功能與相關選項。
-		此外，透過附加元件分頁中的扳手圖示按鈕，也能開啟進階選項設定。
-    </p>
-    <div class="indent0"><img src="resource://printingtoolsng/icons/toolbar-button.png" /></div>
-    <br />
-    <p>按照以下步驟將按鈕加入在郵件標題工具列上</p>
-    <div class="indent1">
-      <li>點擊郵件標題工具列上的「更多」按鈕</li>
-      <li>選擇「自訂...」，這會開啟自訂工具列視窗</li>
-      <li>找到「Print NG」按鈕</li>
-      <li>將按鈕拖曳至你想放置的位置</li>
-      <li>使用該按鈕可執行列印、預覽、選項與說明功能</li>
-    </div>
-    <h3 class="indent0">鍵盤快捷鍵說明</h3>
-    <p>
-		PrintingTools 會重新指定 Thunderbird 原本的列印快捷鍵，
-		讓它啟動 PrintingTools 自身的列印功能，而不是使用內建的列印功能。
-		在 Windows 和 Linux 系統上，請使用 Ctrl + P，在 Mac 上則使用 Command + P。
-		此外，也可以使用 Ctrl + Shift + P 快捷鍵開啟選項設定視窗。
-    </p>
-    <h3 class="indent0">以下是標題格式功能的範例：</h3>
-    <div class="indent1">
-      <li>使用 CSS 自訂標題邊框樣式（上下邊框、藍色）</li>
-      <li>標題背景顏色</li>
-      <li>標題對齊</li>
-      <li>自訂標題顯示順序</li>
-      <li>頁面標題與郵件資料夾名稱</li>
-      <li>標題中顯示附加檔案清單與圖示</li>
-      <li>可完全自訂的國際化日期格式</li>
-    </div>
-    <br />
-    <div class="indent0"><img src="resource://printingtoolsng/icons/Ptngex1.png" /></div>
-    <br />
-    <h2 id="customdate_format_help">自訂日期格式</h2>
-    <p>
-		自訂日期選項可讓你完全掌控電子郵件標題中「日期」與「接收日期」的格式。
-		你可以使用多種在地化格式，自由調整幾乎任何顯示樣式。
-		請注意，自訂日期字串中可以包含分隔符號、文字（包括 Unicode 字元），並與下方列出的日期／時間代碼混合使用。<br /><br />**注意：**以下範例中的自訂日期結果，會根據實際日期、使用者的語系與時區而有所不同。
-    </p>
-    <br />
-    <h3 class="indent0">範例：</h3>
-    <table class="dateformat-table">
-      <thead>
-        <tr>
-          <td>日期字串</td>
-          <td>結果</td>
-          <td>說明</td>
-        </tr>
-      </thead>
       <tr>
-        <td><code class="code1 notranslate">%Y%0%m%1%d%2 %a %t %H:%M:%S [GMT %z]</code></td>
-        <td class="notranslate">2022年04月20日 水 JST 16:06:45 [GMT +0900]</td>
-        <td>ja 日文語系（含自訂文字）</td>
+        <td><code class="code1">%I</code></td>
+        <td>
+          12 小時制的小時（01 到 12），另見<code class="code1">%l</code>
+        </td>
       </tr>
       <tr>
-        <td><code class="code1 notranslate">%Y%0%m%1%d%2 %a %t %H:%M:%S</code></td>
-        <td class="notranslate">2022년04월20일 수 KST 16:11:06</td>
-        <td>ko 韓國語系（含自訂文字）</td>
+        <td><code class="code1">%j</code></td>
+        <td>一年中的第幾天（001 到 366）</td>
       </tr>
       <tr>
-        <td><code class="code1 notranslate">%Y%0%m%1%d%2 %a %H:%M:%S %Z</code></td>
-        <td class="notranslate">2022年04月20日 周三 18:01:42 北京时间</td>
-        <td>zh-CN 中國語系，精簡日期</td>
+        <td><code class="code1">%k</code></td>
+        <td>
+          24 小時制的小時（0 到 23），另見 <code class="code1">%H</code>
+        </td>
       </tr>
       <tr>
-        <td><code class="code1 notranslate">%Y%0%m%1%d%2 %A %H:%M:%S %t</code></td>
-        <td class="notranslate">2022年04月20日 星期三 18:01:42 CST</td>
-        <td>zh-TW 台灣語系，完整日期</td>
+        <td><code class="code1">%l</code></td>
+        <td>
+          12 小時制的小時（1 到 12），另見<code class="code1">%I</code>
+        </td>
       </tr>
       <tr>
-        <td><code class="code1 notranslate">%d.%m.%Y %H:%M:%S %t</code></td>
-        <td class="notranslate">20.04.2022 18:01:42 CET</td>
-        <td>"."作為分割符號</td>
+        <td><code class="code1">%m</code></td>
+        <td>月份（01 到 12）</td>
       </tr>
       <tr>
-        <td><code class="code1 notranslate">%a, %b %d %Y %H:%M:%S</code></td>
-        <td class="notranslate">Mi, Apr 20 2022 18:01:42</td>
-        <td>de 德國語系，精簡日期(日/月)</td>
+        <td><code class="code1">%n</code></td>
+        <td>月份（1 到 12）</td>
       </tr>
       <tr>
-        <td><code class="code1 notranslate">%A, %B %d %Y (%H:%M:%S) %t</code></td>
-        <td class="notranslate">Wednesday, April 20 2022 (18:01:42) EDT</td>
-        <td>en-US 美國(英文)語系，完整日期(日/月)</td>
+        <td><code class="code1">%M</code></td>
+        <td>分鐘（00 到 59）</td>
       </tr>
-    </table>
-    <br />
-    <p>
-      自訂日期格式是透過 % 開頭來進行的，這些格式符號與 Unix 的<code>strftime()</code>函式的功能類似。它是基於 JavaScript 的<a
-        class="link1"
-        href="http://man7.org/linux/man-pages/man3/strftime.3.html"
-        ><code>strftime()</code></a>
-		所開發，該函式可用來格式化日期與時間。<br />
-		這個 JavaScript 移植版本由 T. H. Doan 製作（<a href="https://thdoan.github.io/strftime/">https://thdoan.github.io/strftime/</a>）<br />
-    </p>
-    <br />
-    <h3 style="margin-left: 30px;">格式轉換符號說明</h3>
-    <table class="dateformat-table">
-      <thead>
-        <tr>
-          <th>代碼</th>
-          <th>說明</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><code class="code1">%a</code></td>
-          <td>星期幾的縮寫</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%A</code></td>
-          <td>星期幾的完整名稱</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%b</code></td>
-          <td>月份縮寫</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%B</code></td>
-          <td>月份完整名稱</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%c</code></td>
-          <td>目前語系偏好的日期與時間（UTC）格式</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%C</code></td>
-          <td>世紀數（年份除以 100），以兩位數表示</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%d</code></td>
-          <td>月份中的日期（十進位，範圍 01 到 31）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%e</code></td>
-          <td>月份中的日期（十進位，範圍 1 到 31）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%F</code></td>
-          <td>	ISO 8601 日期格式（相當於<code class="code1">%Y-%m-%d</code> ）。</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%G</code></td>
-          <td>
-            ISO 8601 以週為基準的年份（含世紀，四位數）。這個四位數的年份會對應到 ISO 週數（請參考 <code class="code1">%V</code>）。  
-			其格式與數值通常與 <code class="code1">%Y</code> 相同，  
-			但若該 ISO 週數屬於前一年或下一年，則會顯示對應的那一年的年份。
-          </td>
-        </tr>
-        <tr>
-          <td><code class="code1">%g</code></td>
-          <td>類似<code class="code1">%G</code>，但只顯示兩位數年份（00–99）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%H</code></td>
-          <td>
-            24 小時制的小時（00 到 23），另見<code class="code1">%k</code>
-          </td>
-        </tr>
-        <tr>
-          <td><code class="code1">%I</code></td>
-          <td>
-            12 小時制的小時（01 到 12），另見<code class="code1">%l</code>
-          </td>
-        </tr>
-        <tr>
-          <td><code class="code1">%j</code></td>
-          <td>一年中的第幾天（001 到 366）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%k</code></td>
-          <td>
-            24 小時制的小時（0 到 23），另見 <code class="code1">%H</code>
-          </td>
-        </tr>
-        <tr>
-          <td><code class="code1">%l</code></td>
-          <td>
-            12 小時制的小時（1 到 12），另見<code class="code1">%I</code>
-          </td>
-        </tr>
-        <tr>
-          <td><code class="code1">%m</code></td>
-          <td>月份（01 到 12）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%n</code></td>
-          <td>月份（1 到 12）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%M</code></td>
-          <td>分鐘（00 到 59）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%p</code></td>
-          <td>時間值對應的 AM 或 PM，中午為 PM，午夜為 AM</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%P</code></td>
-          <td>類似<code class="code1">%p</code>，但為小寫（am 或 pm）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%s</code></td>
-          <td>自 1970-01-01 00:00:00 UTC 起的秒數</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%S</code></td>
-          <td>秒數（00 到 59）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%u</code></td>
-          <td>星期幾（1 到 7，星期一為 1），另見 <code class="code1">%w</code></td>
-        </tr>
-        <tr>
-          <td><code class="code1">%V</code></td>
-          <td>
-            ISO 週數（01 到 53，第一週為新年中有四天的週）
-          </td>
-        </tr>
-        <tr>
-          <td><code class="code1">%w</code></td>
-          <td>星期幾（0 到 6，星期日為 0），另見<code class="code1">%u</code></td>
-        </tr>
-        <tr>
-          <td><code class="code1">%x</code></td>
-          <td>目前語系偏好的日期格式（不含時間）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%X</code></td>
-          <td>目前語系偏好的時間格式（不含日期）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%y</code></td>
-          <td>年份（不含世紀，00 到 99）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%Y</code></td>
-          <td>年份（含世紀）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%z</code></td>
-          <td>
-            數字時區偏移量(<code class="code1">+hhmm</code>或<code class="code1">-hhmm</code>)
-          </td>
-        </tr>
-        <tr>
-          <td><code class="code1">%Z</code></td>
-          <td>時區名稱或縮寫</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%t</code></td>
-          <td>時區縮寫（精簡）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%0</code></td>
-          <td>年份文字，主要用於亞洲語系（zh-CN：年，ko：년）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%1</code></td>
-          <td>月份文字，主要用於亞洲語系（zh-TW：月，ko：월）</td>
-        </tr>
-        <tr>
-          <td><code class="code1">%2</code></td>
-          <td>日期文字，主要用於亞洲語系（ja：日，ko：일）</td>
-        </tr>
-      </tbody>
-    </table>
-    <h3 class="indent0">相容性注意事項：</h3>
-	<ul>
-		<li><code class="code1">%c</code> - 格式化的字串略有不同</li>
-		<li><code class="code1">%D</code> - 尚未支援（請改用 <code class="code1">%m/%d/%y</code> 或 <code class="code1">%d/%m/%y</code>）</li>
-		<li><code class="code1">%e</code> - 不會補上空格</li>
-		<li><code class="code1">%E</code> - 尚未支援</li>
-		<li><code class="code1">%h</code> - 尚未支援（請改用 <code class="code1">%b</code>）</li>
-		<li><code class="code1">%k</code> - 不會補上空格</li>
-		<li><code class="code1">%n</code> - 類似 <code class="code1">%m</code>，但不會補 0（若要換行請使用 <code class="code1">\n</code>）</li>
-		<li><code class="code1">%O</code> - 尚未支援</li>
-		<li><code class="code1">%r</code> - 尚未支援（請改用 <code class="code1">%I:%M:%S %p</code>）</li>
-		<li><code class="code1">%R</code> - 尚未支援（請改用 <code class="code1">%H:%M</code>）</li>
-		<li><code class="code1">%t</code> - 尚未支援（請改用 <code class="code1">\t</code>）</li>
-		<li><code class="code1">%T</code> - 尚未支援（請改用 <code class="code1">%H:%M:%S</code>）</li>
-		<li><code class="code1">%U</code> - 尚未支援</li>
-		<li><code class="code1">%W</code> - 尚未支援</li>
-		<li><code class="code1">%+</code> - 尚未支援</li>
-		<li><code class="code1">%%</code> - 尚未支援（請改用 <code class="code1">%</code>）</li>
-	</ul>
+      <tr>
+        <td><code class="code1">%p</code></td>
+        <td>時間值對應的 AM 或 PM，中午為 PM，午夜為 AM</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%P</code></td>
+        <td>類似<code class="code1">%p</code>，但為小寫（am 或 pm）</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%s</code></td>
+        <td>自 1970-01-01 00:00:00 UTC 起的秒數</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%S</code></td>
+        <td>秒數（00 到 59）</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%u</code></td>
+        <td>星期幾（1 到 7，星期一為 1），另見 <code class="code1">%w</code></td>
+      </tr>
+      <tr>
+        <td><code class="code1">%V</code></td>
+        <td>
+          ISO 週數（01 到 53，第一週為新年中有四天的週）
+        </td>
+      </tr>
+      <tr>
+        <td><code class="code1">%w</code></td>
+        <td>星期幾（0 到 6，星期日為 0），另見<code class="code1">%u</code></td>
+      </tr>
+      <tr>
+        <td><code class="code1">%x</code></td>
+        <td>目前語系偏好的日期格式（不含時間）</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%X</code></td>
+        <td>目前語系偏好的時間格式（不含日期）</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%y</code></td>
+        <td>年份（不含世紀，00 到 99）</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%Y</code></td>
+        <td>年份（含世紀）</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%z</code></td>
+        <td>
+          數字時區偏移量(<code class="code1">+hhmm</code>或<code class="code1">-hhmm</code>)
+        </td>
+      </tr>
+      <tr>
+        <td><code class="code1">%Z</code></td>
+        <td>時區名稱或縮寫</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%t</code></td>
+        <td>時區縮寫（精簡）</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%0</code></td>
+        <td>年份文字，主要用於亞洲語系（zh-CN：年，ko：년）</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%1</code></td>
+        <td>月份文字，主要用於亞洲語系（zh-TW：月，ko：월）</td>
+      </tr>
+      <tr>
+        <td><code class="code1">%2</code></td>
+        <td>日期文字，主要用於亞洲語系（ja：日，ko：일）</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 class="indent0">相容性注意事項：</h3>
+  <ul>
+    <li><code class="code1">%c</code> - 格式化的字串略有不同</li>
+    <li><code class="code1">%D</code> - 尚未支援（請改用 <code class="code1">%m/%d/%y</code> 或 <code
+        class="code1">%d/%m/%y</code>）</li>
+    <li><code class="code1">%e</code> - 不會補上空格</li>
+    <li><code class="code1">%E</code> - 尚未支援</li>
+    <li><code class="code1">%h</code> - 尚未支援（請改用 <code class="code1">%b</code>）</li>
+    <li><code class="code1">%k</code> - 不會補上空格</li>
+    <li><code class="code1">%n</code> - 類似 <code class="code1">%m</code>，但不會補 0（若要換行請使用 <code class="code1">\n</code>）
+    </li>
+    <li><code class="code1">%O</code> - 尚未支援</li>
+    <li><code class="code1">%r</code> - 尚未支援（請改用 <code class="code1">%I:%M:%S %p</code>）</li>
+    <li><code class="code1">%R</code> - 尚未支援（請改用 <code class="code1">%H:%M</code>）</li>
+    <li><code class="code1">%t</code> - 尚未支援（請改用 <code class="code1">\t</code>）</li>
+    <li><code class="code1">%T</code> - 尚未支援（請改用 <code class="code1">%H:%M:%S</code>）</li>
+    <li><code class="code1">%U</code> - 尚未支援</li>
+    <li><code class="code1">%W</code> - 尚未支援</li>
+    <li><code class="code1">%+</code> - 尚未支援</li>
+    <li><code class="code1">%%</code> - 尚未支援（請改用 <code class="code1">%</code>）</li>
+  </ul>
 
-    <br />
-    <h2 id="pdf_output_help">PDF 匯出與自動檔名</h2>
+  <br />
+  <h2 id="pdf_output_help">PDF 匯出與自動檔名</h2>
 
-	<p>
-		PDF 匯出現在可以透過「命名欄位標記系統」自動命名，並儲存到預先指定的 PDF 匯出資料夾。  
-		這在一次列印多封郵件時特別實用，因為不需要每封郵件都手動選擇檔名與儲存位置。
-	</p>
+  <p>
+    PDF 匯出現在可以透過「命名欄位標記系統」自動命名，並儲存到預先指定的 PDF 匯出資料夾。
+    這在一次列印多封郵件時特別實用，因為不需要每封郵件都手動選擇檔名與儲存位置。
+  </p>
 
-	<p>
-		請啟用 PDF 匯出資料夾功能，並選擇一個儲存位置。匯出的檔名將依照你設定的格式自動產生。
-	</p>
+  <p>
+    請啟用 PDF 匯出資料夾功能，並選擇一個儲存位置。匯出的檔名將依照你設定的格式自動產生。
+  </p>
 
-	<p>
-		檔名格式由「命名欄位標記」與其他靜態字元（如分隔符號或空格）組成。  
-		進階檔名格式可使用多種代碼組合、文字與有效的檔名字元構成完整的檔案名稱。  
-		無效的檔名字元包含：<code>| * : &lt; &gt; ? \ / "</code>
-	</p>
+  <p>
+    檔名格式由「命名欄位標記」與其他靜態字元（如分隔符號或空格）組成。
+    進階檔名格式可使用多種代碼組合、文字與有效的檔名字元構成完整的檔案名稱。
+    無效的檔名字元包含：<code>| * : &lt; &gt; ? \ / "</code>
+  </p>
 
-	<p>
-		預設的檔名格式是：${subject}，也就是郵件的主旨。
-	</p>
+  <p>
+    預設的檔名格式是：${subject}，也就是郵件的主旨。
+  </p>
 
-	<p><strong>範例：</strong></p>
-	<p>
-		<span class="notranslate"><code>${subject}</code></span> - 預設格式，郵件主旨<br>
-		<span class="notranslate"><code>${prefix}_${date_custom}_${sender}</code></span> - 使用自訂日期格式取代預設<br>
-		<span class="notranslate"><code>${subject}-GmailMsg-${date}-${index}</code></span> - 加上自訂文字的範例<br>
-	</p>
+  <p><strong>範例：</strong></p>
+  <p>
+    <span class="notranslate"><code>${subject}</code></span> - 預設格式，郵件主旨<br>
+    <span class="notranslate"><code>${prefix}_${date_custom}_${sender}</code></span> - 使用自訂日期格式取代預設<br>
+    <span class="notranslate"><code>${subject}-GmailMsg-${date}-${index}</code></span> - 加上自訂文字的範例<br>
+  </p>
 
-	<p>
-		下方表格列出了可用於「檔名格式」中的所有命名欄位標記。
-	</p>
-	
-	
-
-    <table class="token-table">
-		<tr>
-			<td>命名欄位</td>
-			<td>說明</td>
-		</tr>
-		<tr>
-			<td class="notranslate"><code>${subject}</code></td>
-			<td>郵件的主旨。</td>
-		</tr>
-		<tr>
-			<td class="notranslate"><code>${sender}</code></td>
-			<td>寄件人的名稱。</td>
-		</tr>
-		<tr>
-			<td class="notranslate"><code>${recipient}</code></td>
-			<td>收件人的名稱。</td>
-		</tr>
-		<tr>
-			<td class="notranslate"><code>${sender_email}</code></td>
-			<td>寄件人的電子郵件地址。</td>
-		</tr>
-		<tr>
-			<td class="notranslate"><code>${recipient_email}</code></td>
-			<td>收件人的電子郵件地址。</td>
-		</tr>
-		<tr>
-			<td class="notranslate"><code>${smart_name}</code></td>
-			<td>如果郵件位於寄件備份匣，則為收件人名稱；否則為寄件人名稱。</td>
-		</tr>
-		<tr>
-			<td class="notranslate"><code>${index}</code></td>
-			<td>郵件的索引編號。</td>
-		</tr>
-		<tr>
-			<td class="notranslate"><code>${prefix}</code></td>
-			<td>前綴文字的選項值。</td>
-		</tr>
-		<tr>
-			<td class="notranslate"><code>${suffix}</code></td>
-			<td>後綴文字的選項值。</td>
-		</tr>
-		<tr>
-			<td class="notranslate"><code>${date}</code></td>
-			<td>標準日期格式。預設格式為：YYYYMMDDHHmm。</td>
-		</tr>
-		<tr>
-			<td class="notranslate"><code>${date_custom}</code></td>
-			<td>自訂日期格式。請參閱自訂日期格式說明。</td>
-		</tr>
-	</table>
-
-	
-	
-    <br />
-	
-	
-    <h2 id="print_options_help">列印與版面設定</h2>
-
-	<p>
-		這些選項可讓你設定預設印表機，以及每台印表機專屬的版面配置。  
-		你也可以啟用「快速列印模式」，直接列印而不顯示預覽畫面。
-	</p>
-
-	<p>
-		版面設定適用於預覽列印或實際列印時。這些設定會在每次列印時保留。  
-		如果你在列印預覽中變更了 PrintingTools NG 的設定，它們不會影響接下來的列印。  
-		有些項目無法在預覽對話框中修改，例如頁首與頁尾；  
-		也有些項目預覽不會保留，通常每次列印都要重新設定。  
-		PrintingTools NG 解決了這兩種情況。
-	</p>
-
-	<p>
-		一個無法在預覽中儲存的設定是「列印範圍」。  
-		常見的情境是只想列印郵件的第一頁作為預設。  
-		以往每次都要手動設定列印範圍。
-		注意：若你在 PrintingTools NG 中設定的頁碼範圍無效（例如超過頁數），  
-		那麼在列印前需要於預覽中修正。  
-		如果設定為「1」，則永遠有效，會列印郵件的第一頁。
-	</p>
-
-	<p><strong>備註：</strong></p>
-
-	<p>縮放選項允許你設定永久性的縮放比例。</p>
-
-	<p>列印範圍的寫法與預覽畫面相同，例如：1、1-2、3-4,5。  
-		若指定的範圍對某封郵件無效，預覽畫面會顯示錯誤。
-	</p>
-
-	<p>
-		邊界單位可依照使用者地區選擇使用「英吋（in）」或「公釐（mm）」。  
-		注意：由於四捨五入誤差，某些 mm 數值儲存時可能會有些微差距。
-	</p>
-
-	<p>
-		你可以在頁首與頁尾中插入下列的郵件變數，或輸入自訂文字。  
-		若你不想列印任何頁首／頁尾來節省紙張，只要將所有欄位留空即可。
-	</p>
-
-	<div class="indent1">
-		<li>&D = 日期</li>
-		<li>&P = 頁碼</li>
-		<li>&PT = 頁碼／總頁數（例如「3 / 5」）</li>
-		<li>&T = 頁面標題（郵件主旨）</li>
-		<li>&U = 網址（郵件的 URL）</li>
-	</div>
+  <p>
+    下方表格列出了可用於「檔名格式」中的所有命名欄位標記。
+  </p>
 
 
-    <h2 id="advanced_options_help">進階選項</h2>
-<p>
-	這些選項可讓你設定比基本介面更多的列印參數。目前的進階功能是用來控制頁首與頁尾的邊緣邊界（edge margins）。  
-	這些設定位於「其他選項」頁籤中的「進階選項」，並以空白隔開各個條目。<br>
-	格式如下：<br><br>
 
-	P:<i>印表機名稱</i>::S:<i>選項名稱</i>=<i>數值</i><br><br>
+  <table class="token-table">
+    <tr>
+      <td>命名欄位</td>
+      <td>說明</td>
+    </tr>
+    <tr>
+      <td class="notranslate"><code>${subject}</code></td>
+      <td>郵件的主旨。</td>
+    </tr>
+    <tr>
+      <td class="notranslate"><code>${sender}</code></td>
+      <td>寄件人的名稱。</td>
+    </tr>
+    <tr>
+      <td class="notranslate"><code>${recipient}</code></td>
+      <td>收件人的名稱。</td>
+    </tr>
+    <tr>
+      <td class="notranslate"><code>${sender_email}</code></td>
+      <td>寄件人的電子郵件地址。</td>
+    </tr>
+    <tr>
+      <td class="notranslate"><code>${recipient_email}</code></td>
+      <td>收件人的電子郵件地址。</td>
+    </tr>
+    <tr>
+      <td class="notranslate"><code>${smart_name}</code></td>
+      <td>如果郵件位於寄件備份匣，則為收件人名稱；否則為寄件人名稱。</td>
+    </tr>
+    <tr>
+      <td class="notranslate"><code>${index}</code></td>
+      <td>郵件的索引編號。</td>
+    </tr>
+    <tr>
+      <td class="notranslate"><code>${prefix}</code></td>
+      <td>前綴文字的選項值。</td>
+    </tr>
+    <tr>
+      <td class="notranslate"><code>${suffix}</code></td>
+      <td>後綴文字的選項值。</td>
+    </tr>
+    <tr>
+      <td class="notranslate"><code>${date}</code></td>
+      <td>標準日期格式。預設格式為：YYYYMMDDHHmm。</td>
+    </tr>
+    <tr>
+      <td class="notranslate"><code>${date_custom}</code></td>
+      <td>自訂日期格式。請參閱自訂日期格式說明。</td>
+    </tr>
+  </table>
 
-	印表機名稱中的空格需改為底線，  
-	內建的「儲存為 PDF」功能名稱為：Mozilla_Save_to_PDF<br><br>
-
-	另一個範例：Microsoft_Print_to_PDF<br><br>
-
-	目前可用的選項名稱包括：<br>
-	<span class="notranslate">edges、edgeTop、edgeBottom、edgeLeft、edgeRight</span><br><br>
-
-	<span class="notranslate">edges</span> 是一種「虛擬選項」，可以一次設定四邊的邊界為相同的數值。  
-	邊界的單位為英吋（in）。<br><br>
-
-	範例：<br><br>
-
-	P:Mozilla_Save_to_PDF::S:edges=0.25<br>
-	P:Microsoft_Print_to_PDF::S:edgeTop=0.1<br><br>
-
-	如果你希望除了 edgeTop 設定為 0.25 英吋，其餘邊界都設為 0.10 英吋，可輸入：<br><br>
-
-	P:Mozilla_Save_to_PDF::S:edges=0.10 P:Mozilla_Save_to_PDF::S:edgeTop=0.25
-</p>
-
-	<h2>技術支援</h2>
-	<p>
-		請在此擴充套件的 GitHub 儲存庫中回報問題或提出功能需求：  
-		<a class="link1" href="https://github.com/cleidigh/printing-tools-ng/issues">PrintingTools NG 問題追蹤</a><br><br>
-
-		在回報錯誤時，請提供下列資訊以協助排除問題：<br>
-		- PrintingTools NG 版本<br>
-		- Thunderbird 版本<br>
-		- 作業系統與版本<br>
-		- 除錯資訊（從「Debug Console（除錯主控台）」複製，快捷鍵 Ctrl + Shift + J）<br>
-		- 問題發生的具體操作步驟<br>
-	</p>
 
 
-    <h2 id="debug_options_help">除錯選項</h2>
-	<p>
-		除錯選項是一組關鍵字，需以空格分隔輸入。  
-		這些選項通常用於「除錯主控台（Debug Console）」輸出，  
-		也可用於測試或開啟不同的模式。
-	</p>
+  <br />
 
-	<div class="indent1">
-		<li><code class="notranslate">initialsource</code> - 顯示原始郵件內容（在 PTNG 格式化前）</li>
-		<li><code class="notranslate">finaloutput</code> - 顯示最終輸出的郵件內容</li>
-		<li><code class="notranslate">pdfoutput</code> - 顯示 PDF 輸出的除錯資訊</li>
-		<li><code class="notranslate">printsettings</code> - 顯示列印與版面設定的除錯資訊</li>
-		<li><code class="notranslate">helpinwin</code> - 將說明顯示在獨立視窗中（預設為分頁）</li>
-	</div>
 
-	<h2>致謝</h2>
-	<div class="indent1">
-		<li>PrintingTools NG 是基於 Paolo "Kosmos" 所開發的原始擴充套件</li>
-		<li>List.js - 作者：Jonny Strömberg（https://listjs.com）</li>
-		<li>Latinize.js - 作者：Jakub Dundalek（https://github.com/dundalek/latinize）</li>
-	</div>
+  <h2 id="print_options_help">列印與版面設定</h2>
 
-	<p>
-		特別感謝以下使用者提供功能建議與測試協助：<br><br>
+  <p>
+    這些選項可讓你設定預設印表機，以及每台印表機專屬的版面配置。
+    你也可以啟用「快速列印模式」，直接列印而不顯示預覽畫面。
+  </p>
 
-		- <code class="notranslate">@kiki-ja（重大版本與功能管理協助）</code><br>
-		- <code class="notranslate">@RRoenn</code><br>
-		- <code class="notranslate">@tidebre67</code><br>
-		- <code class="notranslate">@reinerblock</code><br>
-		- <code class="notranslate">@querixg</code><br>
-		- <code class="notranslate">@jobisoft</code><br>
-		- <code class="notranslate">@JF1313</code><br>
-		- <code class="notranslate">@DenB10</code><br />
-		- <code class="notranslate">@ichnilatis-gr</code><br />
-		- <code class="notranslate">@KC-T</code><br>
-		- <code class="notranslate">@madvinegar</code><br>
-		- <code class="notranslate">@ditchfinder</code><br>
-		- <code class="notranslate">@3LaHoonK</code><br>
-		- <code class="notranslate">@realraven</code><br>
-		- <code class="notranslate">@librelegal</code><br>
-		- <code class="notranslate">@Francewhoa</code><br>
-		- <code class="notranslate">@foxfan100</code><br>
-		- <code class="notranslate">@pechh</code><br>
-	</p>
+  <p>
+    版面設定適用於預覽列印或實際列印時。這些設定會在每次列印時保留。
+    如果你在列印預覽中變更了 PrintingTools NG 的設定，它們不會影響接下來的列印。
+    有些項目無法在預覽對話框中修改，例如頁首與頁尾；
+    也有些項目預覽不會保留，通常每次列印都要重新設定。
+    PrintingTools NG 解決了這兩種情況。
+  </p>
 
-    <script type="text/javascript" src="../../help.js"></script>
-  </body>
+  <p>
+    一個無法在預覽中儲存的設定是「列印範圍」。
+    常見的情境是只想列印郵件的第一頁作為預設。
+    以往每次都要手動設定列印範圍。
+    注意：若你在 PrintingTools NG 中設定的頁碼範圍無效（例如超過頁數），
+    那麼在列印前需要於預覽中修正。
+    如果設定為「1」，則永遠有效，會列印郵件的第一頁。
+  </p>
+
+  <p><strong>備註：</strong></p>
+
+  <p>縮放選項允許你設定永久性的縮放比例。</p>
+
+  <p>列印範圍的寫法與預覽畫面相同，例如：1、1-2、3-4,5。
+    若指定的範圍對某封郵件無效，預覽畫面會顯示錯誤。
+  </p>
+
+  <p>
+    邊界單位可依照使用者地區選擇使用「英吋（in）」或「公釐（mm）」。
+    注意：由於四捨五入誤差，某些 mm 數值儲存時可能會有些微差距。
+  </p>
+
+  <p>
+    你可以在頁首與頁尾中插入下列的郵件變數，或輸入自訂文字。
+    若你不想列印任何頁首／頁尾來節省紙張，只要將所有欄位留空即可。
+  </p>
+
+  <div class="indent1">
+    <li>&D = 日期</li>
+    <li>&P = 頁碼</li>
+    <li>&PT = 頁碼／總頁數（例如「3 / 5」）</li>
+    <li>&T = 頁面標題（郵件主旨）</li>
+    <li>&U = 網址（郵件的 URL）</li>
+  </div>
+
+
+  <h2 id="advanced_options_help">進階選項</h2>
+  <p>
+    這些選項可讓你設定比基本介面更多的列印參數。目前的進階功能是用來控制頁首與頁尾的邊緣邊界（edge margins）。
+    這些設定位於「其他選項」頁籤中的「進階選項」，並以空白隔開各個條目。<br>
+    格式如下：<br><br>
+
+    P:<i>印表機名稱</i>::S:<i>選項名稱</i>=<i>數值</i><br><br>
+
+    印表機名稱中的空格需改為底線，
+    內建的「儲存為 PDF」功能名稱為：Mozilla_Save_to_PDF<br><br>
+
+    另一個範例：Microsoft_Print_to_PDF<br><br>
+
+    目前可用的選項名稱包括：<br>
+    <span class="notranslate">edges、edgeTop、edgeBottom、edgeLeft、edgeRight</span><br><br>
+
+    <span class="notranslate">edges</span> 是一種「虛擬選項」，可以一次設定四邊的邊界為相同的數值。
+    邊界的單位為英吋（in）。<br><br>
+
+    範例：<br><br>
+
+    P:Mozilla_Save_to_PDF::S:edges=0.25<br>
+    P:Microsoft_Print_to_PDF::S:edgeTop=0.1<br><br>
+
+    如果你希望除了 edgeTop 設定為 0.25 英吋，其餘邊界都設為 0.10 英吋，可輸入：<br><br>
+
+    P:Mozilla_Save_to_PDF::S:edges=0.10 P:Mozilla_Save_to_PDF::S:edgeTop=0.25
+  </p>
+
+  <h2>技術支援</h2>
+  <p>
+    請在此擴充套件的 GitHub 儲存庫中回報問題或提出功能需求：
+    <a class="link1" href="https://github.com/cleidigh/printing-tools-ng/issues">PrintingTools NG 問題追蹤</a><br><br>
+
+    在回報錯誤時，請提供下列資訊以協助排除問題：<br>
+    - PrintingTools NG 版本<br>
+    - Thunderbird 版本<br>
+    - 作業系統與版本<br>
+    - 除錯資訊（從「Debug Console（除錯主控台）」複製，快捷鍵 Ctrl + Shift + J）<br>
+    - 問題發生的具體操作步驟<br>
+  </p>
+
+
+  <h2 id="debug_options_help">除錯選項</h2>
+  <p>
+    除錯選項是一組關鍵字，需以空格分隔輸入。
+    這些選項通常用於「除錯主控台（Debug Console）」輸出，
+    也可用於測試或開啟不同的模式。
+  </p>
+
+  <div class="indent1">
+    <li><code class="notranslate">initialsource</code> - 顯示原始郵件內容（在 PTNG 格式化前）</li>
+    <li><code class="notranslate">finaloutput</code> - 顯示最終輸出的郵件內容</li>
+    <li><code class="notranslate">pdfoutput</code> - 顯示 PDF 輸出的除錯資訊</li>
+    <li><code class="notranslate">printsettings</code> - 顯示列印與版面設定的除錯資訊</li>
+    <li><code class="notranslate">helpinwin</code> - 將說明顯示在獨立視窗中（預設為分頁）</li>
+  </div>
+
+  <h2>致謝</h2>
+  <div class="indent1">
+    <li>PrintingTools NG 是基於 Paolo "Kosmos" 所開發的原始擴充套件</li>
+    <li>List.js - 作者：Jonny Strömberg（https://listjs.com）</li>
+    <li>Latinize.js - 作者：Jakub Dundalek（https://github.com/dundalek/latinize）</li>
+  </div>
+
+  <p>
+    特別感謝以下使用者提供功能建議與測試協助：<br><br>
+
+    - <code class="notranslate">@kiki-ja（重大版本與功能管理協助）</code><br>
+    - <code class="notranslate">@RRoenn</code><br>
+    - <code class="notranslate">@tidebre67</code><br>
+    - <code class="notranslate">@reinerblock</code><br>
+    - <code class="notranslate">@querixg</code><br>
+    - <code class="notranslate">@jobisoft</code><br>
+    - <code class="notranslate">@JF1313</code><br>
+    - <code class="notranslate">@DenB10</code><br />
+    - <code class="notranslate">@ichnilatis-gr</code><br />
+    - <code class="notranslate">@KC-T</code><br>
+    - <code class="notranslate">@madvinegar</code><br>
+    - <code class="notranslate">@ditchfinder</code><br>
+    - <code class="notranslate">@3LaHoonK</code><br>
+    - <code class="notranslate">@realraven</code><br>
+    - <code class="notranslate">@librelegal</code><br>
+    - <code class="notranslate">@Francewhoa</code><br>
+    - <code class="notranslate">@foxfan100</code><br>
+    - <code class="notranslate">@pechh</code><br>
+  </p>
+
+  <script type="text/javascript" src="../../help.js"></script>
+</body>
+
 </html>
