@@ -219,6 +219,7 @@ let ptngMenuDef = {
 async function cmd_print(ctxInfo, tab) {
 	let selectedMsgIds = ctxInfo?.selectedMessages?.messages.map(msg => msg.id);
 	let msg = await messenger.messageDisplay.getDisplayedMessage(tab.id);
+	console.log(msg)
 	let selectedMsgEqMsgDisplay = (ctxInfo?.selectedMessages?.messages[0]?.id == msg?.id);
 	var windows = await browser.windows.getAll({ populate: true });
 	let currentWin = windows.find(fw => fw.focused)
