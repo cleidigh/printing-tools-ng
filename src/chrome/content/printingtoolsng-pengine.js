@@ -115,6 +115,8 @@ var printingtools = {
 		let msgList;
 		if (options?.selectedMsgIds) {
 			msgList = options.selectedMsgIds;
+		} else if (options?.msgPaneMsgExternal) {
+			msgList = [options.msgPaneMsgId];
 		} else {
 			options.selectedMsgEqMsgDisplay = true;
 			msgList = await window.ptngAddon.notifyTools.notifyBackground({ command: "getSelectedMessages" });
@@ -175,12 +177,14 @@ var printingtools = {
 			}
 			var autoPDFSave = false;
 			let isEML = false;
-			if (printingtools.msgUris[0].includes(".eml?")) {
+
+			let messagePaneBrowser = this.getMessagePaneBrowser();
+
+			if (options?.msgPaneMsgExternal && printingtools.msgUris[0].includes("undefinedURL")) {
 				isEML = true;
+				printingtools.msgUris[0] = messagePaneBrowser.contentDocument.URL;
 			}
 
-			isEML = true
-			let messagePaneBrowser = this.getMessagePaneBrowser();
 			let selection = messagePaneBrowser.contentWindow.getSelection()
 			// Carret selection not valid
 			if (!selection) {
@@ -1269,7 +1273,8 @@ var printingtools = {
 
 		if (uris && uris[printingtools.current]) {
 			// 115 file spec diff
-			if (uris[printingtools.current].includes(".eml?")) {
+			if (uris[printingtools.current].includes("?eml")) {
+				console.log("is eml")
 				// If we're printing a eml file, there is no nsIMsgHdr object, so we create an object just with properties
 				// used by the extension ("folder" and "dateInSeconds"), reading directly the file (needing just 1000 bytes)
 				var dummy = {};

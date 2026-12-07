@@ -219,12 +219,22 @@ let ptngMenuDef = {
 async function cmd_print(ctxInfo, tab) {
 	let selectedMsgIds = ctxInfo?.selectedMessages?.messages.map(msg => msg.id);
 	let msg = await messenger.messageDisplay.getDisplayedMessage(tab.id);
+	let msgPaneMsgId = msg.id;
+	let msgPaneMsgExternal = msg.external;
 	console.log(msg)
 	let selectedMsgEqMsgDisplay = (ctxInfo?.selectedMessages?.messages[0]?.id == msg?.id);
 	var windows = await browser.windows.getAll({ populate: true });
 	let currentWin = windows.find(fw => fw.focused)
 	let currentTab = currentWin.tabs.find(t => t.active);
-	messenger.NotifyTools.notifyExperiment({ command: "WEXT_cmd_print", selectedMsgIds: selectedMsgIds, selectedMsgEqMsgDisplay: selectedMsgEqMsgDisplay, tabId: currentTab.id, windowId: currentWin.id }).then((data) => {
+	messenger.NotifyTools.notifyExperiment({ 
+		command: "WEXT_cmd_print",
+		selectedMsgIds: selectedMsgIds,
+		msgPaneMsgId: msgPaneMsgId,
+		msgPaneMsgExternal: msgPaneMsgExternal,
+		selectedMsgEqMsgDisplay: selectedMsgEqMsgDisplay,
+		tabId: currentTab.id,
+		windowId: currentWin.id
+		 }).then((data) => {
 		//console.log(data)
 	});
 }
