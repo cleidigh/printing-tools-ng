@@ -224,7 +224,7 @@ var printingtools = {
 				console.log("PTNG: Preview mode")
 			}
 
-			if (options.selectedMsgEqMsgDisplay) {
+			if (options.selectedMsgEqMsgDisplay || options.msgPaneMsgExternal) {
 				let messagePaneBrowser = this.getMessagePaneBrowser();
 				// Load the only message in a hidden browser, then use the print preview UI.
 				let uri = printingtools.msgUris[0];
@@ -392,6 +392,9 @@ var printingtools = {
 
 				// set custom dr ftr tokens before preview
 				var msgHdr;
+
+					console.log("PTNG: get hdr", uri);
+
 				try {
 					msgHdr = top.messenger.msgHdrFromURI(uri);
 				} catch (ex) {
@@ -1271,9 +1274,11 @@ var printingtools = {
 	getHdr: async function () {
 		var uris = printingtools.msgUris;
 
+					console.log("PTNG: hdr Message URI: ", printingtools.current);
+
 		if (uris && uris[printingtools.current]) {
 			// 115 file spec diff
-			if (uris[printingtools.current].includes("?eml")) {
+			if (uris[printingtools.current].includes(".eml?")) {
 				console.log("is eml")
 				// If we're printing a eml file, there is no nsIMsgHdr object, so we create an object just with properties
 				// used by the extension ("folder" and "dateInSeconds"), reading directly the file (needing just 1000 bytes)
@@ -1319,6 +1324,7 @@ var printingtools = {
 				dummy.dateReceived = secs;
 				dummy.messageId = messageId;
 				dummy.isEML = true;
+				dummy.folder = "(eml)"
 				printingtools.hdr = dummy;
 			}
 			else {
