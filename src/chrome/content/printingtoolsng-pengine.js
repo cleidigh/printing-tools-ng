@@ -224,7 +224,8 @@ var printingtools = {
 				console.log("PTNG: Preview mode")
 			}
 
-			if (options.selectedMsgEqMsgDisplay || options.msgPaneMsgExternal) {
+			//if (options.selectedMsgEqMsgDisplay || options.msgPaneMsgExternal) {
+			if (sel.rangeCount) {
 				let messagePaneBrowser = this.getMessagePaneBrowser();
 				// Load the only message in a hidden browser, then use the print preview UI.
 				let uri = printingtools.msgUris[0];
