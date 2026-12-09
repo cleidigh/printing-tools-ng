@@ -165,6 +165,17 @@ var printingtools = {
 		var pdfOutputDir = printingtools.prefs.getStringPref("extensions.printingtoolsng.pdf.output_dir");
 		var sel = document.commandDispatcher.focusedWindow.getSelection();
 
+		var isEML = false;
+
+			let messagePaneBrowser = this.getMessagePaneBrowser();
+
+			if (options?.msgPaneMsgExternal && printingtools.msgUris[0].includes("undefinedURL")) {
+				
+				console.log("undef url")
+				isEML = true;
+				printingtools.msgUris[0] = messagePaneBrowser.contentDocument.URL;
+			}
+
 		if (ps.printerName.toLowerCase().includes("pdf") &&
 			printingtools.num == 1 && options.printSilent == false
 		) {
@@ -176,16 +187,7 @@ var printingtools = {
 				console.log("PTNG: Output directory (cfg): ", pdfOutputDir);
 			}
 			var autoPDFSave = false;
-			let isEML = false;
-
-			let messagePaneBrowser = this.getMessagePaneBrowser();
-
-			if (options?.msgPaneMsgExternal && printingtools.msgUris[0].includes("undefinedURL")) {
-				
-				console.log("undef url")
-				isEML = true;
-				printingtools.msgUris[0] = messagePaneBrowser.contentDocument.URL;
-			}
+			
 
 			let selection = messagePaneBrowser.contentWindow.getSelection()
 			// Carret selection not valid
