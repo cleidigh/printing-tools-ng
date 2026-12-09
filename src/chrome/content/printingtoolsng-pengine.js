@@ -181,6 +181,8 @@ var printingtools = {
 			let messagePaneBrowser = this.getMessagePaneBrowser();
 
 			if (options?.msgPaneMsgExternal && printingtools.msgUris[0].includes("undefinedURL")) {
+				
+				console.log("undef url")
 				isEML = true;
 				printingtools.msgUris[0] = messagePaneBrowser.contentDocument.URL;
 			}
@@ -224,8 +226,8 @@ var printingtools = {
 				console.log("PTNG: Preview mode")
 			}
 
-			//if (options.selectedMsgEqMsgDisplay || options.msgPaneMsgExternal) {
-			if (sel.rangeCount) {
+			if (options.selectedMsgEqMsgDisplay || options.msgPaneMsgExternal) {
+			//if (sel.rangeCount) {
 				let messagePaneBrowser = this.getMessagePaneBrowser();
 				// Load the only message in a hidden browser, then use the print preview UI.
 				let uri = printingtools.msgUris[0];
