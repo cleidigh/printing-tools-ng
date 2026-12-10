@@ -122,6 +122,7 @@ var printingtools = {
 			msgList = await window.ptngAddon.notifyTools.notifyBackground({ command: "getSelectedMessages" });
 		}
 
+		console.log(msgList)
 		msgList.forEach(msgId => {
 			let realMessage = window.printingtoolsng.extension
 				.messageManager.get(msgId);
@@ -169,7 +170,7 @@ var printingtools = {
 
 			let messagePaneBrowser = this.getMessagePaneBrowser();
 
-			if (options?.msgPaneMsgExternal && printingtools.msgUris[0].includes("undefinedURL")) {
+			if (options?.msgPaneMsgExternal || printingtools.msgUris[0].includes("undefinedURL")) {
 				
 				console.log("undef url")
 				isEML = true;
