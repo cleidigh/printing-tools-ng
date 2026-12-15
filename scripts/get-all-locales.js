@@ -6,7 +6,9 @@ async function main() {
   const { exec } = require('child_process');
   //import exec  from 'child_process';
 
-  const srcFTProot = 'https://archive.mozilla.org/pub/thunderbird/releases/';
+//wget -nv -O .\en-us.xpi https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/en-US.xpi
+
+  const srcFTProot = 'https://ftp.mozilla.org/pub/thunderbird/releases/';
   const release = process.argv[2];
   console.log(release)
   const srcBase = `${srcFTProot}${release}/linux-x86_64/xpi/`;
@@ -18,7 +20,7 @@ async function main() {
   };
 
   // full locale set
-  let locales = ['ja', 'ca', 'da', 'de', 'el', 'en-US', 'es-ES', 'fi', 'fr', 'gl-ES', 'hu',
+  let locales = ['ja', 'ca', 'da', 'de', 'el', 'en-US', 'es-ES', 'fi', 'fr', 'gl', 'hu',
     'hy-AM', 'it', 'ko', 'nl', 'nb-NO', 'pl', 'pt-PT', 'ru', 'sk', 'sl', 'sv-SE', 'uk', 'zh-CN', 'zh-TW'];
 
 
@@ -65,6 +67,9 @@ async function main() {
 /*
 node ./scripts/get-all-locales.js
 node ../scripts/get-all-locales.js
-node ../scripts/get-all-locales.js 140.0.1
+node ../scripts/get-all-loc
+
+p
+ales.js 140.0.1
 
 */
