@@ -6,6 +6,7 @@ async function main() {
   const { exec } = require('child_process');
   //import exec  from 'child_process';
   const _7z = require('7zip-min');
+const fs = require('node:fs/promises');
 
 
   const outputBase = './scratch/localeT/';
@@ -17,21 +18,23 @@ async function main() {
   let locales = ['ja', 'ca', 'da', 'de', 'el', 'en-US', 'es-ES', 'fi', 'fr', 'gl', 'hu',
     'hy-AM', 'it', 'ko', 'nl', 'nb-NO', 'pl', 'pt-PT', 'ru', 'sk', 'sl', 'sv-SE', 'uk', 'zh-CN', 'zh-TW'];
 
+  locales = ["en-US"]
 
   var lcnt = 0;
   var ecnt = 0;
 
-  for (const localeNameFull of locales) {
-    let srcArch = `${localeNameFull}.xpi`;
+  for (const locale of locales) {
+    let srcArch = `${locale}.xpi`;
     console.log("extracting : ", srcArch);
-    let output = `.\\${localeNameFull}\\mime.properties`;
+    let output = `.\\${locale}\\mime.properties`;
+    let exfile = `chrome\\${locale}\\locale\\${locale}\\messenger\\mime.properties`;
+    let rv = await _7z.unpackSome(`${srcArch}`, [`${exfile}`], `.\\${locale}-src`);
+    console.log(rv)
 
-      await _7z.unpackSome(`${srcArch}`, ['chrome\\en-US\\locale\\en-US\\messenger\\mime.properties'], `.\\${localeNameFull}\\mime.properties`);
-      ecnt++;
-      if (0) {
-        console.error(`exec error: ${error}`);
-        return;
-      }
+    let file = await fs.readFile(`.\\${locale}-src\\${exfile}`, {encoding: "utf8"});
+    console.log(file)
+
+    let subjectM = file.match(/1000=.*?\n/)
       lcnt++;
 
       //console.log(`stdout: ${stdout}`);
@@ -55,7 +58,7 @@ console.log('Finished Downloading: ', lcnt);
 
 
 /*
-node ../.Moooscripts/extract1.js
+node ..\..\scripts\extract1.js
 cd ..
 p
 ales.js 140.0.1
