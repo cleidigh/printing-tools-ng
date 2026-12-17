@@ -200,7 +200,7 @@ var printingtools = {
 			}
 
 			if (pdfOutputEnabled && pdfOutputDir !== "" && options.printSilent == false && selection.rangeCount == 0 && !isEML) {
-				autoPDFSave = confirm(this.mainStrBundle.GetStringFromName("confirm_pdf_autosave"));
+				autoPDFSave = confirm(this.localizeMsg("confirm_pdf_autosave"));
 				let dbgopts = this.prefs.getCharPref("extensions.printingtoolsng.debug.options");
 				if (dbgopts.indexOf("pdfoutput") > -1) {
 					console.log("PTNG: PDF Output autosave : ", autoPDFSave);
@@ -493,7 +493,7 @@ var printingtools = {
 			if (!pdfOutputEnabled || pdfOutputDir == "") {
 				let fpMode = Ci.nsIFilePicker.modeGetFolder;
 
-				let fpTitle = this.mainStrBundle.GetStringFromName("select_pdf_dir");
+				let fpTitle = this.localizeMsg("select_pdf_dir");
 				let fpDisplayDirectory = null;
 				this.utils.window = window;
 				let resultObj = await this.utils.openFileDialog(fpMode, fpTitle, fpDisplayDirectory, Ci.nsIFilePicker.filterAll);
@@ -564,9 +564,9 @@ var printingtools = {
 			ps.printSilent = true;
 			await w3p.PrintUtils.printBrowser.browsingContext.print(ps);
 			if (pdfOutput) {
-				this.utils.PTNG_WriteStatus(this.mainStrBundle.GetStringFromName("writing") + ": " + pdfFileName);
+				this.utils.PTNG_WriteStatus(this.localizeMsg("writing") + ": " + pdfFileName);
 			} else {
-				this.utils.PTNG_WriteStatus(this.mainStrBundle.GetStringFromName("printing") + ": " + msgSubject);
+				this.utils.PTNG_WriteStatus(this.localizeMsg("printing") + ": " + msgSubject);
 			}
 		}
 		this.prefs.setCharPref("print_printer", currentPrinterName);
@@ -651,7 +651,7 @@ var printingtools = {
 
 			if (!pdfOutputEnabled || pdfOutputDir == "") {
 				let fpMode = Ci.nsIFilePicker.modeGetFolder;
-				let fpTitle = this.mainStrBundle.GetStringFromName("select_pdf_dir");
+				let fpTitle = this.localizeMsg("select_pdf_dir");
 				let fpDisplayDirectory = null;
 				this.utils.window = window;
 				let resultObj = await this.utils.openFileDialog(fpMode, fpTitle, fpDisplayDirectory, Ci.nsIFilePicker.filterAll);
@@ -693,9 +693,9 @@ var printingtools = {
 		await top.PrintUtils.printBrowser.browsingContext.print(ps);
 
 		if (pdfOutput) {
-			this.utils.PTNG_WriteStatus(this.mainStrBundle.GetStringFromName("writing") + " (Ext): " + pdfFileName);
+			this.utils.PTNG_WriteStatus(this.localizeMsg("writing") + " (Ext): " + pdfFileName);
 		} else {
-			this.utils.PTNG_WriteStatus(this.mainStrBundle.GetStringFromName("printing") + " (Ext): " + msgSubject);
+			this.utils.PTNG_WriteStatus(this.localizeMsg("printing") + " (Ext): " + msgSubject);
 		}
 		if (dbgopts.indexOf("trace1") > -1) {
 			console.log("PTNG: Print Ext Done: ", msgSubject);
@@ -2389,7 +2389,7 @@ var printingtools = {
 			newTR.setAttribute("id", "recTR");
 			var newTD = printingtools.doc.createElement("TD");
 			newTD.setAttribute("id", "receivedDate");
-			let rdIH = "<span><b>" + bundle.GetStringFromName("received") + ": </b></span>" + formatted_date;
+			let rdIH = "<span><b>" + this.localizeMsg("received") + ": </b></span>" + formatted_date;
 			newTD.setHTML(rdIH)
 			newTR.appendChild(newTD);
 
@@ -2410,12 +2410,12 @@ var printingtools = {
 		let tdInner = newTD.innerHTML;
 		let newTD2 = printingtools.doc.createElement("SPAN");
 		newTD2.setAttribute("id", "spanTD")
-		newTD2.textContent = bundle.GetStringFromName("attachments") + ":"
-		//newTD2.setHTML = "<span id='spanTD'><b>" + bundle.GetStringFromName("attachments") + ": </b></span>";
+		newTD2.textContent = this.localizeMsg("attachments") + ":"
+		//newTD2.setHTML = "<span id='spanTD'><b>" + this.localizeMsg("attachments") + ": </b></span>";
 
 		//console.log(newTD2.outerHTML)
 
-		let newTDhtml = "<span id='spanTD'><b>" + bundle.GetStringFromName("attachments") + ": </b></span>" + tdInner;
+		let newTDhtml = "<span id='spanTD'><b>" + this.localizeMsg("attachments") + ": </b></span>" + tdInner;
 		//console.log(newTDhtml)
 
 		newTD.insertBefore(newTD2, newTD.firstChild)
@@ -2702,6 +2702,10 @@ var printingtools = {
 		// console.debug(url);
 		return url;
 	},
+
+	localizeMsg: function (msgName) {
+    return ptngExtension.localeData.localizeMessage(msgName);
+  },
 
 	shutdown: function () {
 		if (document.getElementById("fp")) {

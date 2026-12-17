@@ -70,7 +70,7 @@ async function initPMDpanel() {
 	if (Array.isArray) {
 		document.getElementById("dateLoc").collapsed = true;
 		document.getElementById("dateSpacer").collapsed = true;
-		document.getElementById("dateShortRadio").label += (" " + bundle.GetStringFromName("dateformatTB5"));
+		document.getElementById("dateShortRadio").label += (" " + localizeMsg("dateformatTB5"));
 	}
 
 	if (prefs.getPrefType("extensions.printingtoolsng.headers.addname") > 0) {
@@ -250,7 +250,7 @@ async function initPMDpanel() {
 async function pickPDFoutputDir() {
 	let fpMode = Ci.nsIFilePicker.modeGetFolder;
 
-	let fpTitle = this.mainStrBundle.GetStringFromName("select_pdf_dir");
+	let fpTitle = this.mainStrlocalizeMsg("select_pdf_dir");
 	let fpDisplayDirectory = null;
 	let resultObj = await utils.openFileDialog(fpMode, fpTitle, fpDisplayDirectory, Ci.nsIFilePicker.filterAll);
 	if (resultObj.result == -1) {
@@ -286,7 +286,7 @@ async function setPrinterList() {
 	var i = 1;
 	var menuitem0 = document.createXULElement("menuitem");
 	menuitem0.setAttribute("value", "Mozilla Save to PDF");
-	menuitem0.setAttribute("label", this.mainStrBundle.GetStringFromName("save_to_pdf"));
+	menuitem0.setAttribute("label", this.mainStrlocalizeMsg("save_to_pdf"));
 	popup.appendChild(menuitem0);
 
 	for (let printer of printers) {
@@ -340,10 +340,9 @@ function getHeaderLabel(string) {
 		bundle = strBundleService.createBundle("chrome://messenger/locale/mime.properties");
 	}
 
-	var bundle2 = strBundleService.createBundle("chrome://printingtoolsng/locale/printingtoolsng.properties");
 	switch (string) {
 		case "%a":
-			return bundle2.GetStringFromName("attachments");
+			return localizeMsg("attachments");
 		case "%s":
 			return bundle.GetStringFromID(1000);
 		case "%f":
@@ -464,7 +463,7 @@ async function savePMDprefs() {
 	prefs.setBoolPref("extensions.printingtoolsng.pdf.filename.filter_emojis_and_symbols", document.getElementById("enableEmojiAndSymbolFilter").checked);
 	prefs.setStringPref("extensions.printingtoolsng.pdf.filename.filter_characters", document.getElementById("characterFilter").value);
 	prefs.setStringPref("extensions.printingtoolsng.pdf.custom_filename_format", document.getElementById("PDFcustomFilenameFormat").value);
-	
+
 	prefs.setBoolPref("extensions.printingtoolsng.printer.persistent", document.getElementById("printer_persistent").checked);
 
 	if (!(await printerSettings.savePrintSettings(window))) {
@@ -561,7 +560,7 @@ function toggleHeaderShow() {
 	// Services.console.logStringMessage(`after just ${s} ${t}`); 
 	gheaderList.items[idx].values({ "show": s, "headerToken": t });
 	dumpList();
-	
+
 }
 
 function toggleUseBackgroundColor(el) {
@@ -586,10 +585,10 @@ function toggleMessageStyle(el, notify) {
 	var strBundleService = Cc["@mozilla.org/intl/stringbundle;1"].getService(Ci.nsIStringBundleService);
 	var bundle = strBundleService.createBundle("chrome://printingtoolsng/locale/printingtoolsng.properties");
 	if (document.getElementById("messageStyle").checked && notify) {
-		alert(bundle.GetStringFromName("allowFonts"));
+		alert(localizeMsg("allowFonts"));
 		prefs.setIntPref("browser.display.use_document_fonts", 1);
 	} else if (notify) {
-		alert(bundle.GetStringFromName("disallowFonts"));
+		alert(localizeMsg("disallowFonts"));
 		prefs.setIntPref("browser.display.use_document_fonts", 0);
 	}
 }
@@ -683,7 +682,7 @@ function scaleValidation() {
 	let se_err = document.querySelector("#scale-error");
 
 	if (se.validity.valueMissing || se.validity.rangeUnderflow || se.validity.rangeOverflow) {
-		se_err.textContent = mainStrBundle.GetStringFromName("err_scale_val_req");
+		se_err.textContent = mainStrlocalizeMsg("err_scale_val_req");
 		se_err.style.width = "170px";
 		se_err.className = "error active";
 	} else {
@@ -705,15 +704,15 @@ function pageRangesValidation(e) {
 	let pre = document.querySelector("#page-ranges-error");
 
 	if (pr.validity.valueMissing) {
-		pre.textContent = mainStrBundle.GetStringFromName("err_pageranges_val_req");
+		pre.textContent = mainStrlocalizeMsg("err_pageranges_val_req");
 		let l = pre.textContent.length * 0.50 + "em";
 		pre.style.width = l;
 		pre.className = "error active";
 	} else if (pageRangesStringValidation(pr.value)) {
 		if (pageRangesStringValidation(pr.value) == 1) {
-			pre.textContent = mainStrBundle.GetStringFromName("err_pageranges_val_notzero");
+			pre.textContent = mainStrlocalizeMsg("err_pageranges_val_notzero");
 		} else {
-			pre.textContent = mainStrBundle.GetStringFromName("err_pageranges_val_endgrbeg");
+			pre.textContent = mainStrlocalizeMsg("err_pageranges_val_endgrbeg");
 		}
 
 		pre.style.width = "100%";
@@ -788,6 +787,10 @@ function pageRangesStringValidation(pageRangesStr) {
 	return 0;
 }
 
+function localizeMsg(msgName) {
+	return ptngExtension.localeData.localizeMessage(msgName);
+}
+
 document.addEventListener("dialogaccept", async function (event) {
 	await savePMDprefs();
 
@@ -800,5 +803,5 @@ window.addEventListener("load", function (event) {
 });
 
 document.addEventListener('DOMContentLoaded', () => {
-    i18n.updateDocument({ extension: ptngExtension });
+	i18n.updateDocument({ extension: ptngExtension });
 }, { once: true });
