@@ -15,7 +15,7 @@ async function main() {
   };
 
   // full locale set
-  let locales = ['ja', 'ca', 'da', 'de', 'el', 'en-US', 'es-ES', 'fi', 'fr', 'gl', 'hu',
+  let locales = ['ca', 'da', 'de', 'el', 'en-US', 'es-ES', 'fi', 'fr', 'gl', 'hu',
     'hy-AM', 'it', 'ko', 'nl', 'nb-NO', 'pl', 'pt-PT', 'ru', 'sk', 'sl', 'sv-SE', 'uk', 'zh-CN', 'zh-TW'];
 
   //locales = ["en-US"]
@@ -34,7 +34,7 @@ async function main() {
     let file = await fs.readFile(`.\\${locale}-src\\${exfile}`, { encoding: "utf8" });
     //console.log(file)
 
-    let subjectM = file.match(/1000(=.*?\n)/);
+    let subjectM = file.match(/1000 *= *(.*?\n)/);
     let SubjectL = `msgHdr.Subject${subjectM[1]}`
     //console.log(subjectL)
     let toM = file.match(/1012(=.*?\n)/);
@@ -76,9 +76,7 @@ async function main() {
 
 
 
-  while (ecnt < locales.length - 1) {
-    await new Promise(r => setTimeout(r, 100));
-  }
+
 
   console.log('Finished Downloading: ', lcnt);
 
