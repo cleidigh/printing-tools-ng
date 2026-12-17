@@ -6,7 +6,7 @@ async function main() {
   const { exec } = require('child_process');
   //import exec  from 'child_process';
   const _7z = require('7zip-min');
-const fs = require('node:fs/promises');
+  const fs = require('node:fs/promises');
 
 
   const outputBase = './scratch/localeT/';
@@ -31,23 +31,57 @@ const fs = require('node:fs/promises');
     let rv = await _7z.unpackSome(`${srcArch}`, [`${exfile}`], `.\\${locale}-src`);
     console.log(rv)
 
-    let file = await fs.readFile(`.\\${locale}-src\\${exfile}`, {encoding: "utf8"});
-    console.log(file)
+    let file = await fs.readFile(`.\\${locale}-src\\${exfile}`, { encoding: "utf8" });
+    //console.log(file)
 
-    let subjectM = file.match(/1000=.*?\n/)
-      lcnt++;
+    let subjectM = file.match(/1000(=.*?\n)/);
+    let SubjectL = `msgHdr.Subject${subjectM[1]}`
+    //console.log(subjectL)
+    let toM = file.match(/1012(=.*?\n)/);
+    let ToL = `msgHdr.To${toM[1]}`
 
-      //console.log(`stdout: ${stdout}`);
-      //console.error(`stderr: ${stderr}`);
-    }
+    let FromM = file.match(/1009(=.*?\n)/);
+    let FromL = `msgHdr.From${FromM[1]}`
+
+    let CcM = file.match(/1013(=.*?\n)/);
+    let CcL = `msgHdr.Cc${CcM[1]}`
+
+    let BccM = file.match(/1023(=.*?\n)/);
+    let BccL = `msgHdr.Bcc${BccM[1]}`
+
+    let DateM = file.match(/1007(=.*?\n)/);
+    let DateL = `msgHdr.Date${DateM[1]}`
+
+    let AttachmentsM = file.match(/1028(=.*?\n)/);
+    let AttachmentsL = `msgHdr.Attachments${AttachmentsM[1]}`
 
 
 
-while (ecnt < locales.length - 1) {
-  await new Promise(r => setTimeout(r, 100));
-}
+    let outFile =
+      SubjectL +
+      ToL +
+      FromL +
+      DateL +
+      CcL +
+      BccL +
+      AttachmentsL;
+      
+    await fs.mkdir(`.\\${locale}`)
+    await fs.writeFile(`.\\${locale}\\mime.properties`, outFile, { encoding: "utf8" });
+    await fs.rm(`.\\${locale}-src`, { recursive: true, force: true })
+    lcnt++;
 
-console.log('Finished Downloading: ', lcnt);
+    //console.log(`stdout: ${stdout}`);
+    //console.error(`stderr: ${stderr}`);
+  }
+
+
+
+  while (ecnt < locales.length - 1) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+
+  console.log('Finished Downloading: ', lcnt);
 
 }
 
@@ -60,7 +94,7 @@ console.log('Finished Downloading: ', lcnt);
 /*
 node ..\..\scripts\extract1.js
 cd ..
-p
+cd temp\localeSrc
 ales.js 140.0.1
 
 */

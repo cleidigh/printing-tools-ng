@@ -66,7 +66,7 @@ async function main() {
 
 /*
 node ./scripts/get-all-locales.js
-node ../scripts/get-all-locales.js 162.0
+node ../scripts/get-all-locales.js 140.0
 node ../scripts/get-all-loc
 
 p
