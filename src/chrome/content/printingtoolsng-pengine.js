@@ -106,8 +106,6 @@ var printingtools = {
 	/** Prints the messages selected in the thread pane. */
 	PrintSelectedMessages: async function (options) {
 
-		let attachments = bundle.GetStringFromID(1028).replace(/\s*$/, "");
-		console.log(attachments)
 		var dbgopts = this.prefs.getCharPref("extensions.printingtoolsng.debug.options");
 		printingtools.current = 0;
 		printingtools.msgUris = [];
