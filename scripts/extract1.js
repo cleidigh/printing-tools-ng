@@ -35,25 +35,25 @@ async function main() {
     //console.log(file)
 
     let subjectM = file.match(/1000 *= *(.*?\n)/);
-    let SubjectL = `msgHdr.Subject${subjectM[1]}`
+    let SubjectL = `msgHdr.Subject=${subjectM[1]}`
     //console.log(subjectL)
-    let toM = file.match(/1012(=.*?\n)/);
-    let ToL = `msgHdr.To${toM[1]}`
+    let toM = file.match(/1012 *= *(.*?\n)/);
+    let ToL = `msgHdr.To=${toM[1]}`
 
-    let FromM = file.match(/1009(=.*?\n)/);
-    let FromL = `msgHdr.From${FromM[1]}`
+    let FromM = file.match(/1009 *= *(.*?\n)/);
+    let FromL = `msgHdr.From=${FromM[1]}`
 
-    let CcM = file.match(/1013(=.*?\n)/);
-    let CcL = `msgHdr.Cc${CcM[1]}`
+    let CcM = file.match(/1013 *= *(.*?\n)/);
+    let CcL = `msgHdr.Cc=${CcM[1]}`
 
-    let BccM = file.match(/1023(=.*?\n)/);
-    let BccL = `msgHdr.Bcc${BccM[1]}`
+    let BccM = file.match(/1023 *= *(.*?\n)/);
+    let BccL = `msgHdr.Bcc=${BccM[1]}`
 
-    let DateM = file.match(/1007(=.*?\n)/);
-    let DateL = `msgHdr.Date${DateM[1]}`
+    let DateM = file.match(/1007 *= *(.*?\n)/);
+    let DateL = `msgHdr.Date=${DateM[1]}`
 
-    let AttachmentsM = file.match(/1028(=.*?\n)/);
-    let AttachmentsL = `msgHdr.Attachments${AttachmentsM[1]}`
+    //let AttachmentsM = file.match(/1028(=.*?\n)/);
+    //let AttachmentsL = `msgHdr.Attachments${AttachmentsM[1]}`
 
 
 
