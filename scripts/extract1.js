@@ -18,7 +18,7 @@ async function main() {
   let locales = ['ja', 'ca', 'da', 'de', 'el', 'en-US', 'es-ES', 'fi', 'fr', 'gl', 'hu',
     'hy-AM', 'it', 'ko', 'nl', 'nb-NO', 'pl', 'pt-PT', 'ru', 'sk', 'sl', 'sv-SE', 'uk', 'zh-CN', 'zh-TW'];
 
-  locales = ["en-US"]
+  //locales = ["en-US"]
 
   var lcnt = 0;
   var ecnt = 0;
@@ -63,9 +63,8 @@ async function main() {
       FromL +
       DateL +
       CcL +
-      BccL +
-      AttachmentsL;
-      
+      BccL;
+
     await fs.mkdir(`.\\${locale}`)
     await fs.writeFile(`.\\${locale}\\mime.properties`, outFile, { encoding: "utf8" });
     await fs.rm(`.\\${locale}-src`, { recursive: true, force: true })
@@ -92,9 +91,8 @@ async function main() {
 
 
 /*
+cd temp\localeSrc
 node ..\..\scripts\extract1.js
 cd ..
-cd temp\localeSrc
-ales.js 140.0.1
 
 */
