@@ -32,7 +32,7 @@ def convert(source, destination, current = None, level = 0):
         if os.path.isfile(path):
             if path.endswith('printingtoolsng.d'):
                 messages.extend(convert_dtd(path, dir))
-            if path.endswith('printingtoolsng.properties'):
+            if path.endswith('mime.properties'):
                 messages.extend(convert_prop(path, dir))
 
         else:
