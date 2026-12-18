@@ -263,6 +263,24 @@
     "misc": {
         "message": "sekalainen"
     },
+    "msgHdr.Bcc": {
+        "message": "Piilokopio"
+    },
+    "msgHdr.Cc": {
+        "message": "CC"
+    },
+    "msgHdr.Date": {
+        "message": "Päiväys"
+    },
+    "msgHdr.From": {
+        "message": "Lähettäjä"
+    },
+    "msgHdr.Subject": {
+        "message": "Aihe"
+    },
+    "msgHdr.To": {
+        "message": "Vastaanottaja"
+    },
     "multipleCards.label": {
         "message": "Tulosta kaikki valitut yhteystiedot"
     },

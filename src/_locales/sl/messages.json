@@ -263,6 +263,24 @@
     "misc": {
         "message": "Razno"
     },
+    "msgHdr.Bcc": {
+        "message": "Skp"
+    },
+    "msgHdr.Cc": {
+        "message": "Kp"
+    },
+    "msgHdr.Date": {
+        "message": "Datum"
+    },
+    "msgHdr.From": {
+        "message": "Od"
+    },
+    "msgHdr.Subject": {
+        "message": "Zadeva"
+    },
+    "msgHdr.To": {
+        "message": "Za"
+    },
     "multipleCards.label": {
         "message": "Natisnite vse izbrane kontakte"
     },

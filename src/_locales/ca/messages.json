@@ -263,6 +263,24 @@
     "misc": {
         "message": "Divers"
     },
+    "msgHdr.Bcc": {
+        "message": "CCO"
+    },
+    "msgHdr.Cc": {
+        "message": "CC"
+    },
+    "msgHdr.Date": {
+        "message": "Data"
+    },
+    "msgHdr.From": {
+        "message": "De"
+    },
+    "msgHdr.Subject": {
+        "message": "Assumpte"
+    },
+    "msgHdr.To": {
+        "message": "A"
+    },
     "multipleCards.label": {
         "message": "Imprimeix tots els contactes seleccionats"
     },

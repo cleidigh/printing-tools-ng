@@ -1,0 +1,20 @@
+{
+    "msgHdr.Bcc": {
+        "message": "Cco"
+    },
+    "msgHdr.Cc": {
+        "message": "CC"
+    },
+    "msgHdr.Date": {
+        "message": "Data"
+    },
+    "msgHdr.From": {
+        "message": "De"
+    },
+    "msgHdr.Subject": {
+        "message": "Asunto"
+    },
+    "msgHdr.To": {
+        "message": "Para"
+    }
+}

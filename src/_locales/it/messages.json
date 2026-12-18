@@ -260,6 +260,24 @@
     "misc": {
         "message": "Varie"
     },
+    "msgHdr.Bcc": {
+        "message": "Ccn"
+    },
+    "msgHdr.Cc": {
+        "message": "CC"
+    },
+    "msgHdr.Date": {
+        "message": "Data"
+    },
+    "msgHdr.From": {
+        "message": "Mittente"
+    },
+    "msgHdr.Subject": {
+        "message": "Oggetto"
+    },
+    "msgHdr.To": {
+        "message": "A"
+    },
     "multipleCards.label": {
         "message": "Stampa tutti i contatti selezionati"
     },

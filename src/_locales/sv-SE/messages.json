@@ -266,6 +266,24 @@
     "misc": {
         "message": "Allmänt"
     },
+    "msgHdr.Bcc": {
+        "message": "Dold kopia"
+    },
+    "msgHdr.Cc": {
+        "message": "Kopia"
+    },
+    "msgHdr.Date": {
+        "message": "Datum"
+    },
+    "msgHdr.From": {
+        "message": "Från"
+    },
+    "msgHdr.Subject": {
+        "message": "Ämne"
+    },
+    "msgHdr.To": {
+        "message": "Till"
+    },
     "multipleCards.label": {
         "message": "Skriv ut alla markerade kontakter"
     },

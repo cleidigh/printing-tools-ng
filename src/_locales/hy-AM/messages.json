@@ -263,6 +263,24 @@
     "misc": {
         "message": "Տարբեր"
     },
+    "msgHdr.Bcc": {
+        "message": "BCC"
+    },
+    "msgHdr.Cc": {
+        "message": "CC"
+    },
+    "msgHdr.Date": {
+        "message": "Ամսաթիվ"
+    },
+    "msgHdr.From": {
+        "message": "Ումից"
+    },
+    "msgHdr.Subject": {
+        "message": "Վերնագիր"
+    },
+    "msgHdr.To": {
+        "message": "Ում"
+    },
     "multipleCards.label": {
         "message": "Տպեք բոլոր ընտրված կոնտակտները"
     },

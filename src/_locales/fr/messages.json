@@ -269,6 +269,24 @@
     "misc": {
         "message": "Divers"
     },
+    "msgHdr.Bcc": {
+        "message": "Copie cachée à"
+    },
+    "msgHdr.Cc": {
+        "message": "Copie à"
+    },
+    "msgHdr.Date": {
+        "message": "Date"
+    },
+    "msgHdr.From": {
+        "message": "De"
+    },
+    "msgHdr.Subject": {
+        "message": "Sujet"
+    },
+    "msgHdr.To": {
+        "message": "Pour"
+    },
     "multipleCards.label": {
         "message": "Imprimer tous les contacts sélectionnés"
     },

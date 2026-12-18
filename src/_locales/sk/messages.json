@@ -266,6 +266,24 @@
     "misc": {
         "message": "Všeobecné"
     },
+    "msgHdr.Bcc": {
+        "message": "Skrytá kópia"
+    },
+    "msgHdr.Cc": {
+        "message": "Kópia"
+    },
+    "msgHdr.Date": {
+        "message": "Dátum"
+    },
+    "msgHdr.From": {
+        "message": "Od"
+    },
+    "msgHdr.Subject": {
+        "message": "Predmet"
+    },
+    "msgHdr.To": {
+        "message": "Pre"
+    },
     "multipleCards.label": {
         "message": "Vytlačte všetky vybrané kontakty"
     },

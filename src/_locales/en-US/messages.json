@@ -260,6 +260,24 @@
     "misc": {
         "message": "Miscellaneous"
     },
+    "msgHdr.Bcc": {
+        "message": "Bcc"
+    },
+    "msgHdr.Cc": {
+        "message": "Cc"
+    },
+    "msgHdr.Date": {
+        "message": "Date"
+    },
+    "msgHdr.From": {
+        "message": "From"
+    },
+    "msgHdr.Subject": {
+        "message": "Subject"
+    },
+    "msgHdr.To": {
+        "message": "To"
+    },
     "multipleCards.label": {
         "message": "Print all selected contacts"
     },

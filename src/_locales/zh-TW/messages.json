@@ -263,6 +263,24 @@
     "misc": {
         "message": "其他選項"
     },
+    "msgHdr.Bcc": {
+        "message": "密件副本 (BCC)"
+    },
+    "msgHdr.Cc": {
+        "message": "副本"
+    },
+    "msgHdr.Date": {
+        "message": "日期"
+    },
+    "msgHdr.From": {
+        "message": "從"
+    },
+    "msgHdr.Subject": {
+        "message": "主旨"
+    },
+    "msgHdr.To": {
+        "message": "收件人"
+    },
     "multipleCards.label": {
         "message": "列印選擇的聯絡人"
     },

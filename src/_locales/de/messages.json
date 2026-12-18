@@ -269,6 +269,24 @@
     "misc": {
         "message": "Verschiedenes"
     },
+    "msgHdr.Bcc": {
+        "message": "Blindkopie (BCC)"
+    },
+    "msgHdr.Cc": {
+        "message": "Kopie (CC)"
+    },
+    "msgHdr.Date": {
+        "message": "Datum"
+    },
+    "msgHdr.From": {
+        "message": "Von"
+    },
+    "msgHdr.Subject": {
+        "message": "Betreff"
+    },
+    "msgHdr.To": {
+        "message": "An"
+    },
     "multipleCards.label": {
         "message": "Alle ausgewählten Kontakte drucken"
     },

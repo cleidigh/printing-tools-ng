@@ -269,6 +269,24 @@
     "misc": {
         "message": "Diversos"
     },
+    "msgHdr.Bcc": {
+        "message": "BCC"
+    },
+    "msgHdr.Cc": {
+        "message": "CC"
+    },
+    "msgHdr.Date": {
+        "message": "Data"
+    },
+    "msgHdr.From": {
+        "message": "De"
+    },
+    "msgHdr.Subject": {
+        "message": "Assunto"
+    },
+    "msgHdr.To": {
+        "message": "Para"
+    },
     "multipleCards.label": {
         "message": "Imprimir todos os contatos selecionados"
     },

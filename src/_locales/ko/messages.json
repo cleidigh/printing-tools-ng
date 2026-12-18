@@ -263,6 +263,24 @@
     "misc": {
         "message": "여러 가지 잡다한"
     },
+    "msgHdr.Bcc": {
+        "message": "숨은 참조"
+    },
+    "msgHdr.Cc": {
+        "message": "참조"
+    },
+    "msgHdr.Date": {
+        "message": "날짜"
+    },
+    "msgHdr.From": {
+        "message": "보낸 사람"
+    },
+    "msgHdr.Subject": {
+        "message": "제목"
+    },
+    "msgHdr.To": {
+        "message": "받는 사람"
+    },
     "multipleCards.label": {
         "message": "선택한 연락처를 모두 인쇄"
     },

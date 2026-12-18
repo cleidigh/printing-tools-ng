@@ -260,6 +260,24 @@
     "misc": {
         "message": "全般設定"
     },
+    "msgHdr.Bcc": {
+        "message": "Bcc"
+    },
+    "msgHdr.Cc": {
+        "message": "Cc"
+    },
+    "msgHdr.Date": {
+        "message": "送信日時"
+    },
+    "msgHdr.From": {
+        "message": "差出人"
+    },
+    "msgHdr.Subject": {
+        "message": "件名"
+    },
+    "msgHdr.To": {
+        "message": "宛先"
+    },
     "multipleCards.label": {
         "message": "選択したすべての連絡先を印刷"
     },

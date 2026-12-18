@@ -263,6 +263,24 @@
     "misc": {
         "message": "Egyéb"
     },
+    "msgHdr.Bcc": {
+        "message": "BCC"
+    },
+    "msgHdr.Cc": {
+        "message": "CC"
+    },
+    "msgHdr.Date": {
+        "message": "Dátum"
+    },
+    "msgHdr.From": {
+        "message": "Feladó"
+    },
+    "msgHdr.Subject": {
+        "message": "Tárgy"
+    },
+    "msgHdr.To": {
+        "message": "Címzett"
+    },
     "multipleCards.label": {
         "message": "Az összes kiválasztott névjegy nyomtatása"
     },

@@ -263,6 +263,24 @@
     "misc": {
         "message": "Różne"
     },
+    "msgHdr.Bcc": {
+        "message": "Ukryta kopia"
+    },
+    "msgHdr.Cc": {
+        "message": "Kopia"
+    },
+    "msgHdr.Date": {
+        "message": "Data"
+    },
+    "msgHdr.From": {
+        "message": "Nadawca"
+    },
+    "msgHdr.Subject": {
+        "message": "Temat"
+    },
+    "msgHdr.To": {
+        "message": "Adresat"
+    },
     "multipleCards.label": {
         "message": "Wydrukuj wszystkie wybrane kontakty"
     },

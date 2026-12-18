@@ -263,6 +263,24 @@
     "misc": {
         "message": "Diverse"
     },
+    "msgHdr.Bcc": {
+        "message": "Blindkopi"
+    },
+    "msgHdr.Cc": {
+        "message": "CC"
+    },
+    "msgHdr.Date": {
+        "message": "Dato"
+    },
+    "msgHdr.From": {
+        "message": "Fra"
+    },
+    "msgHdr.Subject": {
+        "message": "Emne"
+    },
+    "msgHdr.To": {
+        "message": "Til"
+    },
     "multipleCards.label": {
         "message": "Skriv ut alle valgte kontakter"
     },

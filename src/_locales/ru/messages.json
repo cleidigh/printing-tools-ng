@@ -263,6 +263,24 @@
     "misc": {
         "message": "Разное"
     },
+    "msgHdr.Bcc": {
+        "message": "Скрытая копия"
+    },
+    "msgHdr.Cc": {
+        "message": "Копия"
+    },
+    "msgHdr.Date": {
+        "message": "Дата"
+    },
+    "msgHdr.From": {
+        "message": "От"
+    },
+    "msgHdr.Subject": {
+        "message": "Тема"
+    },
+    "msgHdr.To": {
+        "message": "Кому"
+    },
     "multipleCards.label": {
         "message": "Распечатать все выбранные контакты"
     },

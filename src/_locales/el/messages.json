@@ -263,6 +263,24 @@
     "misc": {
         "message": "Διάφορα"
     },
+    "msgHdr.Bcc": {
+        "message": "Κρυφή κοιν."
+    },
+    "msgHdr.Cc": {
+        "message": "Κοιν."
+    },
+    "msgHdr.Date": {
+        "message": "Ημερομηνία"
+    },
+    "msgHdr.From": {
+        "message": "Από"
+    },
+    "msgHdr.Subject": {
+        "message": "Θέμα"
+    },
+    "msgHdr.To": {
+        "message": "Προς"
+    },
     "multipleCards.label": {
         "message": "Εκτύπωση όλων των επιλεγμένων επαφών"
     },

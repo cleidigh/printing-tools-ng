@@ -263,6 +263,24 @@
     "misc": {
         "message": "Diversen"
     },
+    "msgHdr.Bcc": {
+        "message": "BCC"
+    },
+    "msgHdr.Cc": {
+        "message": "CC"
+    },
+    "msgHdr.Date": {
+        "message": "Datum"
+    },
+    "msgHdr.From": {
+        "message": "Van"
+    },
+    "msgHdr.Subject": {
+        "message": "Onderwerp"
+    },
+    "msgHdr.To": {
+        "message": "Aan"
+    },
     "multipleCards.label": {
         "message": "Alle geselecteerde contactpersonen afdrukken"
     },

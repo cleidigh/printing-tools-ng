@@ -263,6 +263,24 @@
     "misc": {
         "message": "杂"
     },
+    "msgHdr.Bcc": {
+        "message": "密送"
+    },
+    "msgHdr.Cc": {
+        "message": "抄送"
+    },
+    "msgHdr.Date": {
+        "message": "日期"
+    },
+    "msgHdr.From": {
+        "message": "收件人"
+    },
+    "msgHdr.Subject": {
+        "message": "主题"
+    },
+    "msgHdr.To": {
+        "message": "收件人"
+    },
     "multipleCards.label": {
         "message": "打印所有选定的联系人"
     },
