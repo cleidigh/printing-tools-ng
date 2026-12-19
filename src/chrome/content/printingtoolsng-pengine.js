@@ -68,6 +68,7 @@ var printingtools = {
 	msgRestoration: {},
 	currentShowInlineAttsPref: null,
 	restoreWithInlineAttsPref: false,
+	appLocale: Services.locale.appLocaleAsBCP47 || Services.locale.applocale,
 
 	WEXT_cmd_print: async function (data) {
 
@@ -880,7 +881,7 @@ var printingtools = {
 			return { hdr: hdr, hdrVal: hdrVal }
 		});
 
-		if (Services.locale.appLocaleAsBCP47 === "zh-TW") {
+		if (printingtools.appLocale === "zh-TW") {
 			if (t1hdrs.find(h => h.hdr == '到')) {
 				trs1[0].firstChild.firstChild.textContent = toLocalized + ':';
 				t1hdrs[0].hdr = toLocalized;
@@ -961,14 +962,14 @@ var printingtools = {
 		for (var i = 0; i < trs.length; i++) {
 			div = trs[i].firstChild.firstChild;
 			divHTML = div.innerHTML;
-			if (Services.locale.appLocaleAsBCP47.split('-')[0] === "ja") {
+			if (printingtools.appLocale.split('-')[0] === "ja") {
 				divHTML = div.innerHTML.replace("Subject:", subject + ':');
 				divHTML = divHTML.replace("Date:", date + ':');
 				divHTML = divHTML.replace("To:", to + ':');
 				divHTML = divHTML.replace("From:", from + ':');
 				divHTML = divHTML.replace("Attachments:", attachments + ':');
 				div.setHTML(divHTML)
-			} else if (Services.locale.appLocaleAsBCP47.split('-')[0] === "zh") {
+			} else if (printingtools.appLocale.split('-')[0] === "zh") {
 				divHTML = divHTML.replace("From:", from + ':');
 				if (divHTML) {
 					div.setHTML(divHTML)
@@ -1064,12 +1065,12 @@ var printingtools = {
 			var bccPresent = false;
 
 			trs = table2.getElementsByTagName("TR");
-			//console.log("sort " + Services.locale.appLocaleAsBCP47)
+			//console.log("sort " + printingtools.appLocale)
 			for (var i = 0; i < trs.length; i++) {
 				var div = trs[i].firstChild.firstChild;
 				var divHTML = div.innerHTML.replace(/\&nbsp;/g, " ");
 
-				if (Services.locale.appLocaleAsBCP47 === "zh-TW") {
+				if (printingtools.appLocale === "zh-TW") {
 					var div = trs[i].firstChild.firstChild;
 
 					if (divHTML.indexOf(bcc) == 0) {
@@ -1082,13 +1083,13 @@ var printingtools = {
 					}
 				}
 
-				if (Services.locale.appLocaleAsBCP47 === "ja") {
+				if (printingtools.appLocale === "ja") {
 					var div = trs[i].firstChild.firstChild;
 					divHTML = divHTML.replace("To:", to + ':');
 					divHTML = divHTML.replace("BCC:", bcc + ':');
 					divHTML = divHTML.replace("CC:", cc + ':');
 					div.setHTML(divHTML)
-				} else if (Services.locale.appLocaleAsBCP47.split('-')[0] === "de") {
+				} else if (printingtools.appLocale.split('-')[0] === "de") {
 					if (printingtools.prefs.getBoolPref("extensions.printingtoolsng.headers.useCcBcc_always")) {
 						var div = trs[i].firstChild.firstChild;
 						divHTML = divHTML.replace("Blindkopie (BCC):", "Bcc:");
@@ -1097,7 +1098,7 @@ var printingtools = {
 						cc = "Cc";
 						bcc = "Bcc";
 					}
-				} else if (Services.locale.appLocaleAsBCP47.split('-')[0] === "zh") {
+				} else if (printingtools.appLocale.split('-')[0] === "zh") {
 					if (printingtools.prefs.getBoolPref("extensions.printingtoolsng.headers.useCcBcc_always")) {
 						var div = trs[i].firstChild.firstChild;
 						if (divHTML.indexOf(bcc) > -1) {
@@ -1110,7 +1111,7 @@ var printingtools = {
 						}
 					}
 					div.setHTML(divHTML)
-				} else if (Services.locale.appLocaleAsBCP47.split('-')[0] === "en") {
+				} else if (printingtools.appLocale.split('-')[0] === "en") {
 					if (printingtools.prefs.getBoolPref("extensions.printingtoolsng.headers.useCcBcc_always")) {
 						var div = trs[i].firstChild.firstChild;
 						divHTML = divHTML.replace("BCC:", "Bcc:");
@@ -1625,7 +1626,7 @@ var printingtools = {
 				//maxHdrWidth = 160;
 				console.log("tab2")
 			} else {
-				let locale = Services.locale.appLocaleAsBCP47.split("-")[0];
+				let locale = printingtools.appLocale.split("-")[0];
 				let alwaysCcBcc = printingtools.prefs.getBoolPref("extensions.printingtoolsng.headers.useCcBcc_always");
 				var fs = window.getComputedStyle(table1).getPropertyValue('font-size');
 				var fsn = Number(fs.split("px")[0])
@@ -2273,7 +2274,7 @@ var printingtools = {
 	formatDate: function (msecs, longFormat) {
 		var formatted_date = null;
 		var options;
-		// Services.console.logStringMessage(Services.locale.appLocaleAsBCP47);
+		// Services.console.logStringMessage(printingtools.appLocale);
 		if (!longFormat)
 			longFormat = printingtools.prefs.getIntPref("extensions.printingtoolsng.date.long_format_type");
 		try {
@@ -2286,17 +2287,17 @@ var printingtools = {
 					year: 'numeric', month: '2-digit',
 					hour: 'numeric', minute: 'numeric', day: '2-digit',
 				};
-				if (Services.locale.appLocaleAsBCP47 === "en-HK") {
+				if (printingtools.appLocale === "en-HK") {
 					options.hour12 = false;
 				}
-				formatted_date = new Intl.DateTimeFormat(Services.locale.appLocaleAsBCP47, options).format(date_obj);
+				formatted_date = new Intl.DateTimeFormat(printingtools.appLocale, options).format(date_obj);
 			} else if (longFormat === 1) {
 				options = {
 					weekday: 'short',
 					year: 'numeric', month: 'short',
 					hour: 'numeric', minute: 'numeric', day: 'numeric',
 				};
-				if (Services.locale.appLocaleAsBCP47 === "en-HK") {
+				if (printingtools.appLocale === "en-HK") {
 					options.hour12 = false;
 				}
 				formatted_date = new Intl.DateTimeFormat('default', options).format(date_obj);
@@ -2307,7 +2308,7 @@ var printingtools = {
 					+ ptngExtension.manifest.version + new Date());
 
 				let customDateFormat = printingtools.prefs.getStringPref("extensions.printingtoolsng.date.custom_format");
-				let locale = Services.locale.appLocaleAsBCP47;
+				let locale = printingtools.appLocale;
 				var formatted_date = strftime.strftime(customDateFormat, date_obj, locale);
 
 			} else {
