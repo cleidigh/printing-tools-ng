@@ -68,7 +68,7 @@ var printingtools = {
 	msgRestoration: {},
 	currentShowInlineAttsPref: null,
 	restoreWithInlineAttsPref: false,
-	appLocale: Services.locale.appLocaleAsBCP47 || Services.locale.applocale,
+	appLocale: Services.locale.appLocaleAsBCP47 || Services.locale.appLocale,
 
 	WEXT_cmd_print: async function (data) {
 
