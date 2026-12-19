@@ -326,41 +326,27 @@ function onSelectListRow(event, data_id) {
 
 function getHeaderLabel(string) {
 
-	var bundle;
-	// console.log(Services.locale.appLocaleAsBCP47)
-	if (Services.locale.appLocaleAsBCP47 === "ja") {
-		bundle = strBundleService.createBundle("chrome://printingtoolsng/locale/headers-ja.properties");
-	} else if (Services.locale.appLocaleAsBCP47 === "zh-CN") {
-
-		bundle = strBundleService.createBundle("chrome://printingtoolsng/locale/headers-zh.properties");
-	} else if (Services.locale.appLocaleAsBCP47 === "zh-TW") {
-
-		bundle = strBundleService.createBundle("chrome://printingtoolsng/locale/headers-zh-tw.properties");
-	} else {
-		bundle = strBundleService.createBundle("chrome://messenger/locale/mime.properties");
-	}
-
 	switch (string) {
 		case "%a":
 			return localizeMsg("attachments");
 		case "%s":
-			return bundle.GetStringFromID(1000);
+			return localizeMsg("msgHdr.Subject");
 		case "%f":
-			return bundle.GetStringFromID(1009);
+			return localizeMsg("msgHdr.From");
 		case "%r1":
-			return bundle.GetStringFromID(1012);
+			return localizeMsg("msgHdr.To");
 		case "%r2":
 			if (prefs.getBoolPref("extensions.printingtoolsng.headers.useCcBcc_always")) {
 				return "Cc"
 			}
-			return bundle.GetStringFromID(1013);
+			return localizeMsg("msgHdr.Cc");
 		case "%r3":
 			if (prefs.getBoolPref("extensions.printingtoolsng.headers.useCcBcc_always")) {
 				return "Bcc"
 			}
-			return bundle.GetStringFromID(1023);
+			return localizeMsg("msgHdr.Bcc");
 		case "%d":
-			return bundle.GetStringFromID(1007);
+			return localizeMsg("msgHdr.Date");
 		default:
 			return null;
 	}

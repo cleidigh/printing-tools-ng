@@ -59,8 +59,6 @@ var printingtools = {
 	num: null,
 	prefs: Cc["@mozilla.org/preferences-service;1"].getService(Ci.nsIPrefBranch),
 	maxChars: null,
-	strBundleService: Cc["@mozilla.org/intl/stringbundle;1"].getService(Ci.nsIStringBundleService),
-	mainStrBundle: null,
 	previewDoc: null,
 	msgUris: [],
 	attList: null,
@@ -836,26 +834,11 @@ var printingtools = {
 
 	sanitizeHeaders: function () {
 
-
-		//console.log(printingtools.doc.documentElement.outerHTML);
-
-		var bundle;
-
-		if (Services.locale.appLocaleAsBCP47 === "ja") {
-			bundle = printingtools.strBundleService.createBundle("chrome://printingtoolsng/locale/headers-ja.properties");
-		} else if (Services.locale.appLocaleAsBCP47 === "zh-CN") {
-			bundle = printingtools.strBundleService.createBundle("chrome://printingtoolsng/locale/headers-zh.properties");
-		} else if (Services.locale.appLocaleAsBCP47 === "zh-TW") {
-			bundle = printingtools.strBundleService.createBundle("chrome://printingtoolsng/locale/headers-zh-tw.properties");
-		} else {
-			bundle = printingtools.strBundleService.createBundle("chrome://messenger/locale/mime.properties");
-		}
-
 		// Add trimEnd to remove some odd endings like nbsp in fr mime.properties #190
 		var dateEnUS = "Date";
 		var toEnUS = "To";
-		var dateLocalized = bundle.GetStringFromID(1007).trimEnd();
-		var toLocalized = bundle.GetStringFromID(1012).trimEnd();
+		var dateLocalized = this.localizeMsg("msgHdr.Date");
+		var toLocalized = this.localizeMsg("msgHdr.To");
 
 		var regExp = new RegExp("(\\p{L}*)\\s*:", 'u');
 		var table0 = printingtools.getTable(0);
@@ -960,25 +943,13 @@ var printingtools = {
 		var arr = new Array;
 		var index;
 
-		var bundle;
-		// Services.console.logStringMessage(Services.locale.appLocaleAsBCP47);
-
-		if (Services.locale.appLocaleAsBCP47.split('-')[0] === "ja") {
-			bundle = printingtools.strBundleService.createBundle("chrome://printingtoolsng/locale/headers-ja.properties");
-		} else if (Services.locale.appLocaleAsBCP47 === "zh-CN") {
-			bundle = printingtools.strBundleService.createBundle("chrome://printingtoolsng/locale/headers-zh.properties");
-		} else if (Services.locale.appLocaleAsBCP47 === "zh-TW") {
-			bundle = printingtools.strBundleService.createBundle("chrome://printingtoolsng/locale/headers-zh-tw.properties");
-		} else {
-			bundle = printingtools.strBundleService.createBundle("chrome://messenger/locale/mime.properties");
-		}
-		var subject = bundle.GetStringFromID(1000).replace(/\s*$/, "");
-		var from = bundle.GetStringFromID(1009).replace(/\s*$/, "");
-		var to = bundle.GetStringFromID(1012).replace(/\s*$/, "");
-		var cc = bundle.GetStringFromID(1013).replace(/\s*$/, "");
-		var date = bundle.GetStringFromID(1007).replace(/\s*$/, "");
-		var bcc = bundle.GetStringFromID(1023).replace(/\s*$/, "");
-		var attachments = bundle.GetStringFromID(1028).replace(/\s*$/, "");
+		var subject = this.localizeMsg("msgHdr.Subject");
+		var from = this.localizeMsg("msgHdr.From");
+		var to = this.localizeMsg("msgHdr.To");
+		var cc = this.localizeMsg("msgHdr.Cc");
+		var date = this.localizeMsg("msgHdr.Date");
+		var bcc = this.localizeMsg("msgHdr.Bcc");
+		var attachments = this.localizeMsg("attachments");
 		var subjectPresent = false;
 		var attPresent = false;
 		var toPresent = false;
@@ -2383,7 +2354,6 @@ var printingtools = {
 				var formatted_date = printingtools.formatDate((printingtools.hdr.dateReceived * 1000), null);
 			}
 
-			var bundle = printingtools.strBundleService.createBundle("chrome://printingtoolsng/locale/printingtoolsng.properties");
 			var headtable1 = printingtools.getTable(0);
 			var newTR = printingtools.doc.createElement("TR");
 			newTR.setAttribute("id", "recTR");
@@ -2402,33 +2372,17 @@ var printingtools = {
 	appendAttTDNew: function (newTD) {
 		if (!newTD.innerHTML)
 			return;
-		var bundle = printingtools.strBundleService.createBundle("chrome://printingtoolsng/locale/printingtoolsng.properties");
 		var headtable1 = printingtools.getTable(0);
 		var newTR = printingtools.doc.createElement("TR");
 		newTR.setAttribute("id", "attTR");
-		//console.log(newTR.outerHTML)
-		let tdInner = newTD.innerHTML;
 		let newTD2 = printingtools.doc.createElement("SPAN");
 		newTD2.setAttribute("id", "spanTD")
 		newTD2.textContent = this.localizeMsg("attachments") + ":"
-		//newTD2.setHTML = "<span id='spanTD'><b>" + this.localizeMsg("attachments") + ": </b></span>";
-
-		//console.log(newTD2.outerHTML)
-
-		let newTDhtml = "<span id='spanTD'><b>" + this.localizeMsg("attachments") + ": </b></span>" + tdInner;
-		//console.log(newTDhtml)
-
 		newTD.insertBefore(newTD2, newTD.firstChild)
 
-
-		//console.log(newTD.innerHTML)
-
-		//if (printingtools.prefs.getBoolPref("extensions.printingtoolsng.headers.setborders"))
-		//	newTD.setAttribute("style", "padding: 0px 10px;");
 		newTR.appendChild(newTD);
 		if (headtable1 && headtable1.lastChild)
 			headtable1.lastChild.appendChild(newTR);
-		//console.log(headtable1.outerHTML)
 
 	},
 
@@ -2568,7 +2522,6 @@ var printingtools = {
 	},
 
 	rewriteAttListNew: function () {
-		var bundle = printingtools.strBundleService.createBundle("chrome://printingtoolsng/locale/printingtoolsng.properties");
 		var firsttime = true;
 		var counter = 0;
 		var newTD = printingtools.doc.createElement("TD");
@@ -2718,6 +2671,5 @@ var printingtools = {
 }
 
 Services.scriptloader.loadSubScript("chrome://printingtoolsng/content/utils.js", printingtools);
-printingtools.mainStrBundle = printingtools.strBundleService.createBundle("chrome://printingtoolsng/locale/printingtoolsng.properties");
 
 var listener_id = window.ptngAddon.notifyTools.addListener(printingtools.WEXT_cmd_print);
