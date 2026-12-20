@@ -61,7 +61,7 @@ async function initPMDpanel() {
 
 	document.getElementById("ptng-options").setAttribute("title", `${title} - v${PTNGVersion}`);
 
-	document.getElementById("ptng-options").setAttribute("lang", Services.locale.appLocaleAsBCP47);
+	document.getElementById("ptng-options").setAttribute("lang", Services.locale.appLocaleAsBCP47 || Services.locale.appLocale);
 
 	var bundle = strBundleService.createBundle("chrome://printingtoolsng/locale/printingtoolsng.properties");
 

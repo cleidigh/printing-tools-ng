@@ -310,7 +310,7 @@ var utils = {
     if (!win.ptngAddon) {
       win = window.opener;
     }
-    t = await win.ptngAddon.notifyTools.notifyBackground({ command: "openHelp", locale: Services.locale.appLocaleAsBCP47, bmark: bmark, opentype: opentype });
+    t = await win.ptngAddon.notifyTools.notifyBackground({ command: "openHelp", locale: Services.locale.appLocaleAsBCP47 || Services.locale.appLocale, bmark: bmark, opentype: opentype });
   },
 
 
