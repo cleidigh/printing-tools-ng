@@ -39,7 +39,8 @@ var window3Pane = Cc["@mozilla.org/appshell/window-mediator;1"]
 var window;
 var document;
 
-var locale = Services.locale.appLocaleAsBCP47;
+
+var locale = Services.locale.appLocaleAsBCP47 || Services.locale.appLocale;
 
 var prefs = Cc["@mozilla.org/preferences-service;1"].getService(Ci.nsIPrefBranch);
 var PSSVC = Cc["@mozilla.org/gfx/printsettings-service;1"].getService(Ci.nsIPrintSettingsService);
