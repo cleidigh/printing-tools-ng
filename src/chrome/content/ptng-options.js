@@ -23,9 +23,6 @@ utils.window = window;
 var PMDstr = Cc["@mozilla.org/supports-string;1"]
 	.createInstance(Ci.nsISupportsString);
 
-var strBundleService = Services.strings;
-var mainStrBundle = strBundleService.createBundle("chrome://printingtoolsng/locale/printingtoolsng.properties");
-
 var prefs = Cc["@mozilla.org/preferences-service;1"].getService(Ci.nsIPrefBranch);
 var gheaderList;
 var validationIds = [];
@@ -62,8 +59,6 @@ async function initPMDpanel() {
 	document.getElementById("ptng-options").setAttribute("title", `${title} - v${PTNGVersion}`);
 
 	document.getElementById("ptng-options").setAttribute("lang", Services.locale.appLocaleAsBCP47 || Services.locale.appLocale);
-
-	var bundle = strBundleService.createBundle("chrome://printingtoolsng/locale/printingtoolsng.properties");
 
 	document.getElementById("useCcBccAlways").checked = prefs.getBoolPref("extensions.printingtoolsng.headers.useCcBcc_always");
 
@@ -568,8 +563,6 @@ function toggleMessageStyle(el, notify) {
 	document.getElementById("fontlist").disabled = !el.checked;
 	document.getElementById("fontsize").disabled = !el.checked;
 
-	var strBundleService = Cc["@mozilla.org/intl/stringbundle;1"].getService(Ci.nsIStringBundleService);
-	var bundle = strBundleService.createBundle("chrome://printingtoolsng/locale/printingtoolsng.properties");
 	if (document.getElementById("messageStyle").checked && notify) {
 		alert(localizeMsg("allowFonts"));
 		prefs.setIntPref("browser.display.use_document_fonts", 1);
