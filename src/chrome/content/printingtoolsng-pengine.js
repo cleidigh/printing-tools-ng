@@ -222,8 +222,13 @@ var printingtools = {
 			await new Promise(resolve => window.setTimeout(resolve, 400));
 		}
 
+		let usePrintBrowser = false;
+		let advopts = printingtools.prefs.getCharPref("extensions.printingtoolsng.advanced.options");
+			if (advopts.includes("usePrintBrowser")) {
+				usePrintBrowser = true;
+			}
 
-		if (printingtools.num == 1 && options.printSilent == false && !autoPDFSave) {
+		if (printingtools.num == 1 && options.printSilent == false && !autoPDFSave && !usePrintBrowser) {
 			if (dbgopts.indexOf("trace1") > -1) {
 				console.log("PTNG: Preview mode")
 			}
