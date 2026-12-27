@@ -121,7 +121,6 @@ var printingtools = {
 			msgList = await window.ptngAddon.notifyTools.notifyBackground({ command: "getSelectedMessages" });
 		}
 
-		console.log(msgList)
 		msgList.forEach(msgId => {
 			let realMessage = window.printingtoolsng.extension
 				.messageManager.get(msgId);
@@ -234,11 +233,7 @@ var printingtools = {
 				console.log("PTNG: Preview mode")
 			}
 
-			console.log(options.selectedMsgEqMsgDisplay || options.msgPaneMsgExternal && !usePrintBrowser)
-			console.log((options.selectedMsgEqMsgDisplay || options.msgPaneMsgExternal) && !usePrintBrowser)
-
 			if ((options.selectedMsgEqMsgDisplay || options.msgPaneMsgExternal) && !usePrintBrowser) {
-				//if (sel.rangeCount) {
 				let messagePaneBrowser = this.getMessagePaneBrowser();
 				// Load the only message in a hidden browser, then use the print preview UI.
 				let uri = printingtools.msgUris[0];
@@ -398,7 +393,6 @@ var printingtools = {
 					//Services.console.logStringMessage(printingtools.doc.documentElement.outerHTML);
 				}
 
-				//}, { once: true });
 
 				if (dbgopts.indexOf("pdfoutput") > -1 && pdfOutput) {
 					console.log("PTNG: Message URI: ", uri);
@@ -406,8 +400,6 @@ var printingtools = {
 
 				// set custom dr ftr tokens before preview
 				var msgHdr;
-
-				console.log("PTNG: get hdr", uri);
 
 				try {
 					msgHdr = top.messenger.msgHdrFromURI(uri);
@@ -1262,12 +1254,9 @@ var printingtools = {
 	getHdr: async function () {
 		var uris = printingtools.msgUris;
 
-		console.log("PTNG: hdr Message URI: ", printingtools.current);
-
 		if (uris && uris[printingtools.current]) {
 			// 115 file spec diff
 			if (uris[printingtools.current].includes(".eml?")) {
-				console.log("is eml")
 				// If we're printing a eml file, there is no nsIMsgHdr object, so we create an object just with properties
 				// used by the extension ("folder" and "dateInSeconds"), reading directly the file (needing just 1000 bytes)
 				var dummy = {};

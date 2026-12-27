@@ -8,7 +8,6 @@ messenger.WindowListener.registerDefaultPrefs("defaults/preferences/prefs.js");
 
 messenger.WindowListener.registerChromeUrl([
 	["content", "printingtoolsng", "chrome/content/"],
-
 	["resource", "printingtoolsng", "chrome/content/"],
 
 ]);
@@ -195,7 +194,6 @@ async function cmd_print(ctxInfo, tab) {
 	let msg = await messenger.messageDisplay.getDisplayedMessage(tab.id);
 	let msgPaneMsgId = msg?.id;
 	let msgPaneMsgExternal = msg?.external;
-	console.log(msg)
 	let selectedMsgEqMsgDisplay = (ctxInfo?.selectedMessages?.messages[0]?.id == msg?.id);
 	var windows = await browser.windows.getAll({ populate: true });
 	let currentWin = windows.find(fw => fw.focused)
