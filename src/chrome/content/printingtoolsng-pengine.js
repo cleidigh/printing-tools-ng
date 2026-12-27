@@ -167,14 +167,14 @@ var printingtools = {
 
 		var isEML = false;
 
-			let messagePaneBrowser = this.getMessagePaneBrowser();
+		let messagePaneBrowser = this.getMessagePaneBrowser();
 
-			if (options?.msgPaneMsgExternal || printingtools.msgUris[0].includes("undefinedURL")) {
-				
-				console.log("undef url")
-				isEML = true;
-				printingtools.msgUris[0] = messagePaneBrowser.contentDocument.URL;
-			}
+		if (options?.msgPaneMsgExternal || printingtools.msgUris[0].includes("undefinedURL")) {
+
+			console.log("undef url")
+			isEML = true;
+			printingtools.msgUris[0] = messagePaneBrowser.contentDocument.URL;
+		}
 
 		if (ps.printerName.toLowerCase().includes("pdf") &&
 			printingtools.num == 1 && options.printSilent == false
@@ -187,7 +187,7 @@ var printingtools = {
 				console.log("PTNG: Output directory (cfg): ", pdfOutputDir);
 			}
 			var autoPDFSave = false;
-			
+
 
 			let selection = messagePaneBrowser.contentWindow.getSelection()
 			// Carret selection not valid
@@ -224,17 +224,21 @@ var printingtools = {
 
 		let usePrintBrowser = false;
 		let advopts = printingtools.prefs.getCharPref("extensions.printingtoolsng.advanced.options");
-			if (advopts.includes("usePrintBrowser")) {
-				usePrintBrowser = true;
-			}
+		if (advopts.includes("usePrintBrowser")) {
+			usePrintBrowser = true;
+			console.log("usePrintBrowser:", usePrintBrowser)
+		}
 
-		if (printingtools.num == 1 && options.printSilent == false && !autoPDFSave && !usePrintBrowser) {
+		if (printingtools.num == 1 && options.printSilent == false && !autoPDFSave) {
 			if (dbgopts.indexOf("trace1") > -1) {
 				console.log("PTNG: Preview mode")
 			}
 
-			if (options.selectedMsgEqMsgDisplay || options.msgPaneMsgExternal) {
-			//if (sel.rangeCount) {
+			console.log(options.selectedMsgEqMsgDisplay || options.msgPaneMsgExternal && !usePrintBrowser)
+			console.log((options.selectedMsgEqMsgDisplay || options.msgPaneMsgExternal) && !usePrintBrowser)
+
+			if ((options.selectedMsgEqMsgDisplay || options.msgPaneMsgExternal) && !usePrintBrowser) {
+				//if (sel.rangeCount) {
 				let messagePaneBrowser = this.getMessagePaneBrowser();
 				// Load the only message in a hidden browser, then use the print preview UI.
 				let uri = printingtools.msgUris[0];
@@ -403,7 +407,7 @@ var printingtools = {
 				// set custom dr ftr tokens before preview
 				var msgHdr;
 
-					console.log("PTNG: get hdr", uri);
+				console.log("PTNG: get hdr", uri);
 
 				try {
 					msgHdr = top.messenger.msgHdrFromURI(uri);
@@ -432,13 +436,14 @@ var printingtools = {
 					return;
 				}
 
-				var MailService = MailServices.messageServiceFromURI(uri);
+				let MailService = MailServices.messageServiceFromURI(uri);
+				const topWindow = this.getMail3Pane().browsingContext.topChromeWindow;
 
 				// This is key to flushing cache else we operate on modified browser
-				await top.PrintUtils.loadPrintBrowser("chrome://printingtoolsng/content/test.html");
+				await topWindow.PrintUtils.loadPrintBrowser("chrome://printingtoolsng/content/test.html");
 
-				await top.PrintUtils.loadPrintBrowser(MailService.getUrlForUri(uri).spec);
-				printingtools.previewDoc = top.PrintUtils.printBrowser.contentDocument
+				await topWindow.PrintUtils.loadPrintBrowser(MailService.getUrlForUri(uri).spec);
+				printingtools.previewDoc = topWindow.PrintUtils.printBrowser.contentDocument
 
 				await printingtools.reformatLayout();
 
@@ -447,7 +452,7 @@ var printingtools = {
 
 				printerSettings.setHdrFtrTokens(null, msgHdr);
 
-				top.PrintUtils.startPrintWindow(PrintUtils.printBrowser.browsingContext);
+				topWindow.PrintUtils.startPrintWindow(topWindow.PrintUtils.printBrowser.browsingContext);
 			}
 			return;
 		}
@@ -1257,7 +1262,7 @@ var printingtools = {
 	getHdr: async function () {
 		var uris = printingtools.msgUris;
 
-					console.log("PTNG: hdr Message URI: ", printingtools.current);
+		console.log("PTNG: hdr Message URI: ", printingtools.current);
 
 		if (uris && uris[printingtools.current]) {
 			// 115 file spec diff
@@ -2663,8 +2668,8 @@ var printingtools = {
 	},
 
 	localizeMsg: function (msgName) {
-    return ptngExtension.localeData.localizeMessage(msgName);
-  },
+		return ptngExtension.localeData.localizeMessage(msgName);
+	},
 
 	shutdown: function () {
 		if (document.getElementById("fp")) {

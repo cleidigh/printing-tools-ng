@@ -27,7 +27,7 @@
         "message": "Usa il tipo di caratteri: "
     },
     "PMDlabel13": {
-        "message": "Nascondi l’intestazione dei contatti (‘Scheda di’)"
+        "message": "Nascondi l’intestazione dei contatti (“Scheda di”)"
     },
     "PMDlabel14": {
         "message": "Inserisci solo il nome e gli indirizzi di email"
@@ -39,13 +39,13 @@
         "message": "Se esiste un’area selezionata, stampa solo quella"
     },
     "PMDlabel17": {
-        "message": "Aggiungi un’icona per i tipi di file"
+        "message": "Aggiungi un’icona per ciascun tipo di file"
     },
     "PMDlabel18": {
         "message": "Usa il carattere:"
     },
     "PMDlabel19": {
-        "message": "Tronca il campo ‘Note’ a 100 caratteri"
+        "message": "Tronca il campo “Note” a 100 caratteri"
     },
     "PMDlabel2": {
         "message": "Attiva la visualizzazione personalizzata dell’elenco degli allegati"
@@ -81,7 +81,7 @@
         "message": "Nascondi le immagini"
     },
     "PMDlabel8": {
-        "message": "Stampa senza mostrare la finestra di dialogo"
+        "message": "Stampa diretta"
     },
     "PMDlabel9": {
         "message": "Nascondi la barra di avanzamento della stampa"
@@ -114,13 +114,13 @@
         "message": "Tutte"
     },
     "allowFonts": {
-        "message": "L’opzione di sistema:\n“Consenti ai messaggi di utilizzare altri caratteri”\n è stata attivata"
+        "message": "L’opzione di sistema:\n«Consenti ai messaggi di utilizzare altri caratteri»\n è stata attivata."
     },
     "attachments": {
         "message": "Allegati"
     },
     "attachmentsPerLine": {
-        "message": "Allegati per riga: "
+        "message": "Numero di allegati per riga: "
     },
     "body": {
         "message": "Corpo"
@@ -138,7 +138,7 @@
         "message": "Annulla"
     },
     "center": {
-        "message": "Centro"
+        "message": "Centrale"
     },
     "cite.checkbox": {
         "message": "Applica uno stile alle citazioni"
@@ -150,10 +150,10 @@
         "message": "Dimensioni:"
     },
     "colorsNote": {
-        "message": "Nota: Attivare ‘Stampa sfondo’ nella finestra di dialogo ‘Imposta pagina di stampa’"
+        "message": "Nota: Attivare «Stampa sfondo» nella finestra di dialogo “Imposta pagina di stampa”"
     },
     "confirm_pdf_autosave": {
-        "message": "Fare clic su OK per salvare automaticamente il PDF o su Annulla per visualizzare l’anteprima"
+        "message": "Fare clic su «OK» per salvare automaticamente in PDF.\nFare clic su «Annulla» per visualizzare l’anteprima di stampa."
     },
     "copies": {
         "message": "Copie"
@@ -180,13 +180,13 @@
         "message": "Stampante predefinita"
     },
     "disallowFonts": {
-        "message": "L’opzione di sistema:\n“Consenti ai messaggi di utilizzare altri caratteri”\n è stata disattivata"
+        "message": "L’opzione di sistema:\n«Consenti ai messaggi di utilizzare altri caratteri»\n è stata disattivata."
     },
     "down": {
         "message": "Giù"
     },
     "enable_pdfdir": {
-        "message": "Attiva la cartella di salvataggio dei PDF"
+        "message": "Attiva la cartella di salvataggio per i PDF"
     },
     "err_copies_val_notzero": {
         "message": "Il numero di copie non può essere uguale a zero"
@@ -207,7 +207,7 @@
         "message": "Il fattore di scala richiesto è compreso tra 10 e 200"
     },
     "extensionDescription": {
-        "message": "Stampa di messaggi, intestazioni e strumenti di salvataggio in PDF (Nextgen)"
+        "message": "Stampa di messaggi, intestazioni e strumenti di salvataggio in PDF (NextGen)"
     },
     "extensionName": {
         "message": "PrintingTools NG"
@@ -237,10 +237,10 @@
         "message": "Immagini"
     },
     "latinize": {
-        "message": "Translittera l’Oggetto e i Nomi in caratteri latini"
+        "message": "Translittera Oggetto e Nomi in caratteri latini"
     },
     "left": {
-        "message": "Sinistro"
+        "message": "Sinistra"
     },
     "long.label": {
         "message": "Lungo (UTC)"
@@ -260,24 +260,6 @@
     "misc": {
         "message": "Varie"
     },
-    "msgHdr.Bcc": {
-        "message": "Ccn"
-    },
-    "msgHdr.Cc": {
-        "message": "CC"
-    },
-    "msgHdr.Date": {
-        "message": "Data"
-    },
-    "msgHdr.From": {
-        "message": "Mittente"
-    },
-    "msgHdr.Subject": {
-        "message": "Oggetto"
-    },
-    "msgHdr.To": {
-        "message": "A"
-    },
     "multipleCards.label": {
         "message": "Stampa tutti i contatti selezionati"
     },
@@ -294,7 +276,7 @@
         "message": "Cartella di destinazione"
     },
     "page_headers": {
-        "message": "Intestazioni"
+        "message": "Intestazione"
     },
     "page_options": {
         "message": "Opzioni di pagina"
@@ -324,28 +306,28 @@
         "message": "Anteprima di stampa"
     },
     "print_and_pageoptions": {
-        "message": "Opzioni di stampa e di pagina"
+        "message": "Opzioni stampante e di pagina"
     },
     "printing": {
         "message": "Sto stampando…"
     },
     "ptng.label": {
-        "message": "Printing Tools NG"
+        "message": "PrintingTools NG"
     },
     "ptngOptions.label": {
-        "message": "Opzioni di Printing Tools NG"
+        "message": "Opzioni di PrintingTools NG"
     },
     "received": {
         "message": "Ricevuto"
     },
     "remove_emojis": {
-        "message": "Rimuovi gli Emoji e i Simboli Unicode"
+        "message": "Rimuovi emoji e simboli Unicode"
     },
     "resizeImgs.label": {
         "message": "Ridimensiona le immagini troppo grandi"
     },
     "right": {
-        "message": "Destro"
+        "message": "Destra"
     },
     "save_to_pdf": {
         "message": "Salva come PDF"
@@ -378,7 +360,7 @@
         "message": "Su"
     },
     "useCcBccAlways": {
-        "message": "Usa le abbreviazioni ‘Cc’ e ‘Bcc’ per tutte le lingue"
+        "message": "Usa le abbreviazioni «Cc» e «Bcc» per tutte le lingue"
     },
     "useHeadersBkColor": {
         "message": "Usa il colore di sfondo dell’intestazione:"
@@ -391,5 +373,23 @@
     },
     "writing": {
         "message": "Sto creando…"
+    },
+     "msgHdr.Bcc": {
+        "message": "Ccn"
+    },
+    "msgHdr.Cc": {
+        "message": "CC"
+    },
+    "msgHdr.Date": {
+        "message": "Data"
+    },
+    "msgHdr.From": {
+        "message": "Mittente"
+    },
+    "msgHdr.Subject": {
+        "message": "Oggetto"
+    },
+    "msgHdr.To": {
+        "message": "A"
     }
 }
