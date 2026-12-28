@@ -20,10 +20,10 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Notas da versión:</h3>
     <p>
-      - Corrección: Fai clic co botón dereito na mensaxe non seleccionada na lista de mensaxes para
-      imprimila<br />
-      - Engadir: botón de impresión do panel de mensaxes de WebExtension<br />
-      - Actualización completa da configuración rexional - @topoldo<br /><br />
+      - Compatibilidade con Thunderbird v163 e v164<br />
+      - Todas as propiedades convertidas en mensaxes<br />
+      - Compatibilidade mínima con Conversation Addo: só botón da barra de ferramentas coa lista de mensaxes.
+      Engadir: &quot;usePrintBrowser&quot; nas opcións avanzadas.<br /><br />
     </p>
     <br />
     <h2 id="main_help">Visión xeral de PrintingTools NG</h2>
@@ -56,7 +56,7 @@
       lugar do atallo de impresión estándar. En Windows e Linux, use Control-P e Comando-P en Mac. Tamén é
       posible abrir o diálogo Opcións con Control-Maiús-P.
     </p>
-    <h3 class="indent0">O seguinte é un exemplo dalgunhas das funcionalidades de formato de cabeceira:</h3>
+    <h3 class="indent0">O seguinte é un exemplo dalgunhas das características de formato de cabeceira:</h3>
     <div class="indent1">
       <li>Estilo de bordo de cabeceira personalizado con CSS (superior e inferior, azul)</li>
       <li>Cor de fondo da cabeceira</li>
@@ -127,8 +127,8 @@
     </table>
     <br />
     <p>
-      O formato de data personalizado utiliza secuencias % que coinciden coa funcionalidade similar a Unix
-      <code>strftime()</code> . Está baseado nunha portación en JavaScript de
+      O formato de data personalizado utiliza secuencias % que coinciden coa funcionalidade similar a
+      <code>strftime()</code> de Unix. Está baseado nunha portación en JavaScript de
       <a class="link1" href="http://man7.org/linux/man-pages/man3/strftime.3.html"><code>strftime()</code></a>
       , unha función para formatar a data e a hora.<br />
       Porto de strftime() por TH Doan (https://thdoan.github.io/strftime/)<br />
@@ -511,7 +511,7 @@
       Exemplos:<br /><br />
       P:Mozilla_Gardar_en_PDF::S:bordos=0,25<br />
       P:Microsoft_Print_to_PDF::S:edgeTop=0.1<br /><br />
-      Se alguén quixese definir todas as marxes de bordo en 0,10 polgadas, agás a marxe superior en 0,25
+      Se alguén quixese definir todas as marxes de bordo en 0,10 polgadas, excepto a marxe superior en 0,25
       polgadas, introduciría o seguinte:<br /><br />
       P:Mozilla_Gardar_en_PDF::S:bordes=0,10 P:Mozilla_Gardar_en_PDF::S:bordeSuperior=0,25
     </p>

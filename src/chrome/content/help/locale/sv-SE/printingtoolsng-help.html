@@ -20,9 +20,10 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Versionsinformation:</h3>
     <p>
-      - Åtgärd: Högerklicka på omarkerat meddelande i meddelandelistan för utskrift<br />
-      - Lägg till: Utskriftsknapp för WebExtension-meddelanderutan<br />
-      - Fullständig uppdatering av it-språket - @topoldo<br /><br />
+      - Thunderbird v163 och v164 kompatibilitet<br />
+      - Alla egenskaper konverterades till meddelanden<br />
+      - Kompatibilitet med Minimal Conversation Addo: Endast verktygsfältsknapp med meddelandelistan. Lägg
+      till: &quot;usePrintBrowser&quot; i avancerade alternativ.<br /><br />
     </p>
     <br />
     <h2 id="main_help">Översikt över PrintingTools NG</h2>
@@ -75,7 +76,7 @@
       alternativ som möjliggör nästan alla format. Observera att den anpassade datumsträngen kan innehålla
       avgränsare, litteraler inklusive Unicode-tecken blandat med datum- och tidssymbolerna som anges
       nedan.<br /><br />
-      Obs! Resultaten för anpassade datum i exemplen nedan kommer att skilja sig beroende på det faktiska
+      Obs! Resultaten för anpassade datum i exemplen nedan kommer att variera beroende på det faktiska
       datumet, användarens språkinställning och tidszon.
     </p>
     <br />
@@ -260,14 +261,15 @@
         <tr>
           <td><code class="code1">%u</code></td>
           <td>
-            Veckodag som decimaltal (intervall 1 till 7), måndag är 1. Se även <code class="code1">%w</code> .
+            Veckodag som decimal (intervall 1 till 7), varav måndag är 1. Se även
+            <code class="code1">%w</code> .
           </td>
         </tr>
         <tr>
           <td><code class="code1">%V</code></td>
           <td>
             ISO 8601-veckonummer för innevarande år som ett decimaltal (intervall 01 till 53), där vecka 1 är
-            den första veckan som har minst 4 dagar på det nya året (det vill säga den första torsdagen).
+            den första veckan som har minst 4 dagar i det nya året (det vill säga den första torsdagen).
           </td>
         </tr>
         <tr>
@@ -346,7 +348,7 @@
         <code class="code1">%T</code> - inte implementerad (använd <code class="code1">%H:%M:%S</code> )
       </li>
       <li><code class="code1">%U</code> - inte implementerad</li>
-      <li><code class="code1">%W</code> - inte implementerad</li>
+      <li><code class="code1">%W</code> - inte implementerat</li>
       <li><code class="code1">%+</code> - inte implementerad</li>
       <li><code class="code1">%%</code> - inte implementerad (använd <code class="code1">%</code> )</li>
     </ul>
@@ -491,7 +493,7 @@
       gränssnittsinställningarna. Alternativen ställs in i Avancerade alternativ på fliken Diverse och är
       mellanslagsseparerade taggar.<br />
       Alternativtaggarna och formaten anges nedan:<br /><br />
-      <b>Lägg till Message-ID i slutet av header-taggen:</b><br /><br />
+      <b>Lägg till Message-ID i slutet av headers-taggen:</b><br /><br />
       <b>lägg till meddelande-ID till HDR</b><br /><br />
       <b>Ange kolumnbredden för header-taggen:</b><br /><br />
       <b>hdrColWidth: <i>nnn</i></b> Där <i>nnn</i> är antalet pixlar<br /><br />

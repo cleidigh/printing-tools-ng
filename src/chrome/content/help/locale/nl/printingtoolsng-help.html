@@ -20,10 +20,10 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Release-opmerkingen:</h3>
     <p>
-      - Oplossing: Klik met de rechtermuisknop op een niet-geselecteerd bericht in de berichtenlijst om het af
-      te drukken.<br />
-      - Toevoegen: Printknop voor het berichtenvenster van de webextensie<br />
-      - Volledige lokalisatie-update - @topoldo<br /><br />
+      - Compatibiliteit met Thunderbird v163 en v164<br />
+      - Alle eigenschappen zijn omgezet naar berichten<br />
+      - Minimale compatibiliteit met Conversation Addo: alleen een knop in de werkbalk met de berichtenlijst.
+      Voeg &quot;usePrintBrowser&quot; toe in de geavanceerde opties.<br /><br />
     </p>
     <br />
     <h2 id="main_help">Overzicht van PrintingTools NG</h2>
@@ -31,14 +31,13 @@
       PrintingTools NG biedt veel mogelijkheden voor het aanpassen van e-mailafdrukken. De extensie heeft veel
       opties voor zowel de kopteksten als de berichtonderdelen. Daarnaast kunnen pagina-opties worden
       ingesteld die niet mogelijk zijn in de normale afdrukvoorbeeldweergave van Thunderbird. PDF-uitvoer kan
-      ook worden gegenereerd met automatische naamgeving met behulp van een flexibel, op tokens gebaseerd
-      systeem.
+      ook worden gegenereerd met automatische naamgeving via een flexibel, op tokens gebaseerd systeem.
     </p>
     <h3 class="indent0">De knop &#39;Print NG&#39; toevoegen aan de werkbalk in de e-mailheader:</h3>
     <p>
       De knop &#39;Print NG&#39; wordt vanaf Thunderbird versie 115 automatisch toegevoegd aan de uniforme
-      werkbalk. De knop kan ook worden toegevoegd aan de werkbalk in de e-mailheader, zodat zowel printtoegang
-      als opties vanuit het e-mailvenster beschikbaar zijn. Daarnaast zijn opties toegankelijk via het
+      werkbalk. De knop kan ook worden toegevoegd aan de werkbalk in de e-mailheader om zowel printtoegang als
+      opties vanuit het e-mailvenster mogelijk te maken. Daarnaast zijn opties toegankelijk via het
       moersleutelpictogram voor de extensie op het tabblad &#39;Add-ons&#39;.
     </p>
     <div class="indent0"><img src="resource://printingtoolsng/icons/toolbar-button.png" /></div>
@@ -77,8 +76,8 @@
       gelokaliseerde opties, waardoor vrijwel elke notatie mogelijk is. Houd er rekening mee dat de aangepaste
       datumstring scheidingstekens en letterlijke tekens, inclusief Unicode-tekens, kan bevatten, gecombineerd
       met de onderstaande datum-/tijdtokens.<br /><br />
-      Let op: de aangepaste datumresultaten in de onderstaande voorbeelden kunnen afwijken, afhankelijk van de
-      werkelijke datum, de locatie en de tijdzone van de gebruiker.
+      Let op: de aangepaste datumresultaten in de onderstaande voorbeelden kunnen verschillen afhankelijk van
+      de werkelijke datum, de locatie en de tijdzone van de gebruiker.
     </p>
     <br />
     <h3 class="indent0">Voorbeelden:</h3>
@@ -457,9 +456,9 @@
       direct plaatsvindt.
     </p>
     <p>
-      Met de pagina-opties kunt u elementen instellen tijdens zowel het voorbeeld als het afdrukken. Deze
-      opties blijven behouden, ook na het afdrukken. Als u in PrintingTools NG ingestelde opties wijzigt in
-      het afdrukvoorbeeld, heeft dit geen invloed op volgende afdrukken. Sommige elementen kunnen niet in het
+      Met de pagina-opties kunt u elementen instellen voor zowel het voorbeeld als het afdrukken. Deze opties
+      blijven behouden, ook na het afdrukken. Als u in PrintingTools NG ingestelde opties wijzigt in het
+      afdrukvoorbeeld, heeft dit geen invloed op volgende afdrukken. Sommige elementen kunnen niet in het
       voorbeeldvenster worden ingesteld, zoals de kop- en voettekst. Andere elementen worden niet bewaard in
       het voorbeeldvenster en moeten normaal gesproken telkens opnieuw worden ingesteld. PrintingTools NG lost
       beide problemen op.
@@ -502,7 +501,7 @@
     <p>
       Dit zijn opties waarmee je afdrukinstellingen kunt aanpassen die verder gaan dan de standaard
       UI-instellingen. De opties vind je in de &#39;Geavanceerde opties&#39; op het tabblad &#39;Diversen&#39;
-      en worden gescheiden door spaties.<br />
+      en worden weergegeven als tags gescheiden door spaties.<br />
       De optielabels en -formaten worden hieronder weergegeven:<br /><br />
       <b>Voeg de Message-ID toe aan het einde van de headers-tag:</b><br /><br />
       <b>addMessageIdToHdr</b><br /><br />
@@ -526,7 +525,7 @@
     </p>
     <h2>Steun</h2>
     <p>
-      Meld problemen of doe functieverzoeken in de GitHub-repository van de extensie:
+      Meld problemen of dien functieverzoeken in bij de GitHub-repository van de extensie:
       <a class="link1" href="https://github.com/cleidigh/printing-tools-ng/issues">PrintingTools NG Issues</a
       ><br /><br />
       Vermeld bij het melden van bugs de volgende informatie om te helpen bij het oplossen van de

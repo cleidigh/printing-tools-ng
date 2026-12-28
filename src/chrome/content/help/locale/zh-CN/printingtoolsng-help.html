@@ -20,15 +20,15 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">发布说明：</h3>
     <p>
-      - 修复：右键单击邮件列表中未选中的邮件即可打印<br />- 添加：WebExtension 消息窗格打印按钮<br />-
-      完整的本地化更新 - @topoldo<br /><br />
+      - 兼容 Thunderbird v163 和 v164<br />所有属性均已转换为消息<br />-
+      最小化对话插件兼容性：仅工具栏按钮，包含消息列表。在高级选项中添加：“usePrintBrowser”。<br /><br />
     </p>
     <br />
     <h2 id="main_help">PrintingTools NG 概述</h2>
     <p>
       PrintingTools NG
-      允许对电子邮件打印进行诸多自定义设置。该扩展程序为邮件头和邮件正文都提供了丰富的选项。此外，它还支持设置
-      Thunderbird 普通打印预览无法实现的页面选项。PDF 输出也支持自动命名，并采用灵活的基于令牌的系统。
+      扩展程序允许对电子邮件打印进行诸多自定义设置。它为邮件头和邮件正文都提供了丰富的选项。此外，它还支持设置
+      Thunderbird 默认打印预览无法实现的页面选项。PDF 输出也支持自动命名，并采用灵活的基于令牌的系统。
     </p>
     <h3 class="indent0">将“打印NG”按钮添加到邮件头工具栏：</h3>
     <p>
@@ -58,7 +58,7 @@
       <li>对齐的标题</li>
       <li>自定义标题顺序</li>
       <li>页面标题和消息文件夹</li>
-      <li>标题栏中的附件列表（带图标）</li>
+      <li>标题栏中的附件列表，带有图标</li>
       <li>完全可自定义的日期格式国际格式</li>
     </div>
     <br />
@@ -97,7 +97,7 @@
       <tr>
         <td><code class="code1 notranslate">%Y%0%m%1%d%2 %A %H:%M:%S %t</code></td>
         <td class="notranslate">2022年04月20日 星期三 18:01:42 CST</td>
-        <td>zh-TW 本地化，漫长的一天</td>
+        <td>zh-TW 本地化，长日</td>
       </tr>
       <tr>
         <td><code class="code1 notranslate">%d.%m.%Y %H:%M:%S %t</code></td>
@@ -197,7 +197,7 @@
         </tr>
         <tr>
           <td><code class="code1">%j</code></td>
-          <td>一年中的第几天，以十进制数表示（范围从 001 到 366）。</td>
+          <td>一年中的第几天，以十进制数表示（范围为 001 到 366）。</td>
         </tr>
         <tr>
           <td><code class="code1">%k</code></td>
@@ -405,16 +405,16 @@
       </tr>
       <tr>
         <td class="notranslate"><code>${messageID}</code></td>
-        <td>邮件的唯一消息ID。</td>
+        <td>邮件的唯一消息 ID。</td>
       </tr>
     </table>
     <br />
     <h2 id="print_options_help">打印和页面选项</h2>
     <p>
-      这些选项允许您设置默认打印机以及每页打印选项。您还可以设置静默模式，在该模式下不会显示预览对话框，打印会立即进行。
+      这些选项允许您设置默认打印机以及每页打印选项。您还可以设置静默模式，在该模式下不会显示预览对话框，打印将立即进行。
     </p>
     <p>
-      页面选项允许您在预览或打印时设置项目。这些选项在打印过程中始终有效。如果在 PrintingTools NG
+      页面选项允许您在预览和打印时设置项目。这些选项在打印过程中始终有效。如果在 PrintingTools NG
       中设置的选项在打印预览中更改，则不会影响后续打印。某些项目无法在预览对话框中设置，例如页眉和页脚。其他项目不会被预览保留，通常每次打印时都需要重新设置。PrintingTools
       NG 解决了这两个问题。
     </p>
@@ -429,7 +429,7 @@
       页面范围的描述方式与预览中相同。例如：1、1-2、3-4、5。请注意，如果预设的页面范围对特定邮件无效，预览将显示错误。
     </p>
     <p>
-      边距可以使用适合用户所在地区的单位设置，可以是英寸或毫米（in 或
+      边距可使用适合用户所在地区的单位设置，可以是英寸或毫米（in 或
       mm）。请注意，由于舍入误差，某些毫米值可能存在细微差异。
     </p>
     <p></p>
@@ -468,7 +468,7 @@
       <a class="link1" href="https://github.com/cleidigh/printing-tools-ng/issues">PrintingTools NG Issues</a
       ><br /><br />在提交错误报告时，请提供以下信息，以便我们更好地解决问题：<br />
       - PrintingTools NG 版本<br />- Thunderbird 版本<br />操作系统及版本<br />- 调试输出（从调试控制台复制 -
-      使用 Control-Shift-J 访问）<br />
+      使用 Control-Shift-J 打开）<br />
       - 对导致该问题的步骤进行描述<br />
     </p>
     <h2 id="debug_options_help">调试选项</h2>

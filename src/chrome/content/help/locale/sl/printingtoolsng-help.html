@@ -20,9 +20,10 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Opombe ob izdaji:</h3>
     <p>
-      - Popravek: Z desno miškino tipko kliknite neizbrano sporočilo na seznamu sporočil za tiskanje<br />
-      - Dodano: gumb za tiskanje v podoknu s sporočili WebExtension<br />
-      - Popolna posodobitev jezika - @topoldo<br /><br />
+      - Združljivost Thunderbird v163 in v164<br />
+      - Vse lastnosti so pretvorjene v sporočila<br />
+      - Združljivost z minimalnim dodatkom za pogovor: Samo gumb orodne vrstice s seznamom sporočil. V
+      naprednih možnostih dodano: »usePrintBrowser«.<br /><br />
     </p>
     <br />
     <h2 id="main_help">Pregled orodij za tiskanje NG</h2>
@@ -70,9 +71,9 @@
     <h2 id="customdate_format_help">Oblika datuma po meri</h2>
     <p>
       Možnost datuma po meri omogoča popoln nadzor nad oblikovanjem datuma, ki se uporablja tako za datum kot
-      za datum prejema v glavah e-poštnih sporočil. Datum po meri ponuja več lokaliziranih možnosti, ki
-      omogočajo skoraj vsako obliko zapisa. Upoštevajte, da lahko niz datuma po meri vključuje ločila,
-      literale, vključno z znaki Unicode, pomešane z žetoni datuma/časa, navedenimi spodaj.<br /><br />
+      za datum prejema v glavah e-pošte. Datum po meri ponuja več lokaliziranih možnosti, ki omogočajo skoraj
+      vsako obliko zapisa. Upoštevajte, da lahko niz datuma po meri vključuje ločila, literale, vključno z
+      znaki Unicode, pomešane z žetoni datuma/časa, navedenimi spodaj.<br /><br />
       Opomba: Rezultati datuma po meri v spodnjih primerih se bodo razlikovali glede na dejanski datum,
       jezikovne nastavitve in časovni pas uporabnika.
     </p>
@@ -128,7 +129,7 @@
       Unixu. Temelji na JavaScript različici funkcije
       <a class="link1" href="http://man7.org/linux/man-pages/man3/strftime.3.html"><code>strftime()</code></a>
       , ki omogoča oblikovanje datuma in časa.<br />
-      Priloga funkcije strftime() avtorja TH Doana (https://thdoan.github.io/strftime/)<br />
+      Prilagajanje funkcije strftime() avtorja TH Doana (https://thdoan.github.io/strftime/)<br />
     </p>
     <br />
     <h3 style="margin-left: 30px">Opisi zaporedja pretvorb</h3>
@@ -180,9 +181,9 @@
           <td><code class="code1">%G</code></td>
           <td>
             Leto po standardu ISO 8601, ki temelji na tednu in je decimalno število stoletje. Štirimestno leto
-            ustreza številki tedna po standardu ISO (glejte <code class="code1">%V</code> ). Ima enako obliko
-            in vrednost kot <code class="code1">%Y</code> , le da če številka tedna po standardu ISO pripada
-            prejšnjemu ali naslednjemu letu, se namesto tega uporabi to leto.
+            ustreza številki tedna po standardu ISO (glejte <code class="code1">%V</code> ). To ima enako
+            obliko in vrednost kot <code class="code1">%Y</code> , le da če številka tedna po standardu ISO
+            pripada prejšnjemu ali naslednjemu letu, se namesto tega uporabi to leto.
           </td>
         </tr>
         <tr>
@@ -266,8 +267,8 @@
         <tr>
           <td><code class="code1">%V</code></td>
           <td>
-            Številka tedna tekočega leta po standardu ISO 8601 kot decimalno število (območje od 01 do 53),
-            kjer je 1. teden prvi teden, ki ima v novem letu vsaj 4 dni (torej prvi četrtek).
+            Številka tedna po standardu ISO 8601 tekočega leta kot decimalno število (območje od 01 do 53),
+            kjer je 1. teden prvi teden, ki ima vsaj 4 dni v novem letu (torej prvi četrtek).
           </td>
         </tr>
         <tr>
@@ -352,11 +353,11 @@
       <li><code class="code1">%%</code> - ni implementirano (uporabite <code class="code1">%</code> )</li>
     </ul>
     <br />
-    <h2 id="pdf_output_help">Izpis PDF in samodejno poimenovanje datotek</h2>
+    <h2 id="pdf_output_help">Izhod PDF in samodejno poimenovanje datotek</h2>
     <p>
-      Izhodne datoteke PDF je zdaj mogoče samodejno poimenovati z uporabo sistema žetonov in shraniti v
-      vnaprej določen imenik za izhodne datoteke PDF. To je še posebej uporabno pri tiskanju več izbranih
-      e-poštnih sporočil, saj ni treba izbrati imena in lokacije za vsako e-poštno sporočilo.
+      Izhodni PDF-ji se lahko zdaj samodejno poimenujejo z uporabo sistema žetonov in shranijo v vnaprej
+      določen imenik za izhodne PDF-je. To je še posebej uporabno pri tiskanju več izbranih e-poštnih
+      sporočil, saj ni treba izbrati imena in lokacije za vsako e-poštno sporočilo.
     </p>
     <p />
     <p>
@@ -454,8 +455,8 @@
       Predogled ne shrani obsegov strani. Tipičen primer uporabe je, ko želimo kot privzeto natisniti samo
       prvo stran e-pošte. Običajno bi bilo treba obsege strani vsakič spremeniti. Upoštevajte, da če obseg
       strani, nastavljen v orodju PrintingTools NG, ni veljaven, na primer presega število strani, je treba
-      obseg pred tiskanjem popraviti v predogledu. Obseg strani, nastavljen na »1«, bo vedno veljaven in bo
-      natisnil prvo stran sporočila.
+      obseg pred tiskanjem popraviti v predogledu. Obseg strani, nastavljen na »1«, bo vedno veljaven in
+      natisne prvo stran sporočila.
     </p>
     <p>Opombe:</p>
     <p>Možnost skaliranja omogoča nastavitev trajnega merila.</p>
@@ -495,7 +496,7 @@
       <b>Robovi glave in noge:</b><br /><br />
       P: <i>ime-tiskalnika</i> ::S: <i>ime-možnosti</i> = <i>vrednost</i><br /><br />
       V imenu tiskalnika so presledki zamenjani s podčrtaji, vgrajena funkcija shranjevanja v PDF pa je
-      Mozilla_Save_to_PDF.<br /><br />
+      Mozilla_Save_to_PDF<br /><br />
       Drug primer: Microsoft_Print_to_PDF<br /><br />
       Trenutne možnosti imen opcij so:<br />
       <span class="notranslate">edges, edgeTop, edgeBottom, edgeLeft, edgeRight</span><br /><br />
@@ -509,7 +510,7 @@
     </p>
     <h2>Podpora</h2>
     <p>
-      Prosimo, objavite težave ali zahteve za funkcije v repozitoriju razširitev GitHub:
+      Težave ali zahteve za funkcije objavite v repozitoriju razširitev GitHub:
       <a class="link1" href="https://github.com/cleidigh/printing-tools-ng/issues"
         >Težave s PrintingTools NG</a
       ><br /><br />

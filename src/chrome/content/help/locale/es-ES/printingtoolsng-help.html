@@ -20,10 +20,10 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Notas de la versión:</h3>
     <p>
-      - Solución: Haga clic con el botón derecho en el mensaje no seleccionado en la lista de mensajes para
-      imprimirlo.<br />
-      - Agregar: Botón de impresión del panel de mensajes de la extensión web<br />
-      - Actualización completa de la configuración regional - @topoldo<br /><br />
+      - Compatibilidad con Thunderbird v163 y v164<br />
+      - Todas las propiedades se convirtieron en mensajes<br />
+      - Compatibilidad mínima con Addo: Solo botón de la barra de herramientas con la lista de mensajes.
+      Agregar: &quot;usePrintBrowser&quot; en Opciones avanzadas.<br /><br />
     </p>
     <br />
     <h2 id="main_help">Descripción general de PrintingTools NG</h2>
@@ -60,8 +60,8 @@
     <h3 class="indent0">Atajos de teclado de PrintingTools NG</h3>
     <p>
       PrintingTools modifica el atajo de teclado estándar de Thunderbird para que se ejecute a sí mismo en
-      lugar de la función Imprimir. En Windows y Linux, use Control+P; en Mac, use Comando+P. También puede
-      abrir el cuadro de diálogo Opciones con Control+Mayús+P.
+      lugar de la función Imprimir estándar. En Windows y Linux, use Control+P, y en Mac, Comando+P. También
+      puede abrir el cuadro de diálogo Opciones con Control+Mayús+P.
     </p>
     <h3 class="indent0">
       A continuación se muestra un ejemplo de algunas de las características de formato del encabezado:
@@ -85,8 +85,8 @@
       opción ofrece múltiples posibilidades de localización, permitiendo prácticamente cualquier formato.
       Tenga en cuenta que la cadena de fecha personalizada puede incluir separadores, caracteres literales
       (incluidos caracteres Unicode) y los tokens de fecha y hora que se indican a continuación.<br /><br />
-      Nota: Los resultados de la fecha personalizada en los ejemplos siguientes variarán según la fecha real,
-      la configuración regional y la zona horaria del usuario.
+      Nota: Los resultados de la fecha personalizada en los ejemplos a continuación variarán según la fecha
+      real, la configuración regional y la zona horaria del usuario.
     </p>
     <br />
     <h3 class="indent0">Ejemplos:</h3>
@@ -283,7 +283,7 @@
         <tr>
           <td><code class="code1">%w</code></td>
           <td>
-            Día de la semana como decimal (rango de 0 a 6), siendo el domingo 0. Véase también
+            Día de la semana como decimal (rango de 0 a 6), siendo el domingo el 0. Véase también
             <code class="code1">%u</code> .
           </td>
         </tr>
@@ -456,8 +456,8 @@
     <h2 id="print_options_help">Opciones de impresión y página</h2>
     <p>
       Estas opciones permiten configurar la impresora predeterminada, así como las opciones de impresión por
-      página. También es posible activar el modo silencioso, en el que no se muestra la vista previa y la
-      impresión se realiza de inmediato.
+      página. También es posible activar el modo silencioso, en el que no se muestra el cuadro de diálogo de
+      vista previa y la impresión se realiza de inmediato.
     </p>
     <p>
       Las opciones de página permiten configurar elementos tanto al previsualizar como al imprimir. Estas
@@ -544,7 +544,7 @@
     <p>
       Las opciones de depuración son un conjunto de palabras clave que se introducen separadas por espacios.
       Estas opciones se suelen usar para la depuración en la consola, pero también pueden utilizarse para
-      realizar pruebas o para diferentes modos de funcionamiento.
+      realizar pruebas o configurar diferentes modos.
     </p>
     <div class="indent1">
       <li>

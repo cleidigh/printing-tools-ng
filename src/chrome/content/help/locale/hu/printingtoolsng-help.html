@@ -20,9 +20,10 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Kiadási megjegyzések:</h3>
     <p>
-      - Javítás: Jobb klikk a nem kiválasztott üzenetre az üzenetlistában a nyomtatáshoz<br />
-      - Hozzáadás: WebExtension üzenetpanel nyomtatás gomb<br />
-      - Teljes körű területi frissítés - @topoldo<br /><br />
+      - Thunderbird v163 és v164 kompatibilitás<br />
+      - Minden tulajdonság üzenetekké konvertálva<br />
+      - Minimális beszélgetési kiegészítő kompatibilitás: Csak az eszköztár gombja jelenik meg az
+      üzenetlistában. Hozzáadás: &quot;usePrintBrowser&quot; a Speciális beállításokhoz.<br /><br />
     </p>
     <br />
     <h2 id="main_help">PrintingTools NG áttekintése</h2>
@@ -128,7 +129,7 @@
     </table>
     <br />
     <p>
-      Az egyéni dátumformátum az <code>strftime()</code> Unix-szerű funkcionalitásával megegyező % sorozatokat
+      Az egyéni dátumformátum a <code>strftime()</code> Unix-szerű funkcionalitásával megegyező % sorozatokat
       használ.
       <a class="link1" href="http://man7.org/linux/man-pages/man3/strftime.3.html"><code>strftime()</code></a>
       függvény JavaScript portján alapul, amely egy dátum és idő formázására szolgáló függvény.<br />
@@ -261,7 +262,8 @@
         <tr>
           <td><code class="code1">%u</code></td>
           <td>
-            A hét napja decimális törtben (1-től 7-ig), a hétfő az 1. Lásd még <code class="code1">%w</code> .
+            A hét napja decimális törtben (1-től 7-ig terjedő tartomány), a hétfő az 1. Lásd még
+            <code class="code1">%w</code> .
           </td>
         </tr>
         <tr>
@@ -337,14 +339,14 @@
       <li><code class="code1">%k</code> - szóköz nem kerül hozzáadásra</li>
       <li>
         <code class="code1">%n</code> - mint <code class="code1">%m</code> , de nincs kezdő nulla (sortöréshez
-        <code class="code1">\n</code> karaktert használ)
+        használj <code class="code1">\n</code> karaktert)
       </li>
       <li><code class="code1">%O</code> - nincs megvalósítva</li>
       <li>
         <code class="code1">%r</code> - nincs megvalósítva (használja <code class="code1">%I:%M:%S %p</code> )
       </li>
       <li>
-        <code class="code1">%R</code> - nincs implementálva (használja <code class="code1">%H:%M</code> )
+        <code class="code1">%R</code> - nincs megvalósítva (használja <code class="code1">%H:%M</code> )
       </li>
       <li><code class="code1">%t</code> - nincs megvalósítva (használd <code class="code1">\t</code> )</li>
       <li>
@@ -425,7 +427,7 @@
       </tr>
       <tr>
         <td class="notranslate"><code>${suffix}</code></td>
-        <td>Az utótag szöveges beállítási értéke.</td>
+        <td>Az utótag szöveges opció értéke.</td>
       </tr>
       <tr>
         <td class="notranslate"><code>${date}</code></td>
@@ -457,7 +459,7 @@
     </p>
     <p>
       Az előnézetben nem mentett elemek közé tartozik az oldaltartomány. Egy tipikus felhasználási eset,
-      amikor valaki csak az e-mail első oldalát szeretné kinyomtatni alapértelmezettként. Normális esetben az
+      amikor valaki csak egy e-mail első oldalát szeretné kinyomtatni alapértelmezettként. Normális esetben az
       oldaltartományokat minden alkalommal módosítani kellene. Fontos megjegyezni, hogy ha a PrintingTools
       NG-ben beállított oldaltartomány nem érvényes, például meghaladja az oldalak számát, akkor a tartományt
       a nyomtatás előtt korrigálni kell az előnézetben. Az „1”-re beállított oldaltartomány mindig érvényes

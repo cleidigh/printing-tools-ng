@@ -20,10 +20,10 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Julkaisutiedot:</h3>
     <p>
-      - Korjaus: Valitsemattoman viestin tulostaminen viestiluettelossa napsauttamalla sitä hiiren
-      kakkospainikkeella<br />
-      - Lisätty: WebExtension-viestiruudun tulostuspainike<br />
-      - Täydellinen it-kieliasetusten päivitys - @topoldo<br /><br />
+      - Thunderbird v163- ja v164-yhteensopivuus<br />
+      - Kaikki ominaisuudet muunnettu viesteiksi<br />
+      - Minimaalinen keskustelun lisäysten yhteensopivuus: Vain työkalupalkin painike viestiluettelossa.
+      Lisätty: &quot;usePrintBrowser&quot; lisäasetuksiin.<br /><br />
     </p>
     <br />
     <h2 id="main_help">PrintingTools NG -yleiskatsaus</h2>
@@ -42,9 +42,9 @@
     </p>
     <div class="indent0"><img src="resource://printingtoolsng/icons/toolbar-button.png" /></div>
     <br />
-    <p>Sijoita painike sähköpostin otsikkopalkkiin seuraavasti:</p>
+    <p>Sijoita painike sähköpostin otsikkotyökaluriville seuraavasti:</p>
     <div class="indent1">
-      <li>Napsauta sähköpostin otsikkotyökalurivin Lisää-painiketta</li>
+      <li>Napsauta sähköpostin otsikkopalkin Lisää-painiketta</li>
       <li>Valitse Mukautettu... Tämä avaa Mukauta työkalupalkkia -ikkunan.</li>
       <li>Etsi Tulosta NG -painike</li>
       <li>Vedä ja pudota painike haluamaasi paikkaan</li>
@@ -52,9 +52,10 @@
     </div>
     <h3 class="indent0">PrintingTools NG -pikanäppäimet</h3>
     <p>
-      PrintingTools muuttaa Thunderbirdin vakiomuotoisen Print-pikakuvakkeen käynnistymään itsestään
-      vakiomuotoisen Print-komennon sijaan. Windowsissa ja Linuxissa käytä Ctrl-P:tä ja Macissa Command-P:tä.
-      Asetukset-valintaikkunan voi avata myös Ctrl-Shift-P:llä.
+      PrintingTools muuttaa Thunderbirdin vakiomuotoisen Tulosta-pikakuvakkeen käynnistymään itsestään
+      vakiomuotoisen Tulosta-komennon sijaan. Windowsissa ja Linuxissa käytä Ctrl-P-näppäinyhdistelmää ja
+      Macissa Command-P-näppäinyhdistelmää. Asetukset-valintaikkunan voi avata myös
+      Ctrl-Shift-P-näppäinyhdistelmällä.
     </p>
     <h3 class="indent0">Seuraavassa on esimerkki joistakin otsikon muotoiluominaisuuksista:</h3>
     <div class="indent1">
@@ -128,7 +129,7 @@
     <br />
     <p>
       Mukautettu päivämäärämuoto käyttää %-sarjoja, jotka vastaavat Unixin kaltaista
-      <code>strftime()</code> -funktion toiminnallisuutta. Se perustuu JavaScript-versioon
+      <code>strftime()</code> -funktiota. Se perustuu JavaScript-versioon
       <a class="link1" href="http://man7.org/linux/man-pages/man3/strftime.3.html"><code>strftime()</code></a>
       -funktiosta, joka muotoilee päivämäärän ja kellonajan.<br />
       TH Doanin porttaama strftime() (https://thdoan.github.io/strftime/)<br />
@@ -216,7 +217,7 @@
         <tr>
           <td><code class="code1">%k</code></td>
           <td>
-            Tunti desimaalilukuna 24-tuntisessa kellossa (väli 0–23). Katso myös
+            Tunti desimaalilukuna 24-tuntisessa kellossa (alue 0–23). Katso myös
             <code class="code1">%H</code> .
           </td>
         </tr>
@@ -504,7 +505,7 @@
       <span class="notranslate">edges</span> on pseudo-asetus, joka asettaa kaikki reunamarginaalit samaan
       arvoon. Reunamarginaalit ovat tuumina.<br /><br />
       Esimerkkejä:<br /><br />
-      P:Mozilla_Save_to_PDF::S:edges=0.25<br />
+      P:Mozilla_Tallenna_PDF:ksi:S:reunat=0.25<br />
       P:Microsoft_Print_to_PDF::S:edgeTop=0.1<br /><br />
       Jos halutaan asettaa kaikki reunamarginaalit 0,10 tuumaan paitsi reunan yläreunan 0,25 tuumaan, syötä
       seuraava:<br /><br />

@@ -20,10 +20,10 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Notas de lançamento:</h3>
     <p>
-      - Correção: Clique com o botão direito do mouse na mensagem não selecionada na lista de mensagens para
-      imprimir.<br />
-      - Adicionar: botão de impressão no painel de mensagens da extensão da Web<br />
-      - Atualização completa de localização - @topoldo<br /><br />
+      - Compatibilidade com Thunderbird v163 e v164<br />
+      - Todas as propriedades convertidas em mensagens<br />
+      - Compatibilidade mínima com Addo para conversas: apenas o botão da barra de ferramentas com a lista de
+      mensagens. Adicione: &quot;usePrintBrowser&quot; nas opções avançadas.<br /><br />
     </p>
     <br />
     <h2 id="main_help">Visão geral do PrintingTools NG</h2>
@@ -54,12 +54,12 @@
     <h3 class="indent0">Atalhos de teclado do PrintingTools NG</h3>
     <p>
       O PrintingTools remapeia o atalho padrão de impressão do Thunderbird para que ele mesmo seja executado
-      em vez da função Imprimir padrão. No Windows e Linux, use Control-P e, no Mac, Command-P. Também é
+      em vez do atalho padrão de impressão. No Windows e Linux, use Control-P e, no Mac, Command-P. Também é
       possível abrir a caixa de diálogo Opções com Control-Shift-P.
     </p>
     <h3 class="indent0">Segue abaixo um exemplo de alguns dos recursos de formatação de cabeçalho:</h3>
     <div class="indent1">
-      <li>Estilo de borda de cabeçalho personalizado usando CSS (superior e inferior, azul)</li>
+      <li>Estilo de borda do cabeçalho personalizado usando CSS (superior e inferior, azul)</li>
       <li>Cor de fundo do cabeçalho</li>
       <li>Cabeçalhos alinhados</li>
       <li>Ordem de cabeçalho personalizada</li>
@@ -244,8 +244,8 @@
         <tr>
           <td><code class="code1">%p</code></td>
           <td>
-            &quot;AM&quot; ou &quot;PM&quot;, de acordo com o horário especificado. Meio-dia é considerado
-            &quot;PM&quot; e meia-noite, &quot;AM&quot;.
+            Pode ser &quot;AM&quot; ou &quot;PM&quot;, de acordo com o horário especificado. Meio-dia é
+            considerado &quot;PM&quot; e meia-noite é considerado &quot;AM&quot;.
           </td>
         </tr>
         <tr>
@@ -272,9 +272,9 @@
         <tr>
           <td><code class="code1">%V</code></td>
           <td>
-            O número da semana ISO 8601 do ano corrente é expresso em decimal (intervalo de 01 a 53), onde a
-            semana 1 é a primeira semana do novo ano que possui pelo menos 4 dias (ou seja, a primeira
-            quinta-feira).
+            O número da semana do ano corrente, segundo a norma ISO 8601, é expresso em decimal (intervalo de
+            01 a 53), onde a semana 1 é a primeira semana do novo ano que possui pelo menos 4 dias (ou seja, a
+            primeira quinta-feira).
           </td>
         </tr>
         <tr>
@@ -429,7 +429,7 @@
       </tr>
       <tr>
         <td class="notranslate"><code>${suffix}</code></td>
-        <td>O valor da opção de texto de sufixo.</td>
+        <td>O valor da opção de texto do sufixo.</td>
       </tr>
       <tr>
         <td class="notranslate"><code>${date}</code></td>
@@ -515,8 +515,8 @@
       Exemplos:<br /><br />
       P:Mozilla_Save_to_PDF::S:edges=0.25<br />
       P:Microsoft_Print_to_PDF::S:edgeTop=0.1<br /><br />
-      Se alguém quiser definir todas as margens laterais para 0,10 polegadas, exceto a margem superior
-      (edgeTop) para 0,25 polegadas, digite o seguinte:<br /><br />
+      Se alguém quiser definir todas as margens laterais para 0,10 polegadas, exceto a margem superior para
+      0,25 polegadas, digite o seguinte:<br /><br />
       P:Mozilla_Save_to_PDF::S:edges=0.10 P:Mozilla_Save_to_PDF::S:edgeTop=0.25
     </p>
     <h2>Apoiar</h2>

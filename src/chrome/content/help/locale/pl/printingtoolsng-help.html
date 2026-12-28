@@ -20,10 +20,10 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Informacje o wydaniu:</h3>
     <p>
-      - Naprawiono: Kliknij prawym przyciskiem myszy na niezaznaczoną wiadomość na liście wiadomości, aby ją
-      wydrukować<br />
-      - Dodaj: przycisk drukowania w panelu wiadomości WebExtension<br />
-      - Pełna aktualizacja ustawień regionalnych - @topoldo<br /><br />
+      - Zgodność z Thunderbirdem w wersji 163 i 164<br />
+      - Wszystkie właściwości zostały przekonwertowane na wiadomości<br />
+      - Minimalna zgodność z funkcją Conversation Addo: Tylko przycisk na pasku narzędzi z listą wiadomości.
+      Dodano: „usePrintBrowser” w opcjach zaawansowanych.<br /><br />
     </p>
     <br />
     <h2 id="main_help">Przegląd PrintingTools NG</h2>
@@ -53,7 +53,7 @@
     <h3 class="indent0">Skróty klawiaturowe PrintingTools NG</h3>
     <p>
       PrintingTools przemapowuje standardowy skrót klawiaturowy drukowania Thunderbirda, aby wywołać samego
-      siebie zamiast standardowego skrótu drukowania. W systemach Windows i Linux należy użyć kombinacji
+      siebie zamiast standardowego skrótu klawiaturowego. W systemach Windows i Linux należy użyć kombinacji
       klawiszy Control-P, a na komputerach Mac Command-P. Można również otworzyć okno dialogowe Opcje za
       pomocą kombinacji klawiszy Control-Shift-P.
     </p>
@@ -75,7 +75,7 @@
       Opcja niestandardowej daty pozwala na pełną kontrolę nad formatowaniem daty używanej zarówno dla Daty,
       jak i Daty otrzymania w nagłówkach wiadomości e-mail. Opcja ta oferuje wiele zlokalizowanych opcji,
       umożliwiających niemal dowolny format. Należy pamiętać, że niestandardowy ciąg daty może zawierać
-      separatory, literały, w tym znaki Unicode, połączone z tokenami daty i godziny wymienionymi poniżej.<br /><br />
+      separatory, literały, w tym znaki Unicode, połączone z tokenami data\czas wymienionymi poniżej.<br /><br />
       Uwaga: wyniki dotyczące niestandardowych dat w poniższych przykładach będą się różnić w zależności od
       rzeczywistej daty, ustawień regionalnych użytkownika i strefy czasowej.
     </p>
@@ -222,7 +222,7 @@
         <tr>
           <td><code class="code1">%l</code></td>
           <td>
-            Godzina jako liczba dziesiętna w formacie 12-godzinnym (zakres od 1 do 12). Zobacz także
+            Godzina jako liczba dziesiętna w systemie 12-godzinnym (zakres od 1 do 12). Zobacz także
             <code class="code1">%I</code> .
           </td>
         </tr>
@@ -345,7 +345,7 @@
       </li>
       <li><code class="code1">%O</code> - nie zaimplementowano</li>
       <li>
-        <code class="code1">%r</code> – nie zaimplementowano (użyj <code class="code1">%I:%M:%S %p</code> )
+        <code class="code1">%r</code> - nie zaimplementowano (użyj <code class="code1">%I:%M:%S %p</code> )
       </li>
       <li><code class="code1">%R</code> – nie zaimplementowano (użyj <code class="code1">%H:%M</code> )</li>
       <li><code class="code1">%t</code> - nie zaimplementowano (użyj <code class="code1">\t</code> )</li>
@@ -360,8 +360,8 @@
     <br />
     <h2 id="pdf_output_help">Wyjście PDF i automatyczne nadawanie nazw plikom</h2>
     <p>
-      Pliki wyjściowe PDF mogą teraz automatycznie nadawać nazwy za pomocą systemu tokenów i zapisywać je w
-      predefiniowanym katalogu wyjściowym PDF. Jest to szczególnie przydatne podczas drukowania wielu
+      Pliki wyjściowe PDF mogą teraz automatycznie nadawać nazwy za pomocą systemu tokenów oraz być zapisywane
+      w predefiniowanym katalogu wyjściowym PDF. Jest to szczególnie przydatne podczas drukowania wielu
       wybranych wiadomości e-mail, ponieważ nie trzeba wybierać nazwy i lokalizacji dla każdej wiadomości.
     </p>
     <p />
@@ -510,7 +510,7 @@
       <span class="notranslate">edges</span> to pseudoopcja, która ustawia wszystkie marginesy krawędzi na tę
       samą wartość. Marginesy krawędzi są podane w calach.<br /><br />
       Przykłady:<br /><br />
-      P:Mozilla_Save_to_PDF::S:edges=0.25<br />
+      P:Mozilla_Zapisz_do_PDF::S:krawędzie=0,25<br />
       P:Microsoft_Print_to_PDF::S:edgeTop=0.1<br /><br />
       Jeśli chcesz ustawić wszystkie marginesy krawędziowe na 0,10 cala, z wyjątkiem marginesu edgeTop na 0,25
       cala, wpisz następujące polecenie:<br /><br />

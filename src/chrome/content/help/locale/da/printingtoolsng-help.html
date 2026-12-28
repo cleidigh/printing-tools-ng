@@ -20,9 +20,10 @@
     </table>
     <h3 id="release_notes" style="padding-left: 4px">Udgivelsesnoter:</h3>
     <p>
-      - Rettelse: Højreklik på en ikke-markeret besked i beskedlisten til udskrivning<br />
-      - Tilføj: Udskriv knap til WebExtension-meddelelsesrude<br />
-      - Fuld opdatering af it-lokaliteten - @topoldo<br /><br />
+      - Thunderbird v163 og v164 kompatibilitet<br />
+      - Alle egenskaber konverteret til beskeder<br />
+      - Minimal Conversation Addo-kompatibilitet: Kun værktøjslinjeknap med beskedlisten. Tilføj:
+      &quot;usePrintBrowser&quot; i avancerede indstillinger.<br /><br />
     </p>
     <br />
     <h2 id="main_help">Oversigt over PrintingTools NG</h2>
@@ -232,7 +233,7 @@
         </tr>
         <tr>
           <td><code class="code1">%n</code></td>
-          <td>Måned som et decimaltal (område 1 til 12).</td>
+          <td>Måned som et decimaltal (interval 1 til 12).</td>
         </tr>
         <tr>
           <td><code class="code1">%M</code></td>
@@ -276,7 +277,7 @@
         <tr>
           <td><code class="code1">%w</code></td>
           <td>
-            Ugedag som decimal (interval 0 til 6), søndag som 0. Se også <code class="code1">%u</code> .
+            Ugedag som decimal (interval 0 til 6), hvor søndag er 0. Se også <code class="code1">%u</code> .
           </td>
         </tr>
         <tr>
@@ -331,7 +332,7 @@
         <code class="code1">%D</code> - ikke implementeret (brug <code class="code1">%m/%d/%y</code> eller
         <code class="code1">%d/%m/%y</code> )
       </li>
-      <li><code class="code1">%e</code> - mellemrum er ikke tilføjet</li>
+      <li><code class="code1">%e</code> - mellemrum tilføjes ikke</li>
       <li><code class="code1">%E</code> - ikke implementeret</li>
       <li><code class="code1">%h</code> - ikke implementeret (brug <code class="code1">%b</code> )</li>
       <li><code class="code1">%k</code> - mellemrum tilføjes ikke</li>
@@ -360,7 +361,7 @@
     </p>
     <p />
     <p>
-      Aktiver PDF-outputmappen, og vælg en mappe til lagringsplaceringen. Outputfilnavnet vil følge det
+      Aktivér PDF-outputmappen, og vælg en mappe til lagringsplaceringen. Outputfilnavnet vil følge det
       konfigurerede filnavnformat.
     </p>
     <p />
@@ -375,7 +376,7 @@
     <p />
     <p>Eksempler</p>
     <p>
-      <span class="notranslate"><code>${subject}</code></span> - Standardformatet for emnet i e-mailen<br />
+      <span class="notranslate"><code>${subject}</code></span> - Standardformatet, emnet for e-mailen<br />
       <span class="notranslate"><code>${prefix}_${date_custom}_${sender}</code></span> - Brug det
       brugerdefinerede datoformat i stedet for standard<br />
       <span class="notranslate"><code>${subject}-GmailMsg-${date}-${index}</code></span> - Med noget
@@ -393,7 +394,7 @@
       </tr>
       <tr>
         <td class="notranslate"><code>${sender}</code></td>
-        <td>Navnet på afsenderen af beskeden.</td>
+        <td>Navnet på beskedens afsender.</td>
       </tr>
       <tr>
         <td class="notranslate"><code>${recipient}</code></td>
